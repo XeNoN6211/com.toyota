@@ -182,5 +182,14 @@
     "battery": "<b>Let op de 12V-accu:</b> elke opdracht maakt de auto wakker en kost een beetje stroom uit de kleine 12V-accu, die de app niet kan zien. Lichten die een Flow aanzet, gaan na 5 minuten vanzelf uit. Houd je aan de limieten in de apparaatinstellingen - veilig: hoogstens 20 opdrachten per dag, minstens 1 minuut ertussen, en nooit een Flow die opdrachten in een lus stuurt.",
     "password": "<b>Je wachtwoord wordt niet bewaard:</b> het gaat alleen naar Toyota voor deze login; de app bewaart alleen de logintokens van Toyota op je Homey. Een geweigerde login wordt nooit vanzelf opnieuw geprobeerd, zodat je account niet geblokkeerd wordt. Om later opnieuw in te loggen, kies je Repareren bij het apparaat.",
     "continue": "Ga verder om in te loggen."
+  },
+  "cond": {
+    "novalue": "__name__ is nog niet bekend, dus de Flow stopt hier. Probeer het opnieuw na de volgende uitlezing van de auto.",
+    "name": {
+      "measure_battery": "Het batterijniveau",
+      "toyota_range": "De actieradius",
+      "toyota_fuel": "Het brandstofniveau",
+      "toyota_fuel_range": "De actieradius op brandstof"
+    }
   }
 }

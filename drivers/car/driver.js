@@ -1,4 +1,4 @@
-// Toyota (com.toyota) - drivers/car/driver.js - pairing + Repair + flow cards - v1.9.1 - 2026-12-16 21:30
+// Toyota (com.toyota) - drivers/car/driver.js - pairing + Repair + flow cards - v1.9.3 - 2026-12-20 12:40
 // ------------------------------------------------------------------------
 // Key Features:
 // - Target: the "Car" devices of this app (one device per car on a MyToyota Europe account).
@@ -54,6 +54,8 @@
 //   read_failing ("Reading keeps failing", once when reading stops) and read_ok_again ("Reading works again").
 // - v1.9.1 (16 Dec 2026 21:30, independent code review): no private names in comments (neutral words: owner, tester, test Homey); pairing / Repair errors in Homey's language
 //   (_errText, locale "err"); this list sorted.
+// - v1.9.3 (20 Dec 2026 12:40, PR, below-X conditions): conditions battery_below, range_below, fuel_level_below and
+//   fuel_range_below (device.belowCheck); each only shows for cars with that capability.
 // ------------------------------------------------------------------------
 // User Config:
 // (none)
@@ -110,6 +112,11 @@ class ToyotaCarDriver extends Homey.Driver {                    // the car drive
     this.homey.flow.getActionCard('charge_timer')              // v1.3: the car's next charge time
       .registerRunListener(async ({ device, day, type, start, end }) => { await device.carCommand('charge_timer',
         { reservation: { day, chargeType: type, start, end } }); return true; }); // card args -> reservation (checked in device.js)
+    // v1.9.3 conditions: "<value> is below X" from the last known value (no value yet = the Flow stops, see belowCheck)
+    for (const [id, cap, arg] of [['battery_below', 'measure_battery', 'percent'], ['range_below', 'toyota_range', 'km'],
+      ['fuel_level_below', 'toyota_fuel', 'percent'], ['fuel_range_below', 'toyota_fuel_range', 'km']]) {
+      this.homey.flow.getConditionCard(id).registerRunListener(async (args) => args.device.belowCheck(cap, args[arg]));
+    }
     // v1.6.0 condition: the car's last report is older than N minutes (no report yet = older)
     this.homey.flow.getConditionCard('data_older')
       .registerRunListener(async ({ device, minutes }) => { const a = device.dataAgeMin(); return a === null || a > Number(minutes); });

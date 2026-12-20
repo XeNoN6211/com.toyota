@@ -725,6 +725,138 @@
           }
         }
       ]
+    },
+    {
+      "id": "battery_below",
+      "$filter": "capabilities=measure_battery",
+      "title": {
+        "en": "The battery !{{is|is not}} below",
+        "nl": "De batterij !{{is|is niet}} lager dan"
+      },
+      "titleFormatted": {
+        "en": "The battery !{{is|is not}} below [[percent]] %",
+        "nl": "De batterij !{{is|is niet}} lager dan [[percent]] %"
+      },
+      "hint": {
+        "en": "Uses the value from the car's last report, so it never wakes the car. Add 'The car's data is not older than' to be sure the value is recent. When there is no value yet, the Flow stops with a message.",
+        "nl": "Gebruikt de waarde uit de laatste melding van de auto, dus de auto wordt nooit gewekt. Voeg 'De gegevens van de auto zijn niet ouder dan' toe om zeker te zijn van een recente waarde. Is er nog geen waarde, dan stopt de Flow met een melding."
+      },
+      "args": [
+        {
+          "name": "percent",
+          "type": "number",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "placeholder": {
+            "en": "20",
+            "nl": "20"
+          },
+          "title": {
+            "en": "Battery %",
+            "nl": "Batterij %"
+          }
+        }
+      ]
+    },
+    {
+      "id": "range_below",
+      "$filter": "capabilities=toyota_range",
+      "title": {
+        "en": "The range !{{is|is not}} below",
+        "nl": "De actieradius !{{is|is niet}} lager dan"
+      },
+      "titleFormatted": {
+        "en": "The range !{{is|is not}} below [[km]] km",
+        "nl": "De actieradius !{{is|is niet}} lager dan [[km]] km"
+      },
+      "hint": {
+        "en": "Uses the value from the car's last report, so it never wakes the car. Add 'The car's data is not older than' to be sure the value is recent. When there is no value yet, the Flow stops with a message.",
+        "nl": "Gebruikt de waarde uit de laatste melding van de auto, dus de auto wordt nooit gewekt. Voeg 'De gegevens van de auto zijn niet ouder dan' toe om zeker te zijn van een recente waarde. Is er nog geen waarde, dan stopt de Flow met een melding."
+      },
+      "args": [
+        {
+          "name": "km",
+          "type": "number",
+          "min": 0,
+          "max": 2000,
+          "step": 1,
+          "placeholder": {
+            "en": "100",
+            "nl": "100"
+          },
+          "title": {
+            "en": "Range km",
+            "nl": "Actieradius km"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fuel_level_below",
+      "$filter": "capabilities=toyota_fuel",
+      "title": {
+        "en": "The fuel level !{{is|is not}} below",
+        "nl": "Het brandstofniveau !{{is|is niet}} lager dan"
+      },
+      "titleFormatted": {
+        "en": "The fuel level !{{is|is not}} below [[percent]] %",
+        "nl": "Het brandstofniveau !{{is|is niet}} lager dan [[percent]] %"
+      },
+      "hint": {
+        "en": "Uses the value from the car's last report, so it never wakes the car. Add 'The car's data is not older than' to be sure the value is recent. When there is no value yet, the Flow stops with a message.",
+        "nl": "Gebruikt de waarde uit de laatste melding van de auto, dus de auto wordt nooit gewekt. Voeg 'De gegevens van de auto zijn niet ouder dan' toe om zeker te zijn van een recente waarde. Is er nog geen waarde, dan stopt de Flow met een melding."
+      },
+      "args": [
+        {
+          "name": "percent",
+          "type": "number",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "placeholder": {
+            "en": "20",
+            "nl": "20"
+          },
+          "title": {
+            "en": "Fuel %",
+            "nl": "Brandstof %"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fuel_range_below",
+      "$filter": "capabilities=toyota_fuel_range",
+      "title": {
+        "en": "The range on fuel !{{is|is not}} below",
+        "nl": "De actieradius op brandstof !{{is|is niet}} lager dan"
+      },
+      "titleFormatted": {
+        "en": "The range on fuel !{{is|is not}} below [[km]] km",
+        "nl": "De actieradius op brandstof !{{is|is niet}} lager dan [[km]] km"
+      },
+      "hint": {
+        "en": "Uses the value from the car's last report, so it never wakes the car. Add 'The car's data is not older than' to be sure the value is recent. When there is no value yet, the Flow stops with a message.",
+        "nl": "Gebruikt de waarde uit de laatste melding van de auto, dus de auto wordt nooit gewekt. Voeg 'De gegevens van de auto zijn niet ouder dan' toe om zeker te zijn van een recente waarde. Is er nog geen waarde, dan stopt de Flow met een melding."
+      },
+      "args": [
+        {
+          "name": "km",
+          "type": "number",
+          "min": 0,
+          "max": 2000,
+          "step": 1,
+          "placeholder": {
+            "en": "100",
+            "nl": "100"
+          },
+          "title": {
+            "en": "Range on fuel km",
+            "nl": "Actieradius op brandstof km"
+          }
+        }
+      ]
     }
   ],
   "actions": [

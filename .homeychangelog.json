@@ -1,7 +1,7 @@
 {
   "1.9.3": {
-    "en": "Dutch translation: device, Flow cards, settings, pairing, messages, widget and diagnostics.",
-    "nl": "Nederlandse vertaling: apparaat, Flow-kaarten, instellingen, koppelen, meldingen, widget en diagnose."
+    "en": "Dutch translation: device, Flow cards, settings, pairing, messages, widget and diagnostics. New condition cards: battery, range, fuel level and range on fuel is below X.",
+    "nl": "Nederlandse vertaling: apparaat, Flow-kaarten, instellingen, koppelen, meldingen, widget en diagnose. Nieuwe voorwaardekaarten: batterij, actieradius, brandstof en actieradius op brandstof is lager dan X."
   },
   "1.9.2": {
     "en": "Full hybrids no longer show empty battery, range and charging values, and only electric cars count as an electric car in Homey Energy. Charging Flow cards only show for cars that can charge."

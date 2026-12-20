@@ -173,5 +173,14 @@
     "at_home": "at home",
     "away": "away",
     "reported": "car reported"
+  },
+  "cond": {
+    "novalue": "__name__ is not known yet, so the Flow stops here. Try again after the next read of the car.",
+    "name": {
+      "measure_battery": "The battery level",
+      "toyota_range": "The range",
+      "toyota_fuel": "The fuel level",
+      "toyota_fuel_range": "The range on fuel"
+    }
   }
 }
