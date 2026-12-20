@@ -7,5 +7,5 @@
   "getable": true,
   "setable": false,
   "uiComponent": "sensor",
-  "icon": "/assets/capabilities/read_status.svg"
+  "icon": "/assets/capabilities/last_command.svg"
 }

@@ -9,5 +9,5 @@
   "setable": true,
   "uiComponent": "button",
   "uiQuickAction": false,
-  "icon": "/assets/capabilities/read_status.svg"
+  "icon": "/assets/capabilities/btn_preheat_stop.svg"
 }
