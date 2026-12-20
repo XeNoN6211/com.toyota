@@ -2344,7 +2344,7 @@
       "setable": true,
       "uiComponent": "button",
       "uiQuickAction": false,
-      "icon": "/assets/capabilities/read_status.svg"
+      "icon": "/assets/capabilities/btn_buzzer.svg"
     },
     "toyota_btn_charge_now": {
       "type": "boolean",
@@ -2357,7 +2357,7 @@
       "setable": true,
       "uiComponent": "button",
       "uiQuickAction": false,
-      "icon": "/assets/capabilities/read_status.svg"
+      "icon": "/assets/capabilities/btn_charge_now.svg"
     },
     "toyota_btn_hazard_on": {
       "type": "boolean",
@@ -2370,7 +2370,7 @@
       "setable": true,
       "uiComponent": "button",
       "uiQuickAction": false,
-      "icon": "/assets/capabilities/read_status.svg"
+      "icon": "/assets/capabilities/btn_hazard.svg"
     },
     "toyota_btn_horn": {
       "type": "boolean",
@@ -2383,7 +2383,7 @@
       "setable": true,
       "uiComponent": "button",
       "uiQuickAction": false,
-      "icon": "/assets/capabilities/read_status.svg"
+      "icon": "/assets/capabilities/btn_horn.svg"
     },
     "toyota_btn_lock": {
       "type": "boolean",
@@ -2396,7 +2396,7 @@
       "setable": true,
       "uiComponent": "button",
       "uiQuickAction": false,
-      "icon": "/assets/capabilities/read_status.svg"
+      "icon": "/assets/capabilities/btn_lock.svg"
     },
     "toyota_btn_preheat_start": {
       "type": "boolean",
@@ -2409,7 +2409,7 @@
       "setable": true,
       "uiComponent": "button",
       "uiQuickAction": false,
-      "icon": "/assets/capabilities/read_status.svg"
+      "icon": "/assets/capabilities/btn_preheat_start.svg"
     },
     "toyota_btn_preheat_stop": {
       "type": "boolean",
@@ -2422,7 +2422,7 @@
       "setable": true,
       "uiComponent": "button",
       "uiQuickAction": false,
-      "icon": "/assets/capabilities/read_status.svg"
+      "icon": "/assets/capabilities/btn_preheat_stop.svg"
     },
     "toyota_btn_trunk_lock": {
       "type": "boolean",
@@ -2435,7 +2435,7 @@
       "setable": true,
       "uiComponent": "button",
       "uiQuickAction": false,
-      "icon": "/assets/capabilities/read_status.svg"
+      "icon": "/assets/capabilities/btn_trunk_lock.svg"
     },
     "toyota_btn_trunk_unlock": {
       "type": "boolean",
@@ -2448,7 +2448,7 @@
       "setable": true,
       "uiComponent": "button",
       "uiQuickAction": false,
-      "icon": "/assets/capabilities/read_status.svg"
+      "icon": "/assets/capabilities/btn_trunk_unlock.svg"
     },
     "toyota_btn_unlock": {
       "type": "boolean",
@@ -2461,7 +2461,7 @@
       "setable": true,
       "uiComponent": "button",
       "uiQuickAction": false,
-      "icon": "/assets/capabilities/read_status.svg"
+      "icon": "/assets/capabilities/btn_unlock.svg"
     },
     "toyota_cabin_temperature": {
       "type": "number",
@@ -2648,7 +2648,7 @@
       "getable": true,
       "setable": false,
       "uiComponent": "sensor",
-      "icon": "/assets/capabilities/read_status.svg"
+      "icon": "/assets/capabilities/last_command.svg"
     },
     "toyota_locked": {
       "type": "boolean",
