@@ -1,0 +1,18 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Range with AC",
+    "nl": "Actieradius met airco",
+    "et": "Sõiduulatus kliimaseadmega"
+  },
+  "units": {
+    "en": "km",
+    "nl": "km"
+  },
+  "decimals": 1,
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "insights": true,
+  "icon": "/assets/capabilities/range.svg"
+}

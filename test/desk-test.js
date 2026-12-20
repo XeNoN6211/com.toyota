@@ -201,7 +201,7 @@ async function makeDevice(homey, driver, paired) {
     getSetting: (k) => settings[k], getData: () => paired.data, getName: () => 'Car', // v1.9.0: name for timeline notices
     setSettings: async (o) => { Object.assign(settings, o); },  // v1.5.0 fake
     getStoreValue: (k) => store[k], setStoreValue: async (k, v) => { store[k] = v; }, unsetStoreValue: async (k) => { delete store[k]; },
-    removed: [], hasCapability(k) { return !this.removed.includes(k) && (!FUEL_CAPS.includes(k) || this.added.includes(k)); }, removeCapability: async function (k) { this.removed.push(k); }, // v1.4.2 fake
+    removed: [], hasCapability(k) { return !this.removed.includes(k) && (![...FUEL_CAPS, 'toyota_range_ac'].includes(k) || this.added.includes(k)); }, removeCapability: async function (k) { this.removed.push(k); }, // v1.4.2 fake
     added: [], addCapability: async function (k) { this.added.push(k); this.removed = this.removed.filter((x) => x !== k); },  // v1.4.5 fake: fuel capabilities only exist once added (v1.9.2: a removed one comes back)
     energy: { electricCar: true }, getEnergy() { return this.energy; }, setEnergy: async function (e) { this.energy = e; }, // v1.9.2 fake (driver energy)
     getCapabilityValue: (k) => (k in caps ? caps[k] : null),
@@ -1179,6 +1179,7 @@ async function makeDevice(homey, driver, paired) {
     if (o.url.includes('/v1/vehicle/electric/status')) {
       if (statusCode !== 200) return { status: statusCode, headers: {}, text: '{}' };
       return { ...response, text: JSON.stringify({ payload: { batteryLevel: 57, evRange: { value: 204, unit: 'km' },
+        evRangeWithAc: { value: 225.9, unit: 'km' },
         chargingStatus: 'charging', lastUpdateTimestamp: cloud.elAt } }) };
     }
     if (!o.url.includes('/v2/vehicle/guid')) return response;
@@ -1198,11 +1199,17 @@ async function makeDevice(homey, driver, paired) {
     assert.strictEqual(urban.caps.toyota_charging, true);
     assert.strictEqual(urbanRead.carAt, cloud.elAt);
   });
+  check('Range with AC appears only when reported and keeps one decimal', () => {
+    assert.strictEqual(A.d.hasCapability('toyota_range_ac'), false);
+    assert.strictEqual(urban.caps.toyota_range_ac, 225.9);
+    assert.strictEqual(manifest.capabilities.toyota_range_ac.setable, false);
+  });
   statusCode = 404;
   cloud.odo += 10;
   const fallback = await urban.d.read('test');
   check('Urban Cruiser electric status unavailable keeps battery and range while updating odometer', () => {
     assert.strictEqual(fallback.ok, true);
+    assert.strictEqual(urban.caps.toyota_range_ac, 225.9);
     assert.strictEqual(urban.caps.toyota_odometer, cloud.odo);
     assert.strictEqual(urban.caps.measure_battery, 57);
     assert.strictEqual(urban.caps.toyota_range, 204);
@@ -1319,11 +1326,13 @@ async function makeDevice(homey, driver, paired) {
   const EV32 = ['measure_battery', 'toyota_range', 'toyota_charging', 'ev_charging_state', 'alarm_battery', 'toyota_charge_info', 'toyota_btn_charge_now'];
   cloud.hybrid2 = true;
   const H32 = await makeDevice(homey, driver, { data: { id: 'VIN2' }, settings: { username: 'p@example.com', password: 'pw1', vin: 'VIN2' } });
+  await H32.d.addCapability('toyota_range_ac');
   const r32 = await H32.d.read('test');
   check('32a0 the first read without a drive battery removes nothing yet', () => EV32.forEach((k) => assert.ok(H32.d.hasCapability(k), k)));
   for (let i = 0; i < 2; i++) { H32.store.triedAt = 0; await H32.d.read('test'); } // reads 2 and 3 in a row
   check('32a full hybrid: read OK, battery / charging capabilities removed, "Charge now" button too', () => { assert.strictEqual(r32.ok, true);
     EV32.forEach((k) => assert.ok(!H32.d.hasCapability(k), k)); assert.strictEqual(H32.store.noBattery, true); });
+  check('Confirmed hybrid loses the optional AC range sensor', () => assert.strictEqual(H32.d.hasCapability('toyota_range_ac'), false));
   check('32b full hybrid: not an electric car in Homey Energy', () => assert.ok(!('electricCar' in H32.d.energy)));
   const rm32 = H32.d.removed.length; H32.store.triedAt = 0; await H32.d.read('test');
   check('32c a second read changes nothing', () => assert.strictEqual(H32.d.removed.length, rm32));
@@ -1332,6 +1341,7 @@ async function makeDevice(homey, driver, paired) {
   cloud.hybrid2 = false; H32.store.triedAt = 0; await H32.d.read('test');
   check('32e electric again: capabilities back, "Charge now" listener set, electric car in Energy', () => {
     EV32.forEach((k) => assert.ok(H32.d.hasCapability(k), k)); assert.strictEqual(typeof H32.d.listeners.toyota_btn_charge_now, 'function');
+    assert.strictEqual(H32.d.hasCapability('toyota_range_ac'), false);
     assert.strictEqual(H32.d.energy.electricCar, true); assert.strictEqual(H32.store.noBattery, false); });
   check('32f an electric car is never touched', () => { EV32.forEach((k) => assert.ok(!A.d.removed.includes(k), k)); assert.ok(!A.store.noBattery); });
   cloud.fuelType2 = 'B'; const el32 = cloud.calls.filter((c) => c === 'GET /v1/vehicle/electric/status').length;
