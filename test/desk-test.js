@@ -1,4 +1,4 @@
-// Toyota (com.toyota) - test/desk-test.js - desk test with a fake Homey + fake Toyota cloud - v1.9.3 - 2026-12-20
+// Toyota (com.toyota) - test/desk-test.js - desk test with a fake Homey + fake Toyota cloud - v1.9.3 - 2026-12-20 12:40
 // ------------------------------------------------------------------------
 // Key Features:
 // - Target: drivers/car (driver.js + device.js) + lib/toyota.js on the desk (no network, no Homey).
@@ -54,7 +54,7 @@
 //   Review: 32o / 32p full hybrid (fuelType B) at the first read, other cars only after 3 reads in a row, 32j a refused read = unknown, 32k-32n plug-in hybrid with a failed read,
 //   one odd answer, a failed add / energy change tried again.
 // - v1.9.3 (19 Dec 2026 12:00, PR, Dutch): section 33 Dutch texts (locale keys, manifest, language setting, pair page, words).
-// - v1.9.3 (20 Dec 2026, PR, below-X conditions): section 34 battery / range / fuel level / range on fuel "is below X".
+// - v1.9.3 (20 Dec 2026 12:40, PR, below-X conditions): section 34 battery / range / fuel level / range on fuel "is below X".
 // ------------------------------------------------------------------------
 // User Config:
 const HOME = { lat: 52.0, lon: 5.0 };     // fake Homey location (target: fake geolocation)

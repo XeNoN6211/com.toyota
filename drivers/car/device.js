@@ -213,7 +213,7 @@
 //   Review: a sure full hybrid (fullHybrid, fuelType B) loses them at the first good read; any other car only after
 //   NO_BATT_READS good reads in a row with electric false (removing loses Insights and breaks Flows); electric null (unknown) changes nothing; a failed add / remove / energy change is tried again at the next read.
 // - v1.9.3 (19 Dec 2026 12:00, PR, Dutch): LOCALES + nl (locales/nl.json); setting language: auto / en / nl / et.
-// - v1.9.3 (20 Dec 2026, PR, below-X conditions): belowCheck(cap, limit) for the conditions battery / range / fuel level /
+// - v1.9.3 (20 Dec 2026 12:40, PR, below-X conditions): belowCheck(cap, limit) for the conditions battery / range / fuel level /
 //   range on fuel "is below X"; no value yet throws (locale cond.novalue), so the Flow stops instead of reading as "not below".
 // ------------------------------------------------------------------------
 // User Config:

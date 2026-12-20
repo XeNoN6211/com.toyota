@@ -1,4 +1,4 @@
-// Toyota (com.toyota) - drivers/car/driver.js - pairing + Repair + flow cards - v1.9.3 - 2026-12-20
+// Toyota (com.toyota) - drivers/car/driver.js - pairing + Repair + flow cards - v1.9.3 - 2026-12-20 12:40
 // ------------------------------------------------------------------------
 // Key Features:
 // - Target: the "Car" devices of this app (one device per car on a MyToyota Europe account).
@@ -54,7 +54,7 @@
 //   read_failing ("Reading keeps failing", once when reading stops) and read_ok_again ("Reading works again").
 // - v1.9.1 (16 Dec 2026 21:30, independent code review): no private names in comments (neutral words: owner, tester, test Homey); pairing / Repair errors in Homey's language
 //   (_errText, locale "err"); this list sorted.
-// - v1.9.3 (20 Dec 2026, PR, below-X conditions): conditions battery_below, range_below, fuel_level_below and
+// - v1.9.3 (20 Dec 2026 12:40, PR, below-X conditions): conditions battery_below, range_below, fuel_level_below and
 //   fuel_range_below (device.belowCheck); each only shows for cars with that capability.
 // ------------------------------------------------------------------------
 // User Config:
