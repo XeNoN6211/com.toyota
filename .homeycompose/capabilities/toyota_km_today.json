@@ -1,0 +1,17 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Driven today",
+    "nl": "Vandaag gereden"
+  },
+  "units": {
+    "en": "km",
+    "nl": "km"
+  },
+  "decimals": 1,
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "insights": true,
+  "icon": "/assets/capabilities/km_today.svg"
+}

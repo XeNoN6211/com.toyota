@@ -1,0 +1,45 @@
+<!-- Toyota (com.toyota) - drivers/car/pair/intro.html - pair intro page - v1.9.3 - 2026-12-19 12:00 -->
+<!-- Key Features: shown before the MyToyota login; explains read only, no wake-ups and where the login is kept. -->
+<!-- Arguments: none (Homey shows the Continue button from the pair navigation in driver.compose.json). -->
+<!-- Version Review: v1.1.0 (29 Nov 2026, job "Toyota app 1.1", owner V1): first version; "Press Continue" (the button is Continue, owner test 15:27).
+     v1.2.0 (29 Nov 2026 17:15): pre-heat is now a command - texts no longer say "never sends a command".
+     v1.3.0 (30 Nov 2026 13:30, job "Toyota car commands", owner): commands + 12 V battery warning with safe values.
+     v1.5.1 (14 Dec 2026 12:40, owner's pairing test on the test Homey): the password is no longer kept (1.5.0) + Repair; commands
+     also from the device buttons (1.4.1).
+     v1.9.1 (16 Dec 2026 21:30, independent code review): no private names in comments.
+     v1.9.3 (19 Dec 2026 12:00, PR, Dutch): every text block has data-tr; Homey.__('intro.<key>') replaces it when the
+     locale has it (Dutch), else the English text in this page stays. -->
+<!-- User Config: none -->
+<style>
+  /* intro text block - target: Homey pair view */
+  .toyota-intro p { margin: 0 0 12px 0; line-height: 1.45; }
+  .toyota-intro ul { margin: 0 0 12px 18px; padding: 0; line-height: 1.45; }
+</style>
+<header class="homey-header">
+  <h1 class="homey-title" data-tr="title">Add your Toyota</h1>
+</header>
+<div class="toyota-intro">
+  <p data-tr="login">You log in on the next page with the e-mail and password of your <b>MyToyota</b> app (Europe).
+    The car must already be in that app with its connected services active.</p>
+  <ul>
+    <li data-tr="reads"><b>Reads</b> battery, range, charging, odometer, position, pre-heat and locks from the last report
+      the car sent by itself. Reading never wakes the car, so values can be a little behind.</li>
+    <li data-tr="commands"><b>Commands from your Flows and the device buttons:</b> pre-heat, lock / unlock, lights, horn, charging and more.
+      Unlock, engine start and charging are switched off until you allow them in the device settings.</li>
+    <li data-tr="battery"><b>Watch the 12 V battery:</b> every command wakes the car and uses a little of its small 12 V battery,
+      which the app cannot see. Lights switched on by a Flow go off by themselves after 5 minutes. Keep to the
+      limits in the device settings - safe: at most 20 commands a day, at least 1 minute apart, and never
+      a Flow that sends commands in a loop.</li>
+    <li data-tr="password"><b>Your password is not kept:</b> it goes only to Toyota for this login; the app keeps just Toyota's
+      login tokens on your Homey. A refused login is never retried by itself, so your account is not locked.
+      To log in again later, choose Repair for the device.</li>
+  </ul>
+  <p data-tr="continue">Press <b>Continue</b> to log in.</p>
+</div>
+<script>
+  // v1.9.3: a text block in Homey's language when the locale has it (key group "intro"), else the English above stays
+  (function () {
+    function tr(k) { try { const t = Homey.__('intro.' + k); return t && t !== 'intro.' + k ? t : null; } catch (e) { return null; } }
+    document.querySelectorAll('[data-tr]').forEach(function (el) { const t = tr(el.getAttribute('data-tr')); if (t) el.innerHTML = t; });
+  })();
+</script>

@@ -1,0 +1,17 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Range",
+    "nl": "Actieradius"
+  },
+  "units": {
+    "en": "km",
+    "nl": "km"
+  },
+  "decimals": 0,
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "insights": true,
+  "icon": "/assets/capabilities/range.svg"
+}

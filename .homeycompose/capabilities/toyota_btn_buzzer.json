@@ -1,0 +1,13 @@
+{
+  "type": "boolean",
+  "title": {
+    "en": "Warning buzzer",
+    "nl": "Waarschuwingszoemer",
+    "et": "Hoiatussumisti"
+  },
+  "getable": false,
+  "setable": true,
+  "uiComponent": "button",
+  "uiQuickAction": false,
+  "icon": "/assets/capabilities/read_status.svg"
+}

@@ -1,0 +1,19 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Fuel level",
+    "nl": "Brandstof"
+  },
+  "units": {
+    "en": "%",
+    "nl": "%"
+  },
+  "decimals": 0,
+  "min": 0,
+  "max": 100,
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "insights": true,
+  "icon": "/assets/capabilities/fuel.svg"
+}

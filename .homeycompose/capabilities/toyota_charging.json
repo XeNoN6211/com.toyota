@@ -1,0 +1,20 @@
+{
+  "type": "boolean",
+  "title": {
+    "en": "Charging",
+    "nl": "Laden"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "insights": true,
+  "insightsTitleTrue": {
+    "en": "Charging started",
+    "nl": "Laden begonnen"
+  },
+  "insightsTitleFalse": {
+    "en": "Charging stopped",
+    "nl": "Laden gestopt"
+  },
+  "icon": "/assets/capabilities/charging.svg"
+}

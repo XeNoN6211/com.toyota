@@ -1,0 +1,75 @@
+{
+  "id": "com.toyota",
+  "version": "1.9.3",
+  "compatibility": ">=12.4.5",
+  "sdk": 3,
+  "runtime": "nodejs",
+  "platforms": [
+    "local"
+  ],
+  "name": {
+    "en": "Toyota",
+    "nl": "Toyota"
+  },
+  "description": {
+    "en": "Your car's charge, range and whereabouts, ready for your Flows",
+    "nl": "De lading, actieradius en plek van je auto, klaar voor je Flows"
+  },
+  "category": [
+    "energy"
+  ],
+  "tags": {
+    "en": [
+      "toyota",
+      "mytoyota",
+      "bz4x",
+      "electric car",
+      "ev",
+      "battery",
+      "range",
+      "odometer"
+    ]
+  },
+  "permissions": [
+    "homey:manager:geolocation"
+  ],
+  "brandColor": "#B00A16",
+  "images": {
+    "small": "/assets/images/small.jpg",
+    "large": "/assets/images/large.jpg",
+    "xlarge": "/assets/images/xlarge.jpg"
+  },
+  "author": {
+    "name": "Rene M."
+  },
+  "contributors": {
+    "developers": [
+      {
+        "name": "Rene M."
+      },
+      {
+        "name": "Paul Persoon-van Klooster"
+      },
+      {
+        "name": "pytoyoda contributors (MyToyota Europe login flow, MIT licence)"
+      }
+    ]
+  },
+  "source": "https://github.com/Rrrr4321/com.toyota",
+  "homepage": "https://github.com/Rrrr4321/com.toyota#readme",
+  "bugs": {
+    "url": "https://github.com/Rrrr4321/com.toyota/issues"
+  },
+  "support": "https://github.com/Rrrr4321/com.toyota/issues",
+  "homeyCommunityTopicId": 162841,
+  "api": {
+    "getCommands": {
+      "method": "GET",
+      "path": "/commands"
+    },
+    "getDiagnostics": {
+      "method": "GET",
+      "path": "/diagnostics"
+    }
+  }
+}

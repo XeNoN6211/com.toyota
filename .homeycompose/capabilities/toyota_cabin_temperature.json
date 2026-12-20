@@ -1,0 +1,17 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Cabin temperature",
+    "nl": "Temperatuur in de auto"
+  },
+  "units": {
+    "en": "°C",
+    "nl": "°C"
+  },
+  "decimals": 1,
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "insights": true,
+  "icon": "/assets/capabilities/cabin_temperature.svg"
+}

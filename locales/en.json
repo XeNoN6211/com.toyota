@@ -1,0 +1,177 @@
+{
+  "pair": {
+    "no_cars": "No car was found on this MyToyota account. Add the car in the MyToyota phone app first.",
+    "wrong_car": "This car is not on that MyToyota account. Log in with the account the car was added with.",
+    "all_added": "All cars on this account are already added.",
+    "dup_car": "This account already has its own device for this car. Use that one, or log in with the account this device belongs to."
+  },
+  "read": {
+    "busy": "A read is already running",
+    "none": "none",
+    "closed": "all closed",
+    "to_full": "__h____m__ min to full"
+  },
+  "why": {
+    "login": "login refused",
+    "denied": "data refused",
+    "net": "no answer",
+    "http": "server error",
+    "data": "unexpected answer",
+    "auth": "login step failed",
+    "other": "failed",
+    "relogin": "log in again"
+  },
+  "warn": {
+    "login": "MyToyota refused the login. Reading is paused so your account is not locked. Log in again: choose Repair for this device.",
+    "denied": "MyToyota accepted the login but refused the car data. Check in the MyToyota phone app that the car's connected services are active. Next try in 12 hours.",
+    "backoff": "The Toyota cloud could not be read several times in a row (__why__). Trying again every hour.",
+    "slow": "The Toyota cloud asked the app to slow down. The lock check now runs every hour for the next hour; the normal reads continue.",
+    "relogin": "MyToyota needs a new login. Choose Repair for this device and log in again."
+  },
+  "ph": {
+    "nologin": "No valid login yet - try again after the next read of the car.",
+    "wait": "A stop was sent less than __s__ seconds ago (device setting).",
+    "temp": "Choose a temperature between __min__ and __max__ °C.",
+    "gap": "Pre-heat was started less than __min__ minutes ago (device setting).",
+    "daily": "Pre-heat was already started __max__ times today (device setting).",
+    "battery": "The battery is at __pct__ % (below __min__ %) and the car is not charging - pre-heat not started.",
+    "notrunning": "Pre-heat is not running - nothing to stop.",
+    "stopdaily": "Pre-heat was already stopped __max__ times today (device setting).",
+    "stale": "No recent read of the car - pre-heat not started. Try again after the next read."
+  },
+  "cmd": {
+    "unknown": "Unknown command.",
+    "gate": {
+      "allow_open": "__cmd__ is switched off: turn on 'Allow unlock and opening' in the device settings.",
+      "allow_engine": "__cmd__ is switched off: turn on 'Allow engine start' in the device settings.",
+      "allow_charge": "__cmd__ is switched off: turn on 'Allow charging commands' in the device settings.",
+      "allow_wake": "__cmd__ is switched off: turn on 'Allow waking the car for fresh data' in the device settings."
+    },
+    "gap": "A command was sent less than __min__ minutes ago (device setting).",
+    "daily": "Already __max__ commands today (device setting).",
+    "securegap": "A lock / off command was sent less than __s__ seconds ago (device setting).",
+    "securedaily": "Already __max__ lock / off commands today (device setting).",
+    "stale": "No recent read of the car - command not sent. Try again after the next read.",
+    "battery": "The battery is at __pct__ % (below __min__ %) and the car is not charging - command not sent.",
+    "accepted": "__cmd__: accepted by Toyota (the car does not report this back).",
+    "confirmed": "__cmd__: confirmed by the car after __s__ s.",
+    "unconfirmed": "__cmd__: sent, but the car did not report the change within __s__ s.",
+    "name": {
+      "lock": "Lock the car",
+      "unlock": "Unlock the car",
+      "trunk_lock": "Lock the tailgate",
+      "trunk_unlock": "Unlock the tailgate",
+      "hazard_on": "Hazard lights on",
+      "hazard_off": "Hazard lights off",
+      "headlight_on": "Headlights on",
+      "headlight_off": "Headlights off",
+      "horn": "Sound the horn",
+      "buzzer": "Warning buzzer",
+      "find": "Find the car",
+      "ventilation": "Ventilation on",
+      "ac_settings": "Climate settings on",
+      "engine_start": "Start the engine",
+      "engine_stop": "Stop the engine",
+      "window_open": "Windows (power-window-on)",
+      "window_off": "Windows (power-window-off)",
+      "window_close": "Close the windows",
+      "charge_now": "Charge now",
+      "charge_timer": "Set the car's next charge",
+      "fresh_data": "Get fresh data from the car"
+    },
+    "nohazardoff": "Toyota has no 'hazard lights off' command - the car switches its hazard lights off by itself after about a minute. Nothing was sent.",
+    "offfailed": "__cmd__ could not be sent automatically - check the car's lights.",
+    "badtime": "Choose a day and a start time (and an end time for 'with end time').",
+    "fresh": "Fresh data: the car was asked for a new report; the app reads again in 30 seconds (the car can take several minutes).",
+    "freshgap": "__cmd__: at most once per __min__ minutes (each request wakes the car).",
+    "freshdaily": "__cmd__: at most __max__ times a day (each request wakes the car)."
+  },
+  "rec": {
+    "confirmed": "__cmd__: confirmed by the car after __s__ s (__src__, __time__)",
+    "unconfirmed": "__cmd__: not confirmed by the car within __s__ s (__src__, __time__)",
+    "accepted": "__cmd__: accepted by Toyota after __s__ s (__src__, __time__)",
+    "refused": "__cmd__: refused by Toyota after __s__ s (__src__, __time__)",
+    "noanswer": "__cmd__: no answer from Toyota (__src__, __time__)",
+    "notsent": "__cmd__: not sent, refused by the app (__src__, __time__)",
+    "src": {
+      "flow": "Flow",
+      "auto": "automatic off",
+      "button": "button"
+    },
+    "name": {
+      "preheat_start": "Start pre-heat",
+      "preheat_stop": "Stop pre-heat"
+    },
+    "error": "__cmd__: failed after __s__ s (__src__, __time__)"
+  },
+  "set": {
+    "range": "Choose between __min__ and __max__ minutes."
+  },
+  "tl": {
+    "stale": "No new data from the car for more than 24 hours. Check in the MyToyota phone app that the car's connected services are active.",
+    "cmd": "__cmd__ did not work: __why__"
+  },
+  "part": {
+    "driver_door": "driver door",
+    "passenger_door": "passenger door",
+    "rear_left_door": "rear left door",
+    "rear_right_door": "rear right door",
+    "tailgate": "tailgate",
+    "bonnet": "bonnet",
+    "driver_window": "driver window",
+    "passenger_window": "passenger window",
+    "rear_left_window": "rear left window",
+    "rear_right_window": "rear right window",
+    "steering": "steering wheel",
+    "driver_seat": "driver seat",
+    "passenger_seat": "passenger seat",
+    "rear_left_seat": "rear left seat",
+    "rear_right_seat": "rear right seat",
+    "defroster": "defroster",
+    "rear_window": "rear window"
+  },
+  "err": {
+    "login": "MyToyota refused the login.",
+    "denied": "MyToyota refused the car data.",
+    "net": "The Toyota cloud did not answer.",
+    "http": "The Toyota cloud answered with an error (__detail__).",
+    "data": "The Toyota cloud gave an unexpected answer (__detail__).",
+    "auth": "A login step failed - try again later.",
+    "relogin": "MyToyota needs a new login: choose Repair for this device.",
+    "skip": "No valid login yet - try again after the next read of the car.",
+    "refused": "The car refused the command (__detail__).",
+    "rate": "The Toyota cloud asked the app to slow down - try again later.",
+    "other": "Failed (__detail__)."
+  },
+  "settings": {
+    "title": "Diagnostics",
+    "subtitle": "The state of each car, for support. It holds no e-mail, password, login tokens or position.",
+    "loading": "Loading...",
+    "share": "To share it: tap the text below to select it all, copy it, and paste it in the forum topic or a GitHub issue.",
+    "refresh": "Refresh",
+    "last_read": "Last read",
+    "ok": "OK",
+    "failed": "failed",
+    "at": "at",
+    "reported": "Car last reported",
+    "min_ago": "min ago",
+    "login": "Login",
+    "blocked": "blocked - use Repair",
+    "missing": "missing - use Repair",
+    "valid_until": "valid until",
+    "fails": "Failures in a row",
+    "no_cars": "No cars added yet.",
+    "read_failed": "Could not read: "
+  },
+  "widget": {
+    "choose": "Choose a car",
+    "charging": "charging",
+    "locked": "locked",
+    "unlocked": "unlocked",
+    "open": "open",
+    "preheat": "pre-heat on",
+    "at_home": "at home",
+    "away": "away",
+    "reported": "car reported"
+  }
+}

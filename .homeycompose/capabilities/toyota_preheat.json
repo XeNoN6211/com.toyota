@@ -1,0 +1,20 @@
+{
+  "type": "boolean",
+  "title": {
+    "en": "Pre-heat",
+    "nl": "Voorverwarmen"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "insights": true,
+  "insightsTitleTrue": {
+    "en": "Pre-heat started",
+    "nl": "Voorverwarmen begonnen"
+  },
+  "insightsTitleFalse": {
+    "en": "Pre-heat stopped",
+    "nl": "Voorverwarmen gestopt"
+  },
+  "icon": "/assets/capabilities/preheat.svg"
+}

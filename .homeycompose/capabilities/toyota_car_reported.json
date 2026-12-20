@@ -1,0 +1,11 @@
+{
+  "type": "string",
+  "title": {
+    "en": "Car last reported",
+    "nl": "Laatste melding van de auto"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/capabilities/car_reported.svg"
+}

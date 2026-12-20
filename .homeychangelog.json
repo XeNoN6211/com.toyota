@@ -1,0 +1,96 @@
+{
+  "1.9.3": {
+    "en": "Dutch translation: device, Flow cards, settings, pairing, messages, widget and diagnostics.",
+    "nl": "Nederlandse vertaling: apparaat, Flow-kaarten, instellingen, koppelen, meldingen, widget en diagnose."
+  },
+  "1.9.2": {
+    "en": "Full hybrids no longer show empty battery, range and charging values, and only electric cars count as an electric car in Homey Energy. Charging Flow cards only show for cars that can charge."
+  },
+  "1.9.1": {
+    "en": "Door, window and heater names, error messages, the diagnostics page and the widget now follow your language (English or Estonian). Smaller improvements inside the app."
+  },
+  "1.9.0": {
+    "en": "Homey timeline notices when the car needs a new login, cannot be read, sends no news for 24 hours, a command from a Flow fails or a daily command limit is reached (turn them off in Homey's Timeline settings). New Flow cards: \"Reading keeps failing\" and \"Reading works again\"."
+  },
+  "1.8.2": {
+    "en": "Fix: Toyota changed its cloud on 16 December and refused all reads (\"server error\"). Reading works again."
+  },
+  "1.8.1": {
+    "en": "Toyota Urban Cruiser (electric): battery, range and charging now show (Toyota marks this car as not electric). Thanks to late4marshmellow."
+  },
+  "1.8.0": {
+    "en": "The Toyota widget shows each car's own picture from Toyota (model and colour). New app and car pictures."
+  },
+  "1.7.2": {
+    "en": "New car picture: the bZ4X Touring."
+  },
+  "1.7.1": {
+    "en": "Fixes from testing: a car report without battery % or range no longer fails the read; the fresh-data limit counts per car; small fixes for trips and the charging estimate."
+  },
+  "1.7.0": {
+    "en": "One car can now be added on two MyToyota accounts (for example two drivers). New, all off by default: get fresh data from the car (wakes it, you choose), a charging speed estimate, and trips in Flows."
+  },
+  "1.6.2": {
+    "en": "The diagnostics page under the app settings opens again."
+  },
+  "1.6.1": {
+    "en": "The diagnostics page shows cars as car 1, car 2 instead of their names, because a name can hold the plate or VIN."
+  },
+  "1.6.0": {
+    "en": "New: a dashboard widget for your car; the Flow condition 'The car's data is older than ... minutes' and the tag 'Data age'; Flow actions to change how often the car and its locks are read; an optional setting to give the car's parked position (latitude / longitude) to your Flows (off by default); a diagnostics page under the app's settings to share for support."
+  },
+  "1.5.1": {
+    "en": "Your MyToyota password is no longer kept on the Homey: the app keeps only the login tokens Toyota gives it. Cars added earlier move over by themselves. To log in again or use another account, choose Repair for the device. The page before the login now says this too."
+  },
+  "1.5.0": {
+    "en": "Your MyToyota password is no longer kept on the Homey: the app keeps only the login tokens Toyota gives it. Cars added earlier move over by themselves. To log in again or use another account, choose Repair for the device; the password field is gone from the device settings."
+  },
+  "1.4.6": {
+    "en": "No change you will notice. The app now writes Homey's memory and CPU warnings to its log, so an unexpected app restart can be traced."
+  },
+  "1.4.5": {
+    "en": "Hybrid and petrol cars: fuel level (%), range on fuel (km) and the number of warning lights, with Insights, and a Flow card 'The fuel level dropped below'. They appear after the first read that reports a fuel level; electric cars are unchanged."
+  },
+  "1.4.4": {
+    "en": "Release notes are now in English only."
+  },
+  "1.4.3": {
+    "en": "App Store text updated to match the current features; the Flow card 'Charge now' is now called 'Charge the car now'; darker Toyota red; new store photo without the showroom sign."
+  },
+  "1.4.2": {
+    "en": "Hazard lights: the 'off' button and Flow choice are gone - Toyota does not accept 'hazard lights off', the car switches them off by itself after about a minute. Lock / unlock confirmation comes sooner (first check after 4 seconds)."
+  },
+  "1.4.1": {
+    "en": "Buttons on the device page: lock, unlock, hazard lights on / off, horn, buzzer, tailgate unlock / lock, charge now, pre-heat start / stop. They follow the same device settings and limits as the Flow cards (unlock and charging only when allowed there). Tapping the tile does nothing; battery % stays on the tile."
+  },
+  "1.4.0": {
+    "en": "Charging is shown with Homey's own electric car status, a low-battery alarm below a level you choose (default 10 %), and the app's messages can be English or Estonian (device setting). Needs Homey 12.4.5 or newer. New: \"Last command\" shows how the last car command went (sent, answered, confirmed by the car, seconds per step); the last 50 are kept."
+  },
+  "1.3.2": {
+    "en": "A failed automatic lights-off is now shown once and clears at the next car read, instead of on every visit."
+  },
+  "1.3.1": {
+    "en": "Charge now is no longer reported as refused when the car accepted it. The app now waits up to 2 minutes for the car's confirmation (setting)."
+  },
+  "1.3.0": {
+    "en": "New: lock / unlock, hazard lights, headlights, horn, engine (hybrids), windows, charge now and the car's next charge time from a Flow. Lock, unlock and charge now wait for the car's confirmation. Limits for the car's 12 V battery are device settings; unlock, engine start and charging are off until you allow them."
+  },
+  "1.2.1": {
+    "en": "New: start pre-heat at a chosen temperature and stop it from a Flow (with limits that protect the car's 12 V battery); how long it runs follows the car's own settings. Door lock status, open doors / windows and pre-heat now update within about a minute. Intro page before the login."
+  },
+  "1.2.0": {
+    "en": "New: start and stop pre-heat from a Flow (with limits that protect the car's 12 V battery), and the pre-heat state now updates within about a minute."
+  },
+  "1.1.1": {
+    "en": "Door lock status, open doors / windows and their flow cards, with a fast lock check every minute (setting). Read from the car's last report - the car is never woken up. New intro page before the login."
+  },
+  "1.1.0": {
+    "en": "New: door lock status (Locked yes / no) and which doors or windows are open, with flow cards - read from the car's last report, the car is never woken up. New intro page before the login."
+  },
+  "1.0.1": {
+    "en": "Link to the community forum topic for questions and feedback."
+  },
+  "1.0.0": {
+    "en": "First version: your electric Toyota as a Homey device - battery, range, charging, odometer, driven today, distance from home and pre-heat. Read only."
+  }
+}

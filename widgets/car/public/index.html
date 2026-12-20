@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<!-- Toyota (com.toyota) - widgets/car/public/index.html - dashboard widget "Toyota" - v1.9.1 - 2026-12-16 21:30 -->
+<!-- Key Features: shows one car (chosen in the widget's Devices setting): battery % (or fuel % for a hybrid / petrol
+     car) with range, charging, locked / open, pre-heat, at home, and how old the car's last report is. Reads the app
+     every 60 s (GET / of widgets/car/api.js - capability values, never a call to Toyota). -->
+<!-- Arguments: none (Homey.getDeviceIds() gives the chosen car). -->
+<!-- Version Review: v1.6.0 (14 Dec 2026 15:00, owner "do all" after the forum study of other car apps): first version.
+     v1.8.0 (14 Dec 2026 19:40, owner "each car shows its own picture"): the car's own Toyota picture at the right (when known);
+     store previews show a bZ4X picture and the name "bZ4X" (no plate or VIN, owner 19:40).
+     v1.9.1 (16 Dec 2026 21:30, review: no language strings in code): words from the locale files via tr() ->
+     Homey.__() (key group "widget"); "all closed" comes from the app as allClosed (the text follows the car's language). -->
+<!-- User Config: REFRESH_MS (below) - target: this widget, how often it reads the app. -->
+<html>
+<head>
+  <style>
+    /* widget layout - target: Homey dashboard, Homey's own text variables */
+    .big { font-size: var(--homey-font-size-xxlarge); font-weight: var(--homey-font-weight-bold); line-height: var(--homey-line-height-xxlarge); }
+    .row { font-size: var(--homey-font-size-small); line-height: var(--homey-line-height-small); color: var(--homey-text-color-light); }
+    .warn { color: var(--homey-text-color-warning); }
+    /* v1.8.0: the car's own picture, right side, same widget height */
+    #pic { float: right; width: 42%; max-height: 110px; object-fit: contain; margin-left: 8px; display: none; }
+  </style>
+</head>
+<body class="homey-widget">
+  <img id="pic" alt="">
+  <div class="homey-text-bold" id="name">Toyota</div>
+  <div class="big" id="main">-</div>
+  <div class="row" id="state"></div>
+  <div class="row" id="age"></div>
+  <script>
+    const REFRESH_MS = 60000;                                              // read the app every 60 s
+    let H = null;                                                          // v1.9.1: the Homey object, for tr()
+    // tr - v1.9.1: a word of key group "widget" in Homey's language (English when not found)
+    function tr(key, fallback) { try { const s = H && H.__ ? H.__('widget.' + key) : null; return s && s !== 'widget.' + key ? s : fallback; } catch (e) { return fallback; } }
+    // yn - text for a yes / no value (null = not shown)
+    function yn(v, yes, no) { return v === true ? yes : (v === false ? no : null); }
+    // show - fill the widget from the app's answer c
+    function show(c) {
+      if (!c || !c.found) { document.getElementById('main').textContent = tr('choose', 'Choose a car'); return; } // no car chosen / found
+      document.getElementById('name').textContent = c.name;                // car name
+      const pic = document.getElementById('pic');                           // v1.8.0: the car's own picture
+      if (c.picture && pic.getAttribute('src') !== c.picture) pic.src = c.picture; // set only when it changed
+      pic.style.display = c.picture ? 'block' : 'none';                     // hidden when Toyota gave none
+      pic.onerror = () => { pic.style.display = 'none'; };                  // picture did not load: hide it
+      const pct = c.battery !== null ? c.battery : c.fuel;                  // battery %, else fuel % (hybrid / petrol)
+      const km = c.battery !== null ? c.rangeKm : c.fuelRangeKm;            // range on battery, else on fuel
+      document.getElementById('main').textContent = (pct === null ? '-' : pct + ' %') + (km === null ? '' : ' · ' + km + ' km');
+      const parts = [yn(c.charging, tr('charging', 'charging'), null), yn(c.locked, tr('locked', 'locked'), tr('unlocked', 'unlocked')),
+        c.open && !c.allClosed ? tr('open', 'open') + ': ' + c.open : null, yn(c.preheat, tr('preheat', 'pre-heat on'), null), yn(c.atHome, tr('at_home', 'at home'), tr('away', 'away'))];
+      document.getElementById('state').textContent = parts.filter(Boolean).join(' · '); // state line
+      const age = document.getElementById('age');                           // report age line
+      age.textContent = c.reported ? tr('reported', 'car reported') + ' ' + c.reported : '';
+      age.className = 'row' + (c.readStatus && String(c.readStatus).indexOf('⚠') === 0 ? ' warn' : '');
+      if (c.readStatus && String(c.readStatus).indexOf('⚠') === 0) age.textContent += ' · ' + c.readStatus; // last read failed
+    }
+    // load - one read of the app (never a call to Toyota)
+    function load(Homey) {
+      const ids = Homey.getDeviceIds ? Homey.getDeviceIds() : [];          // car chosen in the Devices setting
+      Homey.api('GET', '/?id=' + encodeURIComponent(ids[0] || ''), {}).then(show).catch(() => {});
+    }
+    // onHomeyReady - Homey calls this when the widget may talk to the app
+    function onHomeyReady(Homey) {
+      H = Homey;                                                            // v1.9.1: keep for tr()
+      load(Homey);                                                          // first read
+      setInterval(() => load(Homey), REFRESH_MS);                           // then every 60 s
+      Homey.ready();                                                        // widget ready to show
+    }
+  </script>
+</body>
+</html>

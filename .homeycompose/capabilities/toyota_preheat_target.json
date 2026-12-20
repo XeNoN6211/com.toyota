@@ -1,0 +1,17 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Pre-heat target",
+    "nl": "Doeltemperatuur voorverwarmen"
+  },
+  "units": {
+    "en": "°C",
+    "nl": "°C"
+  },
+  "decimals": 1,
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "insights": true,
+  "icon": "/assets/capabilities/preheat_target.svg"
+}

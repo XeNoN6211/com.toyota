@@ -1,0 +1,20 @@
+{
+  "type": "boolean",
+  "title": {
+    "en": "At home",
+    "nl": "Thuis"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "insights": true,
+  "insightsTitleTrue": {
+    "en": "Arrived home",
+    "nl": "Thuisgekomen"
+  },
+  "insightsTitleFalse": {
+    "en": "Left home",
+    "nl": "Van huis vertrokken"
+  },
+  "icon": "/assets/capabilities/at_home.svg"
+}

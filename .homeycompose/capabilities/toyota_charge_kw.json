@@ -1,0 +1,18 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Charging power (estimate)",
+    "nl": "Laadvermogen (schatting)",
+    "et": "Laadimisvõimsus (hinnang)"
+  },
+  "units": {
+    "en": "kW",
+    "nl": "kW"
+  },
+  "decimals": 1,
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "insights": true,
+  "icon": "/assets/capabilities/charging.svg"
+}

@@ -1,0 +1,11 @@
+{
+  "type": "string",
+  "title": {
+    "en": "Last command",
+    "nl": "Laatste opdracht"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/capabilities/read_status.svg"
+}

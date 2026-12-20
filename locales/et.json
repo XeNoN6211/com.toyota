@@ -1,0 +1,177 @@
+{
+  "pair": {
+    "no_cars": "Sellel MyToyota kontol ei leitud ühtegi autot. Lisa auto esmalt MyToyota telefonirakendusse.",
+    "wrong_car": "Seda autot pole sellel MyToyota kontol. Logi sisse kontoga, millega auto lisati.",
+    "all_added": "Kõik selle konto autod on juba lisatud.",
+    "dup_car": "Sellel kontol on selle auto jaoks juba oma seade. Kasuta seda või logi sisse kontoga, millele see seade kuulub."
+  },
+  "read": {
+    "busy": "Lugemine juba käib",
+    "none": "puudub",
+    "closed": "kõik suletud",
+    "to_full": "täislaadimiseni __h____m__ min"
+  },
+  "why": {
+    "login": "sisselogimine keelatud",
+    "denied": "andmed keelatud",
+    "net": "vastust pole",
+    "http": "serveri viga",
+    "data": "ootamatu vastus",
+    "auth": "sisselogimise samm ebaõnnestus",
+    "other": "ebaõnnestus",
+    "relogin": "logi uuesti sisse"
+  },
+  "warn": {
+    "login": "MyToyota keeldus sisselogimisest. Lugemine on peatatud, et kontot ei lukustataks. Logi uuesti sisse: vali selle seadme juures Repair.",
+    "denied": "MyToyota lubas sisse logida, kuid keeldus auto andmetest. Kontrolli MyToyota telefonirakenduses, et auto ühendatud teenused on aktiivsed. Järgmine katse 12 tunni pärast.",
+    "backoff": "Toyota pilve ei õnnestunud mitu korda järjest lugeda (__why__). Proovin uuesti kord tunnis.",
+    "slow": "Toyota pilv palus rakendusel päringuid harvemini teha. Lukukontroll käib järgmise tunni jooksul kord tunnis; tavalised lugemised jätkuvad.",
+    "relogin": "MyToyota vajab uut sisselogimist. Vali selle seadme juures Repair ja logi uuesti sisse."
+  },
+  "ph": {
+    "nologin": "Kehtivat sisselogimist veel pole – proovi uuesti pärast auto järgmist lugemist.",
+    "wait": "Peatamiskäsk saadeti vähem kui __s__ sekundit tagasi (seadme seade).",
+    "temp": "Vali temperatuur vahemikus __min__ kuni __max__ °C.",
+    "gap": "Eelsoojendus käivitati vähem kui __min__ minutit tagasi (seadme seade).",
+    "daily": "Eelsoojendus on täna juba __max__ korda käivitatud (seadme seade).",
+    "battery": "Aku on __pct__ % (alla __min__ %) ja auto ei lae – eelsoojendust ei käivitatud.",
+    "notrunning": "Eelsoojendus ei tööta – pole midagi peatada.",
+    "stopdaily": "Eelsoojendus on täna juba __max__ korda peatatud (seadme seade).",
+    "stale": "Auto värsket lugemist pole – eelsoojendust ei käivitatud. Proovi uuesti pärast järgmist lugemist."
+  },
+  "cmd": {
+    "unknown": "Tundmatu käsk.",
+    "gate": {
+      "allow_open": "__cmd__ on välja lülitatud: lülita seadme seadetes sisse 'Allow unlock and opening'.",
+      "allow_engine": "__cmd__ on välja lülitatud: lülita seadme seadetes sisse 'Allow engine start'.",
+      "allow_charge": "__cmd__ on välja lülitatud: lülita seadme seadetes sisse 'Allow charging commands'.",
+      "allow_wake": "__cmd__ on välja lülitatud: lülita seadme seadetes sisse 'Allow waking the car for fresh data'."
+    },
+    "gap": "Käsk saadeti vähem kui __min__ minutit tagasi (seadme seade).",
+    "daily": "Täna on juba __max__ käsku saadetud (seadme seade).",
+    "securegap": "Lukustus- või väljalülituskäsk saadeti vähem kui __s__ sekundit tagasi (seadme seade).",
+    "securedaily": "Täna on juba __max__ lukustus- või väljalülituskäsku saadetud (seadme seade).",
+    "stale": "Auto värsket lugemist pole – käsku ei saadetud. Proovi uuesti pärast järgmist lugemist.",
+    "battery": "Aku on __pct__ % (alla __min__ %) ja auto ei lae – käsku ei saadetud.",
+    "accepted": "__cmd__: Toyota võttis käsu vastu (auto ei anna selle kohta tagasisidet).",
+    "confirmed": "__cmd__: auto kinnitas __s__ s pärast.",
+    "unconfirmed": "__cmd__: saadetud, kuid auto ei teatanud muutusest __s__ s jooksul.",
+    "name": {
+      "lock": "Lukusta auto",
+      "unlock": "Ava auto lukk",
+      "trunk_lock": "Lukusta tagaluuk",
+      "trunk_unlock": "Ava tagaluugi lukk",
+      "hazard_on": "Ohutuled sisse",
+      "hazard_off": "Ohutuled välja",
+      "headlight_on": "Esituled sisse",
+      "headlight_off": "Esituled välja",
+      "horn": "Anna signaali",
+      "buzzer": "Hoiatussumisti",
+      "find": "Leia auto",
+      "ventilation": "Ventilatsioon sisse",
+      "ac_settings": "Kliimaseaded sisse",
+      "engine_start": "Käivita mootor",
+      "engine_stop": "Seiska mootor",
+      "window_open": "Aknad (power-window-on)",
+      "window_off": "Aknad (power-window-off)",
+      "window_close": "Sulge aknad",
+      "charge_now": "Lae kohe",
+      "charge_timer": "Määra auto järgmine laadimine",
+      "fresh_data": "Värsked andmed autolt"
+    },
+    "nohazardoff": "Toyotal pole käsku 'ohutuled välja' – auto lülitab ohutuled ise umbes minuti pärast välja. Midagi ei saadetud.",
+    "offfailed": "__cmd__ ei õnnestunud automaatselt saata – kontrolli auto tulesid.",
+    "badtime": "Vali päev ja algusaeg (ning lõpuaeg valiku 'with end time' puhul).",
+    "fresh": "Värsked andmed: autolt küsiti uut aruannet; rakendus loeb uuesti 30 sekundi pärast (auto vastus võib võtta mitu minutit).",
+    "freshgap": "__cmd__: kõige rohkem kord __min__ minuti jooksul (iga päring äratab auto).",
+    "freshdaily": "__cmd__: kõige rohkem __max__ korda päevas (iga päring äratab auto)."
+  },
+  "rec": {
+    "confirmed": "__cmd__: auto kinnitas __s__ s pärast (__src__, __time__)",
+    "unconfirmed": "__cmd__: auto ei kinnitanud __s__ s jooksul (__src__, __time__)",
+    "accepted": "__cmd__: Toyota võttis vastu __s__ s pärast (__src__, __time__)",
+    "refused": "__cmd__: Toyota keeldus __s__ s pärast (__src__, __time__)",
+    "noanswer": "__cmd__: Toyota ei vastanud (__src__, __time__)",
+    "notsent": "__cmd__: saatmata, äpp keeldus (__src__, __time__)",
+    "src": {
+      "flow": "Flow",
+      "auto": "automaatne väljalülitus",
+      "button": "nupp"
+    },
+    "name": {
+      "preheat_start": "Eelsoojenduse käivitus",
+      "preheat_stop": "Eelsoojenduse peatamine"
+    },
+    "error": "__cmd__: ebaõnnestus __s__ s pärast (__src__, __time__)"
+  },
+  "set": {
+    "range": "Vali __min__ kuni __max__ minutit."
+  },
+  "tl": {
+    "stale": "Autolt pole üle 24 tunni uusi andmeid tulnud. Kontrolli MyToyota rakenduses, et auto ühendatud teenused on aktiivsed.",
+    "cmd": "__cmd__ ei õnnestunud: __why__"
+  },
+  "part": {
+    "driver_door": "juhi uks",
+    "passenger_door": "kõrvalistuja uks",
+    "rear_left_door": "vasak tagauks",
+    "rear_right_door": "parem tagauks",
+    "tailgate": "tagaluuk",
+    "bonnet": "kapott",
+    "driver_window": "juhi aken",
+    "passenger_window": "kõrvalistuja aken",
+    "rear_left_window": "vasak tagaaken",
+    "rear_right_window": "parem tagaaken",
+    "steering": "rool",
+    "driver_seat": "juhi iste",
+    "passenger_seat": "kõrvalistuja iste",
+    "rear_left_seat": "vasak tagaiste",
+    "rear_right_seat": "parem tagaiste",
+    "defroster": "esiklaasi soojendus",
+    "rear_window": "tagaklaasi soojendus"
+  },
+  "err": {
+    "login": "MyToyota keeldus sisselogimisest.",
+    "denied": "MyToyota keeldus auto andmetest.",
+    "net": "Toyota pilv ei vastanud.",
+    "http": "Toyota pilv vastas veaga (__detail__).",
+    "data": "Toyota pilv andis ootamatu vastuse (__detail__).",
+    "auth": "Sisselogimise samm ebaõnnestus – proovi hiljem uuesti.",
+    "relogin": "MyToyota vajab uut sisselogimist: vali selle seadme juures Repair.",
+    "skip": "Kehtivat sisselogimist veel pole – proovi uuesti pärast auto järgmist lugemist.",
+    "refused": "Auto keeldus käsust (__detail__).",
+    "rate": "Toyota pilv palus rakendusel aeglasemalt lugeda – proovi hiljem uuesti.",
+    "other": "Ebaõnnestus (__detail__)."
+  },
+  "settings": {
+    "title": "Diagnostika",
+    "subtitle": "Iga auto olek toe jaoks. Selles pole e-posti, parooli, sisselogimise võtmeid ega asukohta.",
+    "loading": "Laadimine...",
+    "share": "Jagamiseks: puuduta allolevat teksti, et see kogu valida, kopeeri see ja kleebi foorumisse või GitHubi teatesse.",
+    "refresh": "Värskenda",
+    "last_read": "Viimane lugemine",
+    "ok": "OK",
+    "failed": "ebaõnnestus",
+    "at": "kell",
+    "reported": "Auto viimane teade",
+    "min_ago": "min tagasi",
+    "login": "Sisselogimine",
+    "blocked": "peatatud – kasuta Repair",
+    "missing": "puudub – kasuta Repair",
+    "valid_until": "kehtib kuni",
+    "fails": "Tõrkeid järjest",
+    "no_cars": "Autosid pole veel lisatud.",
+    "read_failed": "Lugeda ei õnnestunud: "
+  },
+  "widget": {
+    "choose": "Vali auto",
+    "charging": "laeb",
+    "locked": "lukus",
+    "unlocked": "lukust lahti",
+    "open": "avatud",
+    "preheat": "eelsoojendus sees",
+    "at_home": "kodus",
+    "away": "eemal",
+    "reported": "auto teatas"
+  }
+}

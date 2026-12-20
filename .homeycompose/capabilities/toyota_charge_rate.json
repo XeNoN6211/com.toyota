@@ -1,0 +1,18 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Charging speed (estimate)",
+    "nl": "Laadsnelheid (schatting)",
+    "et": "Laadimiskiirus (hinnang)"
+  },
+  "units": {
+    "en": "%/h",
+    "nl": "%/u"
+  },
+  "decimals": 1,
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "insights": true,
+  "icon": "/assets/capabilities/charging.svg"
+}

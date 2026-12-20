@@ -1,0 +1,130 @@
+{
+  "name": {
+    "en": "Car",
+    "nl": "Auto"
+  },
+  "class": "car",
+  "energy": {
+    "electricCar": true
+  },
+  "capabilities": [
+    "measure_battery",
+    "toyota_range",
+    "toyota_charging",
+    "ev_charging_state",
+    "alarm_battery",
+    "toyota_charge_info",
+    "toyota_odometer",
+    "toyota_km_today",
+    "toyota_at_home",
+    "toyota_home_distance",
+    "toyota_preheat",
+    "toyota_cabin_temperature",
+    "toyota_preheat_target",
+    "toyota_heaters",
+    "toyota_locked",
+    "toyota_open",
+    "toyota_car_reported",
+    "toyota_read_status",
+    "toyota_last_command",
+    "toyota_btn_lock",
+    "toyota_btn_unlock",
+    "toyota_btn_hazard_on",
+    "toyota_btn_horn",
+    "toyota_btn_buzzer",
+    "toyota_btn_trunk_unlock",
+    "toyota_btn_trunk_lock",
+    "toyota_btn_charge_now",
+    "toyota_btn_preheat_start",
+    "toyota_btn_preheat_stop"
+  ],
+  "capabilitiesOptions": {
+    "measure_battery": {
+      "decimals": 0
+    }
+  },
+  "platforms": [
+    "local"
+  ],
+  "connectivity": [
+    "cloud"
+  ],
+  "images": {
+    "small": "/drivers/car/assets/images/small.png",
+    "large": "/drivers/car/assets/images/large.png",
+    "xlarge": "/drivers/car/assets/images/xlarge.png"
+  },
+  "pair": [
+    {
+      "id": "intro",
+      "navigation": {
+        "next": "login_credentials"
+      }
+    },
+    {
+      "id": "login_credentials",
+      "template": "login_credentials",
+      "options": {
+        "title": {
+          "en": "Log in with your MyToyota account",
+          "nl": "Log in met je MyToyota-account"
+        },
+        "usernameLabel": {
+          "en": "E-mail address",
+          "nl": "E-mailadres"
+        },
+        "usernamePlaceholder": {
+          "en": "you@example.com",
+          "nl": "jij@voorbeeld.nl"
+        },
+        "passwordLabel": {
+          "en": "Password",
+          "nl": "Wachtwoord"
+        },
+        "passwordPlaceholder": {
+          "en": "Password",
+          "nl": "Wachtwoord"
+        }
+      }
+    },
+    {
+      "id": "list_devices",
+      "template": "list_devices",
+      "navigation": {
+        "next": "add_devices"
+      }
+    },
+    {
+      "id": "add_devices",
+      "template": "add_devices"
+    }
+  ],
+  "repair": [
+    {
+      "id": "login_credentials",
+      "template": "login_credentials",
+      "options": {
+        "title": {
+          "en": "Log in again with your MyToyota account",
+          "nl": "Log opnieuw in met je MyToyota-account"
+        },
+        "usernameLabel": {
+          "en": "E-mail address",
+          "nl": "E-mailadres"
+        },
+        "usernamePlaceholder": {
+          "en": "you@example.com",
+          "nl": "jij@voorbeeld.nl"
+        },
+        "passwordLabel": {
+          "en": "Password",
+          "nl": "Wachtwoord"
+        },
+        "passwordPlaceholder": {
+          "en": "Password",
+          "nl": "Wachtwoord"
+        }
+      }
+    }
+  ]
+}

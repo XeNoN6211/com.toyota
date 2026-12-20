@@ -1,0 +1,2633 @@
+{
+  "_comment": "This file is generated. Please edit .homeycompose/app.json instead.",
+  "id": "com.toyota",
+  "version": "1.9.3",
+  "compatibility": ">=12.4.5",
+  "sdk": 3,
+  "runtime": "nodejs",
+  "platforms": [
+    "local"
+  ],
+  "name": {
+    "en": "Toyota",
+    "nl": "Toyota"
+  },
+  "description": {
+    "en": "Your car's charge, range and whereabouts, ready for your Flows",
+    "nl": "De lading, actieradius en plek van je auto, klaar voor je Flows"
+  },
+  "category": [
+    "energy"
+  ],
+  "tags": {
+    "en": [
+      "toyota",
+      "mytoyota",
+      "bz4x",
+      "electric car",
+      "ev",
+      "battery",
+      "range",
+      "odometer"
+    ]
+  },
+  "permissions": [
+    "homey:manager:geolocation"
+  ],
+  "brandColor": "#B00A16",
+  "images": {
+    "small": "/assets/images/small.jpg",
+    "large": "/assets/images/large.jpg",
+    "xlarge": "/assets/images/xlarge.jpg"
+  },
+  "author": {
+    "name": "Rene M."
+  },
+  "contributors": {
+    "developers": [
+      {
+        "name": "Rene M."
+      },
+      {
+        "name": "Paul Persoon-van Klooster"
+      },
+      {
+        "name": "pytoyoda contributors (MyToyota Europe login flow, MIT licence)"
+      }
+    ]
+  },
+  "source": "https://github.com/Rrrr4321/com.toyota",
+  "homepage": "https://github.com/Rrrr4321/com.toyota#readme",
+  "bugs": {
+    "url": "https://github.com/Rrrr4321/com.toyota/issues"
+  },
+  "support": "https://github.com/Rrrr4321/com.toyota/issues",
+  "homeyCommunityTopicId": 162841,
+  "api": {
+    "getCommands": {
+      "method": "GET",
+      "path": "/commands"
+    },
+    "getDiagnostics": {
+      "method": "GET",
+      "path": "/diagnostics"
+    }
+  },
+  "flow": {
+    "triggers": [
+      {
+        "id": "car_read",
+        "title": {
+          "en": "Car data was read",
+          "nl": "Autogegevens zijn uitgelezen"
+        },
+        "hint": {
+          "en": "Runs after every read of the car (at most once per read interval). On a failed read the last known values come again, with the reason in 'Last read'.",
+          "nl": "Na elke uitlezing van de auto (hoogstens één keer per uitleesinterval). Mislukt het uitlezen, dan komen de laatst bekende waarden opnieuw, met de reden in 'Laatst uitgelezen'."
+        },
+        "tokens": [
+          {
+            "name": "battery",
+            "type": "number",
+            "title": {
+              "en": "Battery %",
+              "nl": "Batterij %"
+            },
+            "example": 64
+          },
+          {
+            "name": "battery_known",
+            "type": "boolean",
+            "title": {
+              "en": "Battery known",
+              "nl": "Batterij bekend"
+            },
+            "example": true
+          },
+          {
+            "name": "range_km",
+            "type": "number",
+            "title": {
+              "en": "Range km",
+              "nl": "Actieradius km"
+            },
+            "example": 280
+          },
+          {
+            "name": "odometer_km",
+            "type": "number",
+            "title": {
+              "en": "Odometer km",
+              "nl": "Kilometerstand km"
+            },
+            "example": 12345
+          },
+          {
+            "name": "km_today",
+            "type": "number",
+            "title": {
+              "en": "Driven today km",
+              "nl": "Vandaag gereden km"
+            },
+            "example": 21.6
+          },
+          {
+            "name": "home_km",
+            "type": "number",
+            "title": {
+              "en": "Distance from home km",
+              "nl": "Afstand tot thuis km"
+            },
+            "example": 0.1
+          },
+          {
+            "name": "at_home",
+            "type": "boolean",
+            "title": {
+              "en": "At home",
+              "nl": "Thuis"
+            },
+            "example": true
+          },
+          {
+            "name": "charging",
+            "type": "boolean",
+            "title": {
+              "en": "Charging",
+              "nl": "Laden"
+            },
+            "example": false
+          },
+          {
+            "name": "charging_status",
+            "type": "string",
+            "title": {
+              "en": "Charging status",
+              "nl": "Laadstatus"
+            },
+            "example": "charging – 1 h 20 min to full"
+          },
+          {
+            "name": "cabin_c",
+            "type": "number",
+            "title": {
+              "en": "Cabin temperature °C",
+              "nl": "Temperatuur in de auto °C"
+            },
+            "example": 19.5
+          },
+          {
+            "name": "preheat_target_c",
+            "type": "number",
+            "title": {
+              "en": "Pre-heat target °C",
+              "nl": "Doeltemperatuur voorverwarmen °C"
+            },
+            "example": 21
+          },
+          {
+            "name": "preheat_running",
+            "type": "boolean",
+            "title": {
+              "en": "Pre-heat running",
+              "nl": "Voorverwarmen aan"
+            },
+            "example": false
+          },
+          {
+            "name": "heaters",
+            "type": "string",
+            "title": {
+              "en": "Heaters on",
+              "nl": "Verwarming aan"
+            },
+            "example": "driver seat, steering"
+          },
+          {
+            "name": "read_status",
+            "type": "string",
+            "title": {
+              "en": "Last read",
+              "nl": "Laatst uitgelezen"
+            },
+            "example": "✓ 21:45"
+          },
+          {
+            "name": "read_ok",
+            "type": "boolean",
+            "title": {
+              "en": "Read succeeded",
+              "nl": "Uitlezen gelukt"
+            },
+            "example": true
+          },
+          {
+            "name": "location_known",
+            "type": "boolean",
+            "title": {
+              "en": "Position known",
+              "nl": "Positie bekend"
+            },
+            "example": true
+          },
+          {
+            "name": "locked",
+            "type": "boolean",
+            "title": {
+              "en": "Locked",
+              "nl": "Op slot"
+            },
+            "example": true
+          },
+          {
+            "name": "lock_known",
+            "type": "boolean",
+            "title": {
+              "en": "Lock state known",
+              "nl": "Slotstatus bekend"
+            },
+            "example": true
+          },
+          {
+            "name": "open",
+            "type": "string",
+            "title": {
+              "en": "Open doors / windows",
+              "nl": "Open portieren / ramen"
+            },
+            "example": "all closed"
+          },
+          {
+            "name": "data_age_min",
+            "type": "number",
+            "title": {
+              "en": "Data age (min)",
+              "nl": "Ouderdom gegevens (min)"
+            },
+            "example": 12
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "title": {
+              "en": "Latitude",
+              "nl": "Breedtegraad"
+            },
+            "example": 52.1
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "title": {
+              "en": "Longitude",
+              "nl": "Lengtegraad"
+            },
+            "example": 5.1
+          },
+          {
+            "name": "charge_rate_pct_h",
+            "type": "number",
+            "title": {
+              "en": "Charging speed estimate (%/h, 0 = unknown)",
+              "nl": "Geschatte laadsnelheid (%/u, 0 = onbekend)"
+            },
+            "example": 11.5
+          },
+          {
+            "name": "charge_kw",
+            "type": "number",
+            "title": {
+              "en": "Charging power estimate (kW, 0 = unknown)",
+              "nl": "Geschat laadvermogen (kW, 0 = onbekend)"
+            },
+            "example": 8.2
+          }
+        ],
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car"
+          }
+        ]
+      },
+      {
+        "id": "read_failed",
+        "title": {
+          "en": "Reading the car failed",
+          "nl": "Uitlezen van de auto is mislukt"
+        },
+        "hint": {
+          "en": "Runs when the Toyota cloud could not be read. The device keeps its last known values.",
+          "nl": "Als de Toyota-cloud niet uitgelezen kon worden. Het apparaat houdt de laatst bekende waarden."
+        },
+        "tokens": [
+          {
+            "name": "reason",
+            "type": "string",
+            "title": {
+              "en": "Reason",
+              "nl": "Reden"
+            },
+            "example": "no answer"
+          }
+        ],
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car"
+          }
+        ]
+      },
+      {
+        "id": "read_failing",
+        "title": {
+          "en": "Reading keeps failing",
+          "nl": "Uitlezen blijft mislukken"
+        },
+        "hint": {
+          "en": "Runs once when the car can no longer be read: 3 failed reads in a row (the app then reads every hour), a refused login, or car data refused. Runs again only after reading has worked again.",
+          "nl": "Eén keer als de auto niet meer uitgelezen kan worden: 3 mislukte uitlezingen op rij (de app leest dan elk uur), een geweigerde login of geweigerde autogegevens. Pas weer nadat uitlezen opnieuw gelukt is."
+        },
+        "tokens": [
+          {
+            "name": "reason",
+            "type": "string",
+            "title": {
+              "en": "Reason",
+              "nl": "Reden"
+            },
+            "example": "server error"
+          }
+        ],
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car"
+          }
+        ]
+      },
+      {
+        "id": "read_ok_again",
+        "title": {
+          "en": "Reading works again",
+          "nl": "Uitlezen werkt weer"
+        },
+        "hint": {
+          "en": "Runs once when the car is read again after \"Reading keeps failing\".",
+          "nl": "Eén keer als de auto weer uitgelezen wordt na \"Uitlezen blijft mislukken\"."
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car"
+          }
+        ]
+      },
+      {
+        "id": "command_done",
+        "title": {
+          "en": "A car command finished",
+          "nl": "Een opdracht aan de auto is klaar"
+        },
+        "hint": {
+          "en": "Runs after every lock / unlock / command / charging card of this car, also when it was refused or not confirmed.",
+          "nl": "Na elke kaart voor vergrendelen / ontgrendelen / opdracht / laden van deze auto, ook als die geweigerd of niet bevestigd is."
+        },
+        "tokens": [
+          {
+            "name": "command",
+            "type": "string",
+            "title": {
+              "en": "Command",
+              "nl": "Opdracht"
+            },
+            "example": "Lock the car"
+          },
+          {
+            "name": "ok",
+            "type": "boolean",
+            "title": {
+              "en": "Done",
+              "nl": "Gelukt"
+            }
+          },
+          {
+            "name": "result",
+            "type": "string",
+            "title": {
+              "en": "Result",
+              "nl": "Resultaat"
+            },
+            "example": "Lock the car: confirmed by the car after 12 s"
+          }
+        ],
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car"
+          }
+        ]
+      },
+      {
+        "id": "toyota_range_changed",
+        "title": {
+          "en": "The range changed",
+          "nl": "De actieradius is veranderd"
+        },
+        "tokens": [
+          {
+            "name": "toyota_range",
+            "type": "number",
+            "title": {
+              "en": "Range km",
+              "nl": "Actieradius km"
+            },
+            "example": 280
+          }
+        ],
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car&capabilities=toyota_range"
+          }
+        ]
+      },
+      {
+        "id": "toyota_odometer_changed",
+        "title": {
+          "en": "The odometer changed",
+          "nl": "De kilometerstand is veranderd"
+        },
+        "tokens": [
+          {
+            "name": "toyota_odometer",
+            "type": "number",
+            "title": {
+              "en": "Odometer km",
+              "nl": "Kilometerstand km"
+            },
+            "example": 12345
+          }
+        ],
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car"
+          }
+        ]
+      },
+      {
+        "id": "toyota_at_home_true",
+        "title": {
+          "en": "The car arrived home",
+          "nl": "De auto is thuisgekomen"
+        },
+        "hint": {
+          "en": "Based on the car's last parked position, so it shows after the car has parked and reported.",
+          "nl": "Op basis van de laatste parkeerplek, dus zichtbaar nadat de auto geparkeerd is en zich gemeld heeft."
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car"
+          }
+        ]
+      },
+      {
+        "id": "toyota_at_home_false",
+        "title": {
+          "en": "The car left home",
+          "nl": "De auto is van huis vertrokken"
+        },
+        "hint": {
+          "en": "Based on the car's last reported position.",
+          "nl": "Op basis van de laatst gemelde positie van de auto."
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car"
+          }
+        ]
+      },
+      {
+        "id": "toyota_charging_true",
+        "title": {
+          "en": "Charging started",
+          "nl": "Laden begonnen"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car&capabilities=toyota_charging"
+          }
+        ]
+      },
+      {
+        "id": "toyota_charging_false",
+        "title": {
+          "en": "Charging stopped",
+          "nl": "Laden gestopt"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car&capabilities=toyota_charging"
+          }
+        ]
+      },
+      {
+        "id": "toyota_preheat_true",
+        "title": {
+          "en": "Pre-heat started",
+          "nl": "Voorverwarmen begonnen"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car"
+          }
+        ]
+      },
+      {
+        "id": "toyota_preheat_false",
+        "title": {
+          "en": "Pre-heat stopped",
+          "nl": "Voorverwarmen gestopt"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car"
+          }
+        ]
+      },
+      {
+        "id": "toyota_locked_true",
+        "title": {
+          "en": "The car was locked",
+          "nl": "De auto is op slot gegaan"
+        },
+        "hint": {
+          "en": "From the car's last status report, so it shows after the car has reported (it is not woken up).",
+          "nl": "Uit de laatste statusmelding van de auto, dus zichtbaar nadat de auto zich gemeld heeft (de auto wordt niet gewekt)."
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car"
+          }
+        ]
+      },
+      {
+        "id": "toyota_locked_false",
+        "title": {
+          "en": "The car was unlocked",
+          "nl": "De auto is van het slot gegaan"
+        },
+        "hint": {
+          "en": "From the car's last status report, so it shows after the car has reported (it is not woken up).",
+          "nl": "Uit de laatste statusmelding van de auto, dus zichtbaar nadat de auto zich gemeld heeft (de auto wordt niet gewekt)."
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car"
+          }
+        ]
+      },
+      {
+        "id": "toyota_open_changed",
+        "title": {
+          "en": "Open doors / windows changed",
+          "nl": "Open portieren / ramen zijn veranderd"
+        },
+        "tokens": [
+          {
+            "name": "toyota_open",
+            "type": "string",
+            "title": {
+              "en": "Open doors / windows",
+              "nl": "Open portieren / ramen"
+            },
+            "example": "driver window"
+          }
+        ],
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car"
+          }
+        ]
+      },
+      {
+        "id": "toyota_fuel_changed",
+        "title": {
+          "en": "The fuel level changed",
+          "nl": "Het brandstofniveau is veranderd"
+        },
+        "hint": {
+          "en": "Cars with a fuel tank (hybrid / petrol). From the car's last report, at every read.",
+          "nl": "Auto's met een brandstoftank (hybride / benzine). Uit de laatste melding van de auto, bij elke uitlezing."
+        },
+        "tokens": [
+          {
+            "name": "toyota_fuel",
+            "type": "number",
+            "title": {
+              "en": "Fuel %",
+              "nl": "Brandstof %"
+            },
+            "example": 45
+          }
+        ],
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car&capabilities=toyota_fuel"
+          }
+        ]
+      },
+      {
+        "id": "fuel_below",
+        "title": {
+          "en": "The fuel level dropped below",
+          "nl": "Het brandstofniveau is gezakt onder"
+        },
+        "titleFormatted": {
+          "en": "The fuel level dropped below [[level]] %",
+          "nl": "Het brandstofniveau is gezakt onder [[level]] %"
+        },
+        "hint": {
+          "en": "Runs once when the fuel level goes from at or above this level to below it. Cars with a fuel tank (hybrid / petrol).",
+          "nl": "Eén keer als het brandstofniveau van op of boven dit niveau naar eronder gaat. Auto's met een brandstoftank (hybride / benzine)."
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car&capabilities=toyota_fuel"
+          },
+          {
+            "name": "level",
+            "type": "number",
+            "min": 1,
+            "max": 100,
+            "step": 1,
+            "placeholder": {
+              "en": "20",
+              "nl": "20"
+            },
+            "title": {
+              "en": "Level",
+              "nl": "Niveau"
+            }
+          }
+        ],
+        "tokens": [
+          {
+            "name": "fuel",
+            "type": "number",
+            "title": {
+              "en": "Fuel %",
+              "nl": "Brandstof %"
+            },
+            "example": 18
+          }
+        ]
+      },
+      {
+        "id": "toyota_fuel_range_changed",
+        "title": {
+          "en": "The range on fuel changed",
+          "nl": "De actieradius op brandstof is veranderd"
+        },
+        "hint": {
+          "en": "Cars with a fuel tank (hybrid / petrol). From the car's last report, at every read.",
+          "nl": "Auto's met een brandstoftank (hybride / benzine). Uit de laatste melding van de auto, bij elke uitlezing."
+        },
+        "tokens": [
+          {
+            "name": "toyota_fuel_range",
+            "type": "number",
+            "title": {
+              "en": "Range on fuel km",
+              "nl": "Actieradius op brandstof km"
+            },
+            "example": 380
+          }
+        ],
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car&capabilities=toyota_fuel_range"
+          }
+        ]
+      },
+      {
+        "id": "toyota_warnings_changed",
+        "title": {
+          "en": "The number of warning lights changed",
+          "nl": "Het aantal waarschuwingslampjes is veranderd"
+        },
+        "hint": {
+          "en": "How many warning lights the car reports (0 = none). Cars with a fuel tank (hybrid / petrol).",
+          "nl": "Hoeveel waarschuwingslampjes de auto meldt (0 = geen). Auto's met een brandstoftank (hybride / benzine)."
+        },
+        "tokens": [
+          {
+            "name": "toyota_warnings",
+            "type": "number",
+            "title": {
+              "en": "Warning lights",
+              "nl": "Waarschuwingslampjes"
+            },
+            "example": 1
+          }
+        ],
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car&capabilities=toyota_warnings"
+          }
+        ]
+      },
+      {
+        "id": "trip_ended",
+        "title": {
+          "en": "A trip ended",
+          "nl": "Een rit is afgelopen"
+        },
+        "hint": {
+          "en": "Only when 'Trips in Flows' is on in the device settings. Runs once for each new trip Toyota has, shortly after the car has driven (it can take one or two reads). No route or position.",
+          "nl": "Alleen als 'Ritten in Flows' aan staat in de apparaatinstellingen. Eén keer voor elke nieuwe rit bij Toyota, kort nadat de auto gereden heeft (dat kan één of twee uitlezingen duren). Zonder route of positie."
+        },
+        "tokens": [
+          {
+            "name": "distance_km",
+            "type": "number",
+            "title": {
+              "en": "Distance (km)",
+              "nl": "Afstand (km)"
+            },
+            "example": 15.2
+          },
+          {
+            "name": "duration_min",
+            "type": "number",
+            "title": {
+              "en": "Duration (min)",
+              "nl": "Duur (min)"
+            },
+            "example": 14
+          },
+          {
+            "name": "avg_kmh",
+            "type": "number",
+            "title": {
+              "en": "Average speed (km/h)",
+              "nl": "Gemiddelde snelheid (km/u)"
+            },
+            "example": 65
+          },
+          {
+            "name": "max_kmh",
+            "type": "number",
+            "title": {
+              "en": "Top speed (km/h, 0 = not sent)",
+              "nl": "Topsnelheid (km/u, 0 = niet doorgegeven)"
+            },
+            "example": 110
+          },
+          {
+            "name": "fuel_l100",
+            "type": "number",
+            "title": {
+              "en": "Fuel use (l/100 km, hybrids)",
+              "nl": "Brandstofverbruik (l/100 km, hybrides)"
+            },
+            "example": 4.8
+          },
+          {
+            "name": "ev_pct",
+            "type": "number",
+            "title": {
+              "en": "Share on electricity (%)",
+              "nl": "Aandeel elektrisch (%)"
+            },
+            "example": 87
+          },
+          {
+            "name": "score",
+            "type": "number",
+            "title": {
+              "en": "Driving score",
+              "nl": "Rijscore"
+            },
+            "example": 65
+          },
+          {
+            "name": "started",
+            "type": "string",
+            "title": {
+              "en": "Started (HH:MM)",
+              "nl": "Begonnen (UU:MM)"
+            },
+            "example": "08:05"
+          },
+          {
+            "name": "ended",
+            "type": "string",
+            "title": {
+              "en": "Ended (HH:MM)",
+              "nl": "Geëindigd (UU:MM)"
+            },
+            "example": "08:19"
+          }
+        ],
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car"
+          }
+        ]
+      }
+    ],
+    "conditions": [
+      {
+        "id": "is_at_home",
+        "title": {
+          "en": "The car !{{is|is not}} at home",
+          "nl": "De auto !{{is|is niet}} thuis"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car"
+          }
+        ]
+      },
+      {
+        "id": "is_charging",
+        "title": {
+          "en": "The car !{{is|is not}} charging",
+          "nl": "De auto !{{is|is niet}} aan het laden"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car&capabilities=toyota_charging"
+          }
+        ]
+      },
+      {
+        "id": "is_preheating",
+        "title": {
+          "en": "Pre-heat !{{is|is not}} running",
+          "nl": "Voorverwarmen !{{staat|staat niet}} aan"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car"
+          }
+        ]
+      },
+      {
+        "id": "is_locked",
+        "title": {
+          "en": "The car !{{is|is not}} locked",
+          "nl": "De auto !{{is|is niet}} op slot"
+        },
+        "hint": {
+          "en": "From the car's last status report. A car that does not report its locks counts as not locked.",
+          "nl": "Uit de laatste statusmelding van de auto. Een auto die zijn sloten niet meldt, telt als niet op slot."
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car"
+          }
+        ]
+      },
+      {
+        "id": "data_older",
+        "title": {
+          "en": "The car's data !{{is|is not}} older than",
+          "nl": "De gegevens van de auto !{{zijn|zijn niet}} ouder dan"
+        },
+        "titleFormatted": {
+          "en": "The car's data !{{is|is not}} older than [[minutes]] minutes",
+          "nl": "De gegevens van de auto !{{zijn|zijn niet}} ouder dan [[minutes]] minuten"
+        },
+        "hint": {
+          "en": "Counts from 'Car last reported': when the car itself last sent its values to the Toyota cloud. Use it to skip a decision on old values, for example before starting to charge. No values yet counts as older.",
+          "nl": "Telt vanaf 'Laatste melding van de auto': wanneer de auto zelf zijn waarden het laatst naar de Toyota-cloud stuurde. Handig om geen beslissing op oude waarden te nemen, bijvoorbeeld voor het starten met laden. Nog geen waarden telt als ouder."
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car"
+          },
+          {
+            "name": "minutes",
+            "type": "number",
+            "min": 1,
+            "max": 1440,
+            "step": 1,
+            "placeholder": {
+              "en": "30",
+              "nl": "30"
+            },
+            "title": {
+              "en": "Minutes",
+              "nl": "Minuten"
+            }
+          }
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "preheat_start",
+        "title": {
+          "en": "Start pre-heat",
+          "nl": "Voorverwarmen starten"
+        },
+        "titleFormatted": {
+          "en": "Start pre-heat at [[temperature]] °C",
+          "nl": "Voorverwarmen starten op [[temperature]] °C"
+        },
+        "hint": {
+          "en": "Starts the car's cabin pre-heat at this temperature; how long it runs and which seat / steering / window heaters are used follow the car's own settings (MyToyota app). Sends a command to the car, which wakes it up (12 V battery): the device settings set the minutes between starts, a daily maximum and the lowest battery % (unless the car is charging). The car can still refuse, for example when a door is unlocked or open.",
+          "nl": "Start het voorverwarmen van het interieur op deze temperatuur; hoe lang en welke stoel-, stuur- en ruitverwarming volgen de eigen instellingen van de auto (MyToyota-app). Stuurt een opdracht naar de auto, die daarvan wakker wordt (12V-accu): de apparaatinstellingen bepalen de minuten tussen starts, een maximum per dag en het laagste batterijpercentage (behalve als de auto laadt). De auto kan nog weigeren, bijvoorbeeld als een portier niet op slot of open is."
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car"
+          },
+          {
+            "name": "temperature",
+            "type": "number",
+            "min": 16,
+            "max": 30,
+            "step": 0.5,
+            "placeholder": {
+              "en": "21",
+              "nl": "21"
+            },
+            "title": {
+              "en": "Temperature °C",
+              "nl": "Temperatuur °C"
+            }
+          }
+        ]
+      },
+      {
+        "id": "preheat_stop",
+        "title": {
+          "en": "Stop pre-heat",
+          "nl": "Voorverwarmen stoppen"
+        },
+        "hint": {
+          "en": "Sends a stop command to the car (this wakes it up). Only while pre-heat is running (or shortly after a start from this app); the lock / off limits in the device settings apply (default 20 seconds apart, 20 a day).",
+          "nl": "Stuurt een stopopdracht naar de auto (die wordt daarvan wakker). Alleen als voorverwarmen aan staat (of kort na een start vanuit deze app); de limieten voor vergrendelen / uitzetten in de apparaatinstellingen gelden (standaard 20 seconden ertussen, 20 per dag)."
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car"
+          }
+        ]
+      },
+      {
+        "id": "car_lock",
+        "title": {
+          "en": "Lock the car",
+          "nl": "Auto vergrendelen"
+        },
+        "hint": {
+          "en": "Locks the doors. The card waits until the car reports it (device setting, default 60 s) and fails if it does not. Each command wakes the car (12 V battery). Locking has its own limits in the device settings (lock / off commands per day and seconds between them), so the normal command limits never block it.",
+          "nl": "Vergrendelt de portieren. De kaart wacht tot de auto het meldt (apparaatinstelling, standaard 60 s) en mislukt als dat niet gebeurt. Elke opdracht maakt de auto wakker (12V-accu). Vergrendelen heeft eigen limieten in de apparaatinstellingen (vergrendel- / uit-opdrachten per dag en seconden ertussen), dus de gewone opdrachtlimieten houden het nooit tegen."
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car"
+          }
+        ]
+      },
+      {
+        "id": "car_unlock",
+        "title": {
+          "en": "Unlock the car",
+          "nl": "Auto ontgrendelen"
+        },
+        "hint": {
+          "en": "Unlocks the doors. Only works when 'Allow unlock and opening' is switched on in the device settings (off by default). The card waits until the car reports it (device setting, default 60 s) and fails if it does not. Each command wakes the car (12 V battery) and counts toward the limits in the device settings.",
+          "nl": "Ontgrendelt de portieren. Werkt alleen als 'Ontgrendelen en openen toestaan' aan staat in de apparaatinstellingen (standaard uit). De kaart wacht tot de auto het meldt (apparaatinstelling, standaard 60 s) en mislukt als dat niet gebeurt. Elke opdracht maakt de auto wakker (12V-accu) en telt mee voor de limieten in de apparaatinstellingen."
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car"
+          }
+        ]
+      },
+      {
+        "id": "car_command",
+        "title": {
+          "en": "Send a command to the car",
+          "nl": "Een opdracht naar de auto sturen"
+        },
+        "titleFormatted": {
+          "en": "Send [[command]] to the car",
+          "nl": "[[command]] naar de auto sturen"
+        },
+        "hint": {
+          "en": "Sends one remote command. Not every car supports every command; Toyota's reason is shown when the car refuses (for example windows and 'find' are refused for many European cars). Lights, horn and buzzer are not reported back by the car, so the card ends as 'accepted'. Hazard lights go off by themselves after about a minute (the car does this; Toyota has no 'hazard lights off'). Headlights switched on here are switched off after the time in the device settings (default 5 minutes). Each command wakes the car (12 V battery) and counts toward the limits in the device settings.",
+          "nl": "Stuurt één opdracht op afstand. Niet elke auto kan elke opdracht; weigert de auto, dan zie je de reden van Toyota (ramen en 'zoeken' worden bijvoorbeeld bij veel Europese auto's geweigerd). Lichten, claxon en zoemer meldt de auto niet terug, dus de kaart eindigt als 'geaccepteerd'. Alarmlichten gaan na ongeveer een minuut vanzelf uit (dat doet de auto; Toyota heeft geen 'alarmlichten uit'). Koplampen die je hier aanzet, gaan uit na de tijd in de apparaatinstellingen (standaard 5 minuten). Elke opdracht maakt de auto wakker (12V-accu) en telt mee voor de limieten in de apparaatinstellingen."
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car"
+          },
+          {
+            "name": "command",
+            "type": "dropdown",
+            "title": {
+              "en": "Command",
+              "nl": "Opdracht"
+            },
+            "values": [
+              {
+                "id": "hazard_on",
+                "label": {
+                  "en": "Hazard lights on - the car switches them off itself",
+                  "nl": "Alarmlichten aan - de auto zet ze zelf weer uit"
+                }
+              },
+              {
+                "id": "headlight_on",
+                "label": {
+                  "en": "Headlights on",
+                  "nl": "Koplampen aan"
+                }
+              },
+              {
+                "id": "headlight_off",
+                "label": {
+                  "en": "Headlights off",
+                  "nl": "Koplampen uit"
+                }
+              },
+              {
+                "id": "horn",
+                "label": {
+                  "en": "Sound the horn",
+                  "nl": "Claxonneren"
+                }
+              },
+              {
+                "id": "buzzer",
+                "label": {
+                  "en": "Warning buzzer",
+                  "nl": "Waarschuwingszoemer"
+                }
+              },
+              {
+                "id": "find",
+                "label": {
+                  "en": "Find the car (lights / horn)",
+                  "nl": "Auto zoeken (lichten / claxon)"
+                }
+              },
+              {
+                "id": "trunk_lock",
+                "label": {
+                  "en": "Lock the tailgate",
+                  "nl": "Achterklep vergrendelen"
+                }
+              },
+              {
+                "id": "trunk_unlock",
+                "label": {
+                  "en": "Unlock the tailgate (needs the unlock setting)",
+                  "nl": "Achterklep ontgrendelen (vraagt de ontgrendel-instelling)"
+                }
+              },
+              {
+                "id": "ventilation",
+                "label": {
+                  "en": "Ventilation on",
+                  "nl": "Ventilatie aan"
+                }
+              },
+              {
+                "id": "ac_settings",
+                "label": {
+                  "en": "Climate: apply saved settings (ac-settings-on)",
+                  "nl": "Klimaat: opgeslagen instellingen toepassen (ac-settings-on)"
+                }
+              },
+              {
+                "id": "engine_start",
+                "label": {
+                  "en": "Start the engine - hybrid / petrol (needs the engine setting)",
+                  "nl": "Motor starten - hybride / benzine (vraagt de motor-instelling)"
+                }
+              },
+              {
+                "id": "engine_stop",
+                "label": {
+                  "en": "Stop the engine",
+                  "nl": "Motor stoppen"
+                }
+              },
+              {
+                "id": "window_close",
+                "label": {
+                  "en": "Close the windows",
+                  "nl": "Ramen sluiten"
+                }
+              },
+              {
+                "id": "window_open",
+                "label": {
+                  "en": "Windows: power-window-on (needs the unlock setting)",
+                  "nl": "Ramen: power-window-on (vraagt de ontgrendel-instelling)"
+                }
+              },
+              {
+                "id": "window_off",
+                "label": {
+                  "en": "Windows: power-window-off (needs the unlock setting)",
+                  "nl": "Ramen: power-window-off (vraagt de ontgrendel-instelling)"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "charge_now",
+        "title": {
+          "en": "Charge the car now",
+          "nl": "De auto nu laden"
+        },
+        "hint": {
+          "en": "Tells the car to start charging now, ignoring its own charge timer. The cable must be plugged in and the charger must offer power. Only works when 'Allow charging commands' is on in the device settings (off by default). Waits until the car reports charging. Each command wakes the car (12 V battery) and counts toward the limits in the device settings.",
+          "nl": "Laat de auto nu beginnen met laden, los van zijn eigen laadtimer. De kabel moet erin zitten en de laadpaal moet stroom leveren. Werkt alleen als 'Laadopdrachten toestaan' aan staat in de apparaatinstellingen (standaard uit). Wacht tot de auto meldt dat hij laadt. Elke opdracht maakt de auto wakker (12V-accu) en telt mee voor de limieten in de apparaatinstellingen."
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car&capabilities=toyota_charging"
+          }
+        ]
+      },
+      {
+        "id": "charge_timer",
+        "title": {
+          "en": "Set the car's next charge",
+          "nl": "De volgende laadbeurt van de auto instellen"
+        },
+        "titleFormatted": {
+          "en": "Set the car's next charge: [[day]] from [[start]], [[type]] until [[end]]",
+          "nl": "Volgende laadbeurt van de auto instellen: [[day]] vanaf [[start]], [[type]] tot [[end]]"
+        },
+        "hint": {
+          "en": "Sets the car's own next charge time (as in the MyToyota app). Warning: the car then refuses power outside that time, also from a smart charger, and this app cannot delete a car timer - change or delete it in the MyToyota app. Only works when 'Allow charging commands' is on. The car does not confirm it; check the MyToyota app. Each command wakes the car (12 V battery) and counts toward the limits in the device settings.",
+          "nl": "Stelt de eigen volgende laadtijd van de auto in (zoals in de MyToyota-app). Let op: de auto weigert dan stroom buiten die tijd, ook van een slimme laadpaal, en deze app kan een laadtimer van de auto niet verwijderen - wijzig of verwijder hem in de MyToyota-app. Werkt alleen als 'Laadopdrachten toestaan' aan staat. De auto bevestigt het niet; kijk in de MyToyota-app. Elke opdracht maakt de auto wakker (12V-accu) en telt mee voor de limieten in de apparaatinstellingen."
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car&capabilities=toyota_charging"
+          },
+          {
+            "name": "day",
+            "type": "dropdown",
+            "title": {
+              "en": "Day",
+              "nl": "Dag"
+            },
+            "values": [
+              {
+                "id": "MONDAY",
+                "label": {
+                  "en": "Monday",
+                  "nl": "maandag"
+                }
+              },
+              {
+                "id": "TUESDAY",
+                "label": {
+                  "en": "Tuesday",
+                  "nl": "dinsdag"
+                }
+              },
+              {
+                "id": "WEDNESDAY",
+                "label": {
+                  "en": "Wednesday",
+                  "nl": "woensdag"
+                }
+              },
+              {
+                "id": "THURSDAY",
+                "label": {
+                  "en": "Thursday",
+                  "nl": "donderdag"
+                }
+              },
+              {
+                "id": "FRIDAY",
+                "label": {
+                  "en": "Friday",
+                  "nl": "vrijdag"
+                }
+              },
+              {
+                "id": "SATURDAY",
+                "label": {
+                  "en": "Saturday",
+                  "nl": "zaterdag"
+                }
+              },
+              {
+                "id": "SUNDAY",
+                "label": {
+                  "en": "Sunday",
+                  "nl": "zondag"
+                }
+              }
+            ]
+          },
+          {
+            "name": "start",
+            "type": "time",
+            "title": {
+              "en": "Start",
+              "nl": "Begin"
+            }
+          },
+          {
+            "name": "type",
+            "type": "dropdown",
+            "title": {
+              "en": "End",
+              "nl": "Einde"
+            },
+            "values": [
+              {
+                "id": "startOnly",
+                "label": {
+                  "en": "no end (charge until full)",
+                  "nl": "zonder einde (laden tot vol)"
+                }
+              },
+              {
+                "id": "startEnd",
+                "label": {
+                  "en": "with end time",
+                  "nl": "met eindtijd"
+                }
+              }
+            ]
+          },
+          {
+            "name": "end",
+            "type": "time",
+            "title": {
+              "en": "End time (used only 'with end time')",
+              "nl": "Eindtijd (alleen bij 'met eindtijd')"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fresh_data",
+        "title": {
+          "en": "Get fresh data from the car (wakes it)",
+          "nl": "Verse gegevens van de auto vragen (maakt hem wakker)"
+        },
+        "hint": {
+          "en": "Asks the car to send a new report now. The app reads again after 30 seconds; the car can take several minutes to answer, and the next normal read then picks it up. This WAKES THE CAR and costs its 12 V battery. The car may answer with only its battery %, and the range then stays empty, also in the MyToyota app, until its next full report (in the test about 15 minutes later). Only works when 'Allow waking the car for fresh data' is on (off by default) and counts toward the command limits in the device settings. Never use it in a loop.",
+          "nl": "Vraagt de auto om nu een nieuwe melding te sturen. De app leest na 30 seconden opnieuw; de auto kan er enkele minuten over doen, en de volgende gewone uitlezing pakt het dan op. Dit MAAKT DE AUTO WAKKER en kost stroom uit de 12V-accu. De auto kan alleen met zijn batterijpercentage antwoorden; de actieradius blijft dan leeg, ook in de MyToyota-app, tot de volgende volledige melding (in de test zo'n 15 minuten later). Werkt alleen als 'Auto wekken voor verse gegevens toestaan' aan staat (standaard uit) en telt mee voor de opdrachtlimieten in de apparaatinstellingen. Gebruik het nooit in een lus."
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car"
+          }
+        ]
+      },
+      {
+        "id": "read_now",
+        "title": {
+          "en": "Read the car now",
+          "nl": "De auto nu uitlezen"
+        },
+        "hint": {
+          "en": "Asks the Toyota cloud for the car's last report right away. Read only: the car is not woken up and nothing in the car changes.",
+          "nl": "Vraagt de Toyota-cloud meteen om de laatste melding van de auto. Alleen uitlezen: de auto wordt niet gewekt en er verandert niets in de auto."
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car"
+          }
+        ]
+      },
+      {
+        "id": "set_interval",
+        "title": {
+          "en": "Read the car every",
+          "nl": "De auto uitlezen elke"
+        },
+        "titleFormatted": {
+          "en": "Read the car every [[minutes]] minutes",
+          "nl": "De auto elke [[minutes]] minuten uitlezen"
+        },
+        "hint": {
+          "en": "Changes the device setting 'Read every' (15-240 minutes), for example less often at night. Reading never wakes the car.",
+          "nl": "Wijzigt de apparaatinstelling 'Uitlezen elke' (15-240 minuten), bijvoorbeeld minder vaak 's nachts. Uitlezen maakt de auto nooit wakker."
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car"
+          },
+          {
+            "name": "minutes",
+            "type": "number",
+            "min": 15,
+            "max": 240,
+            "step": 1,
+            "placeholder": {
+              "en": "15",
+              "nl": "15"
+            },
+            "title": {
+              "en": "Minutes",
+              "nl": "Minuten"
+            }
+          }
+        ]
+      },
+      {
+        "id": "set_lock_interval",
+        "title": {
+          "en": "Check the locks every",
+          "nl": "De sloten controleren elke"
+        },
+        "titleFormatted": {
+          "en": "Check the locks every [[minutes]] minutes",
+          "nl": "De sloten elke [[minutes]] minuten controleren"
+        },
+        "hint": {
+          "en": "Changes the device setting 'Lock check every' (1-15 minutes). The lock check reads the car's last report; it never wakes the car.",
+          "nl": "Wijzigt de apparaatinstelling 'Slotcontrole elke' (1-15 minuten). De slotcontrole leest de laatste melding van de auto; die maakt de auto nooit wakker."
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car"
+          },
+          {
+            "name": "minutes",
+            "type": "number",
+            "min": 1,
+            "max": 15,
+            "step": 1,
+            "placeholder": {
+              "en": "1",
+              "nl": "1"
+            },
+            "title": {
+              "en": "Minutes",
+              "nl": "Minuten"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "drivers": [
+    {
+      "name": {
+        "en": "Car",
+        "nl": "Auto"
+      },
+      "class": "car",
+      "energy": {
+        "electricCar": true
+      },
+      "capabilities": [
+        "measure_battery",
+        "toyota_range",
+        "toyota_charging",
+        "ev_charging_state",
+        "alarm_battery",
+        "toyota_charge_info",
+        "toyota_odometer",
+        "toyota_km_today",
+        "toyota_at_home",
+        "toyota_home_distance",
+        "toyota_preheat",
+        "toyota_cabin_temperature",
+        "toyota_preheat_target",
+        "toyota_heaters",
+        "toyota_locked",
+        "toyota_open",
+        "toyota_car_reported",
+        "toyota_read_status",
+        "toyota_last_command",
+        "toyota_btn_lock",
+        "toyota_btn_unlock",
+        "toyota_btn_hazard_on",
+        "toyota_btn_horn",
+        "toyota_btn_buzzer",
+        "toyota_btn_trunk_unlock",
+        "toyota_btn_trunk_lock",
+        "toyota_btn_charge_now",
+        "toyota_btn_preheat_start",
+        "toyota_btn_preheat_stop"
+      ],
+      "capabilitiesOptions": {
+        "measure_battery": {
+          "decimals": 0
+        }
+      },
+      "platforms": [
+        "local"
+      ],
+      "connectivity": [
+        "cloud"
+      ],
+      "images": {
+        "small": "/drivers/car/assets/images/small.png",
+        "large": "/drivers/car/assets/images/large.png",
+        "xlarge": "/drivers/car/assets/images/xlarge.png"
+      },
+      "pair": [
+        {
+          "id": "intro",
+          "navigation": {
+            "next": "login_credentials"
+          }
+        },
+        {
+          "id": "login_credentials",
+          "template": "login_credentials",
+          "options": {
+            "title": {
+              "en": "Log in with your MyToyota account",
+              "nl": "Log in met je MyToyota-account"
+            },
+            "usernameLabel": {
+              "en": "E-mail address",
+              "nl": "E-mailadres"
+            },
+            "usernamePlaceholder": {
+              "en": "you@example.com",
+              "nl": "jij@voorbeeld.nl"
+            },
+            "passwordLabel": {
+              "en": "Password",
+              "nl": "Wachtwoord"
+            },
+            "passwordPlaceholder": {
+              "en": "Password",
+              "nl": "Wachtwoord"
+            }
+          }
+        },
+        {
+          "id": "list_devices",
+          "template": "list_devices",
+          "navigation": {
+            "next": "add_devices"
+          }
+        },
+        {
+          "id": "add_devices",
+          "template": "add_devices"
+        }
+      ],
+      "repair": [
+        {
+          "id": "login_credentials",
+          "template": "login_credentials",
+          "options": {
+            "title": {
+              "en": "Log in again with your MyToyota account",
+              "nl": "Log opnieuw in met je MyToyota-account"
+            },
+            "usernameLabel": {
+              "en": "E-mail address",
+              "nl": "E-mailadres"
+            },
+            "usernamePlaceholder": {
+              "en": "you@example.com",
+              "nl": "jij@voorbeeld.nl"
+            },
+            "passwordLabel": {
+              "en": "Password",
+              "nl": "Wachtwoord"
+            },
+            "passwordPlaceholder": {
+              "en": "Password",
+              "nl": "Wachtwoord"
+            }
+          }
+        }
+      ],
+      "id": "car",
+      "settings": [
+        {
+          "type": "group",
+          "label": {
+            "en": "MyToyota account",
+            "nl": "MyToyota-account"
+          },
+          "children": [
+            {
+              "id": "username",
+              "type": "label",
+              "label": {
+                "en": "E-mail address",
+                "nl": "E-mailadres"
+              },
+              "value": "",
+              "hint": {
+                "en": "The MyToyota account this car reads with. The app keeps only Toyota's login tokens, not your password. To log in again or use another account, choose Repair for this device.",
+                "nl": "Het MyToyota-account waarmee deze auto uitgelezen wordt. De app bewaart alleen de logintokens van Toyota, niet je wachtwoord. Om opnieuw in te loggen of een ander account te gebruiken, kies je Repareren bij dit apparaat."
+              }
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "label": {
+            "en": "Reading",
+            "nl": "Uitlezen"
+          },
+          "children": [
+            {
+              "id": "interval",
+              "type": "number",
+              "label": {
+                "en": "Read every",
+                "nl": "Uitlezen elke"
+              },
+              "value": 15,
+              "min": 15,
+              "max": 240,
+              "units": {
+                "en": "min",
+                "nl": "min"
+              },
+              "hint": {
+                "en": "How often the app asks the Toyota cloud for the car's last report. The car itself is never woken up.",
+                "nl": "Hoe vaak de app de Toyota-cloud om de laatste melding van de auto vraagt. De auto zelf wordt nooit gewekt."
+              }
+            },
+            {
+              "id": "lock_interval",
+              "type": "number",
+              "label": {
+                "en": "Lock check every",
+                "nl": "Slotcontrole elke"
+              },
+              "value": 1,
+              "min": 1,
+              "max": 15,
+              "units": {
+                "en": "min",
+                "nl": "min"
+              },
+              "hint": {
+                "en": "How often the app checks only the locks, doors and windows, between the full reads. This is a small read of the car's last report; the car is never woken up. Changes still show only after the car has reported them.",
+                "nl": "Hoe vaak de app tussen de volledige uitlezingen alleen de sloten, portieren en ramen controleert. Dit is een kleine uitlezing van de laatste melding van de auto; de auto wordt nooit gewekt. Wijzigingen zie je pas nadat de auto ze gemeld heeft."
+              }
+            },
+            {
+              "id": "home_radius",
+              "type": "number",
+              "label": {
+                "en": "At home within",
+                "nl": "Thuis binnen"
+              },
+              "value": 150,
+              "min": 25,
+              "max": 2000,
+              "units": {
+                "en": "m",
+                "nl": "m"
+              },
+              "hint": {
+                "en": "The car counts as at home when its last parked position is within this distance of your Homey's location. When the car sends no position, the last known value stays (the tag 'Position known' is then no).",
+                "nl": "De auto telt als thuis als zijn laatste parkeerplek binnen deze afstand van de locatie van je Homey ligt. Stuurt de auto geen positie, dan blijft de laatst bekende waarde staan (de tag 'Positie bekend' is dan nee)."
+              }
+            },
+            {
+              "id": "share_position",
+              "type": "checkbox",
+              "label": {
+                "en": "Position in Flows",
+                "nl": "Positie in Flows"
+              },
+              "value": false,
+              "hint": {
+                "en": "Off: the car's position is only used for 'Distance from home' and 'At home', and is not kept. On: the tags Latitude and Longitude of 'Car data was read' carry the car's last parked position (for example for a map link in a notification).",
+                "nl": "Uit: de positie van de auto wordt alleen gebruikt voor 'Afstand tot thuis' en 'Thuis', en niet bewaard. Aan: de tags Breedtegraad en Lengtegraad van 'Autogegevens zijn uitgelezen' bevatten de laatste parkeerplek (bijvoorbeeld voor een kaartlink in een melding)."
+              }
+            },
+            {
+              "id": "trips",
+              "type": "checkbox",
+              "label": {
+                "en": "Trips in Flows",
+                "nl": "Ritten in Flows"
+              },
+              "value": false,
+              "hint": {
+                "en": "Off by default. When on, the app reads the car's trips from Toyota after the car has driven (one extra read, it does not wake the car) and runs 'A trip ended' for each new trip: distance, time, speed, fuel use, share on electricity and driving score. No route or position.",
+                "nl": "Standaard uit. Als het aan staat, leest de app na het rijden de ritten van de auto bij Toyota (één extra uitlezing, de auto wordt niet gewekt) en start 'Een rit is afgelopen' voor elke nieuwe rit: afstand, tijd, snelheid, brandstofverbruik, aandeel elektrisch en rijscore. Zonder route of positie."
+              }
+            },
+            {
+              "id": "battery_kwh",
+              "type": "number",
+              "label": {
+                "en": "Battery size for the charging estimate",
+                "nl": "Batterijgrootte voor de laadschatting"
+              },
+              "value": 0,
+              "min": 0,
+              "max": 200,
+              "units": {
+                "en": "kWh",
+                "nl": "kWh"
+              },
+              "hint": {
+                "en": "Toyota does not send the charging power. The app estimates the charging speed in % per hour from the car's own reports while it charges. Enter the usable battery size (for example 70 for a bZ4X Touring) to also see an estimate in kW. 0 = no kW estimate.",
+                "nl": "Toyota geeft het laadvermogen niet door. De app schat de laadsnelheid in % per uur uit de eigen meldingen van de auto tijdens het laden. Vul de bruikbare batterijgrootte in (bijvoorbeeld 70 voor een bZ4X Touring) om ook een schatting in kW te zien. 0 = geen schatting in kW."
+              }
+            },
+            {
+              "id": "vin",
+              "type": "label",
+              "label": {
+                "en": "VIN",
+                "nl": "VIN"
+              },
+              "value": ""
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "label": {
+            "en": "Battery and language",
+            "nl": "Batterij en taal"
+          },
+          "children": [
+            {
+              "id": "low_battery_pct",
+              "type": "number",
+              "label": {
+                "en": "Low battery warning below",
+                "nl": "Waarschuwing lage batterij onder"
+              },
+              "value": 10,
+              "min": 0,
+              "max": 50,
+              "units": {
+                "en": "%",
+                "nl": "%"
+              },
+              "hint": {
+                "en": "Below this battery level the device shows Homey's low-battery alarm (it goes off again 2 % above). 0 = never. Safe: 10 %.",
+                "nl": "Onder dit batterijniveau toont het apparaat het lage-batterij-alarm van Homey (het gaat weer uit bij 2 % erboven). 0 = nooit. Veilig: 10 %."
+              }
+            },
+            {
+              "id": "language",
+              "type": "dropdown",
+              "label": {
+                "en": "Language of the app's messages",
+                "nl": "Taal van de meldingen van de app"
+              },
+              "value": "auto",
+              "hint": {
+                "en": "Warnings, Flow results and \"Last command\" of this app. Automatic = Homey's language when the app has it, else English (Homey has no Estonian: choose Eesti here). Texts already shown change at the next car read. Settings and card names follow Homey's language.",
+                "nl": "Waarschuwingen, Flow-resultaten en \"Laatste opdracht\" van deze app. Automatisch = de taal van Homey als de app die heeft, anders Engels (Homey heeft geen Ests: kies hier Eesti). Teksten die al getoond worden, veranderen bij de volgende uitlezing. Instellingen en kaartnamen volgen de taal van Homey."
+              },
+              "values": [
+                {
+                  "id": "auto",
+                  "label": {
+                    "en": "Automatic",
+                    "nl": "Automatisch"
+                  }
+                },
+                {
+                  "id": "en",
+                  "label": {
+                    "en": "English",
+                    "nl": "English"
+                  }
+                },
+                {
+                  "id": "nl",
+                  "label": {
+                    "en": "Nederlands",
+                    "nl": "Nederlands"
+                  }
+                },
+                {
+                  "id": "et",
+                  "label": {
+                    "en": "Eesti",
+                    "nl": "Eesti"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "label": {
+            "en": "Pre-heat",
+            "nl": "Voorverwarmen"
+          },
+          "children": [
+            {
+              "id": "preheat_daily_max",
+              "type": "number",
+              "label": {
+                "en": "Pre-heat starts per day",
+                "nl": "Voorverwarmstarts per dag"
+              },
+              "value": 4,
+              "min": 1,
+              "max": 10,
+              "hint": {
+                "en": "Each start wakes the car and uses a little of its 12 V battery. The app refuses more starts than this per day.",
+                "nl": "Elke start maakt de auto wakker en kost een beetje stroom uit de 12V-accu. De app weigert meer starts dan dit per dag."
+              }
+            },
+            {
+              "id": "preheat_gap_min",
+              "type": "number",
+              "label": {
+                "en": "Minutes between pre-heat starts",
+                "nl": "Minuten tussen voorverwarmstarts"
+              },
+              "value": 10,
+              "min": 5,
+              "max": 60,
+              "units": {
+                "en": "min",
+                "nl": "min"
+              },
+              "hint": {
+                "en": "The app refuses a new start within this time. Safe: 10 minutes or more.",
+                "nl": "De app weigert een nieuwe start binnen deze tijd. Veilig: 10 minuten of meer."
+              }
+            },
+            {
+              "id": "preheat_min_battery",
+              "type": "number",
+              "label": {
+                "en": "Lowest battery for pre-heat",
+                "nl": "Laagste batterij voor voorverwarmen"
+              },
+              "value": 20,
+              "min": 0,
+              "max": 50,
+              "units": {
+                "en": "%",
+                "nl": "%"
+              },
+              "hint": {
+                "en": "Below this battery level the app does not start pre-heat, unless the car is charging. 0 = no limit.",
+                "nl": "Onder dit batterijniveau start de app het voorverwarmen niet, behalve als de auto laadt. 0 = geen limiet."
+              }
+            },
+            {
+              "id": "preheat_stop_window_min",
+              "type": "number",
+              "label": {
+                "en": "Stop allowed after a start for",
+                "nl": "Stoppen toegestaan na een start gedurende"
+              },
+              "value": 45,
+              "min": 5,
+              "max": 120,
+              "units": {
+                "en": "min",
+                "nl": "min"
+              },
+              "hint": {
+                "en": "'Stop pre-heat' is sent only while pre-heat is shown as running, or within this time after a start from this app (the car may not have reported it yet). Safe: 45 minutes.",
+                "nl": "'Voorverwarmen stoppen' wordt alleen gestuurd als voorverwarmen als aan getoond wordt, of binnen deze tijd na een start vanuit deze app (misschien heeft de auto het nog niet gemeld). Veilig: 45 minuten."
+              }
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "label": {
+            "en": "Car commands",
+            "nl": "Opdrachten aan de auto"
+          },
+          "children": [
+            {
+              "id": "cmd_daily_max",
+              "type": "number",
+              "label": {
+                "en": "Commands per day",
+                "nl": "Opdrachten per dag"
+              },
+              "value": 20,
+              "min": 1,
+              "max": 50,
+              "hint": {
+                "en": "Unlock, lights, horn, engine, charging and other commands per day (pre-heat has its own limit). Locking and switching things off have their own limits below. Locking, unlocking, lights and horn each wake the car briefly and use a tiny bit of its 12 V battery (estimate 0.03-0.1 Ah; a parked car uses about 0.5-1 Ah a day by itself). Pre-heat and charging run the car's high-voltage system, which also charges the 12 V battery. The real risks are lights left on and Flows that send commands in a loop. Safe: at most 20 commands a day.",
+                "nl": "Ontgrendelen, lichten, claxon, motor, laden en andere opdrachten per dag (voorverwarmen heeft een eigen limiet). Vergrendelen en uitzetten hebben hieronder eigen limieten. Vergrendelen, ontgrendelen, lichten en claxon maken de auto elk even wakker en kosten een heel klein beetje stroom uit de 12V-accu (schatting 0,03-0,1 Ah; een geparkeerde auto gebruikt zelf ongeveer 0,5-1 Ah per dag). Voorverwarmen en laden gebruiken het hoogspanningssysteem van de auto, dat ook de 12V-accu oplaadt. De echte risico's zijn lichten die aan blijven en Flows die opdrachten in een lus sturen. Veilig: hoogstens 20 opdrachten per dag."
+              }
+            },
+            {
+              "id": "cmd_gap_min",
+              "type": "number",
+              "label": {
+                "en": "Minutes between commands",
+                "nl": "Minuten tussen opdrachten"
+              },
+              "value": 1,
+              "min": 0,
+              "max": 60,
+              "units": {
+                "en": "min",
+                "nl": "min"
+              },
+              "hint": {
+                "en": "The app refuses a new command within this time (locking and switching off have their own setting below). 0 = no wait. Safe: 1 minute or more.",
+                "nl": "De app weigert een nieuwe opdracht binnen deze tijd (vergrendelen en uitzetten hebben hieronder een eigen instelling). 0 = niet wachten. Veilig: 1 minuut of meer."
+              }
+            },
+            {
+              "id": "cmd_min_battery",
+              "type": "number",
+              "label": {
+                "en": "Lowest battery for commands",
+                "nl": "Laagste batterij voor opdrachten"
+              },
+              "value": 20,
+              "min": 0,
+              "max": 50,
+              "units": {
+                "en": "%",
+                "nl": "%"
+              },
+              "hint": {
+                "en": "Below this drive battery level the app refuses commands (except locking and switching off), unless the car is charging. Not used for cars without a drive battery. 0 = no limit.",
+                "nl": "Onder dit niveau van de rijbatterij weigert de app opdrachten (behalve vergrendelen en uitzetten), behalve als de auto laadt. Niet gebruikt bij auto's zonder rijbatterij. 0 = geen limiet."
+              }
+            },
+            {
+              "id": "cmd_confirm_s",
+              "type": "number",
+              "label": {
+                "en": "Wait for the car's confirmation",
+                "nl": "Wachten op bevestiging van de auto"
+              },
+              "value": 120,
+              "min": 20,
+              "max": 180,
+              "units": {
+                "en": "s",
+                "nl": "s"
+              },
+              "hint": {
+                "en": "After lock, unlock or charge now, the app checks the car's last report (without waking it) until it shows the change. Measured on a bZ4X: lock 21 seconds, unlock 82 seconds. Safe: 120 seconds. When the wait ends first, the command may still have worked: the Flow gets 'not confirmed yet'.",
+                "nl": "Na vergrendelen, ontgrendelen of nu laden controleert de app de laatste melding van de auto (zonder hem te wekken) tot de wijziging zichtbaar is. Gemeten op een bZ4X: vergrendelen 21 seconden, ontgrendelen 82 seconden. Veilig: 120 seconden. Is het wachten eerder voorbij, dan kan de opdracht toch gelukt zijn: de Flow krijgt 'nog niet bevestigd'."
+              }
+            },
+            {
+              "id": "cmd_poll_s",
+              "type": "number",
+              "label": {
+                "en": "Check every (while waiting)",
+                "nl": "Controleren elke (tijdens het wachten)"
+              },
+              "value": 10,
+              "min": 5,
+              "max": 60,
+              "units": {
+                "en": "s",
+                "nl": "s"
+              },
+              "hint": {
+                "en": "While waiting for the confirmation, the app reads the car's last report this often. These reads never wake the car. Safe: 10 seconds.",
+                "nl": "Tijdens het wachten op de bevestiging leest de app zo vaak de laatste melding van de auto. Deze uitlezingen maken de auto nooit wakker. Veilig: 10 seconden."
+              }
+            },
+            {
+              "id": "light_off_min",
+              "type": "number",
+              "label": {
+                "en": "Lights off after",
+                "nl": "Lichten uit na"
+              },
+              "value": 5,
+              "min": 0,
+              "max": 60,
+              "units": {
+                "en": "min",
+                "nl": "min"
+              },
+              "hint": {
+                "en": "Headlights switched on by a Flow are switched off automatically (hazard lights switch themselves off after about a minute) after this time, so they cannot drain the 12 V battery (5-10 A while on). 0 = never (not advised).",
+                "nl": "Koplampen die een Flow aanzet, gaan na deze tijd automatisch uit (alarmlichten gaan na ongeveer een minuut vanzelf uit), zodat ze de 12V-accu niet leeg kunnen trekken (5-10 A zolang ze aan zijn). 0 = nooit (niet aangeraden)."
+              }
+            },
+            {
+              "id": "light_off_retry_min",
+              "type": "number",
+              "label": {
+                "en": "Keep trying lights off for",
+                "nl": "Lichten uit blijven proberen gedurende"
+              },
+              "value": 5,
+              "min": 1,
+              "max": 30,
+              "units": {
+                "en": "min",
+                "nl": "min"
+              },
+              "hint": {
+                "en": "If the automatic 'off' cannot be sent at once (another command or read is running), the app tries again until this time has passed. If Toyota refuses it, the app tries once more and then shows a warning. Safe: 5 minutes.",
+                "nl": "Kan het automatische 'uit' niet meteen gestuurd worden (er loopt een andere opdracht of uitlezing), dan probeert de app het opnieuw tot deze tijd voorbij is. Weigert Toyota het, dan probeert de app het nog één keer en toont dan een waarschuwing. Veilig: 5 minuten."
+              }
+            },
+            {
+              "id": "secure_daily",
+              "type": "number",
+              "label": {
+                "en": "Lock / off commands per day",
+                "nl": "Vergrendel- / uit-opdrachten per dag"
+              },
+              "value": 20,
+              "min": 1,
+              "max": 50,
+              "hint": {
+                "en": "Locking, switching lights or the engine off, closing windows and stopping pre-heat are allowed past the normal limits, but at most this many per day (protects against a Flow in a loop). Safe: 20.",
+                "nl": "Vergrendelen, lichten of motor uitzetten, ramen sluiten en voorverwarmen stoppen mogen buiten de gewone limieten om, maar hoogstens zo vaak per dag (beschermt tegen een Flow in een lus). Veilig: 20."
+              }
+            },
+            {
+              "id": "secure_gap_s",
+              "type": "number",
+              "label": {
+                "en": "Seconds between lock / off commands",
+                "nl": "Seconden tussen vergrendel- / uit-opdrachten"
+              },
+              "value": 20,
+              "min": 5,
+              "max": 300,
+              "units": {
+                "en": "s",
+                "nl": "s"
+              },
+              "hint": {
+                "en": "Minimum time between two lock / off commands. Safe: 20 seconds.",
+                "nl": "Minimale tijd tussen twee vergrendel- / uit-opdrachten. Veilig: 20 seconden."
+              }
+            },
+            {
+              "id": "allow_open",
+              "type": "checkbox",
+              "label": {
+                "en": "Allow unlock and opening",
+                "nl": "Ontgrendelen en openen toestaan"
+              },
+              "value": false,
+              "hint": {
+                "en": "Off = Flows cannot unlock the doors or tailgate or open windows. Switch on only if your Flows really need it.",
+                "nl": "Uit = Flows kunnen de portieren of achterklep niet ontgrendelen en geen ramen openen. Zet het alleen aan als je Flows het echt nodig hebben."
+              }
+            },
+            {
+              "id": "allow_engine",
+              "type": "checkbox",
+              "label": {
+                "en": "Allow engine start",
+                "nl": "Motor starten toestaan"
+              },
+              "value": false,
+              "hint": {
+                "en": "Hybrid and petrol cars only. Off = Flows cannot start the engine remotely.",
+                "nl": "Alleen hybride en benzineauto's. Uit = Flows kunnen de motor niet op afstand starten."
+              }
+            },
+            {
+              "id": "allow_charge",
+              "type": "checkbox",
+              "label": {
+                "en": "Allow charging commands",
+                "nl": "Laadopdrachten toestaan"
+              },
+              "value": false,
+              "hint": {
+                "en": "'Charge now' and the car's next charge time. These can conflict with a smart charger or another app that controls charging.",
+                "nl": "'Nu laden' en de volgende laadtijd van de auto. Die kunnen botsen met een slimme laadpaal of een andere app die het laden regelt."
+              }
+            },
+            {
+              "id": "allow_wake",
+              "type": "checkbox",
+              "label": {
+                "en": "Allow waking the car for fresh data",
+                "nl": "Auto wekken voor verse gegevens toestaan"
+              },
+              "value": false,
+              "hint": {
+                "en": "Off by default. Normally the app only reads what the car last sent by itself, which never wakes it. When on, the Flow card 'Get fresh data from the car' asks the car to send a new report now. That WAKES THE CAR and costs its 12 V battery, like any command, and counts toward the command limits above. Use it sparingly, for example once before you leave. Side effect seen in a test: the car may answer with only its battery %, and the range then stays empty, also in the MyToyota app, until the car's next full report (in the test about 15 minutes later).",
+                "nl": "Standaard uit. Normaal leest de app alleen wat de auto zelf het laatst stuurde, en dat maakt hem nooit wakker. Als het aan staat, vraagt de Flow-kaart 'Verse gegevens van de auto vragen' de auto om nu een nieuwe melding te sturen. Dat MAAKT DE AUTO WAKKER en kost stroom uit de 12V-accu, net als elke opdracht, en telt mee voor de opdrachtlimieten hierboven. Gebruik het spaarzaam, bijvoorbeeld één keer voor je vertrekt. Bijwerking in een test: de auto kan alleen met zijn batterijpercentage antwoorden; de actieradius blijft dan leeg, ook in de MyToyota-app, tot de volgende volledige melding (in de test zo'n 15 minuten later)."
+              }
+            },
+            {
+              "id": "cmd_busy_wait_s",
+              "type": "number",
+              "label": {
+                "en": "Wait for a running read",
+                "nl": "Wachten op een lopende uitlezing"
+              },
+              "value": 20,
+              "min": 0,
+              "max": 60,
+              "units": {
+                "en": "s",
+                "nl": "s"
+              },
+              "hint": {
+                "en": "A command waits this long when a read or another command is still running, then gives up. Safe: 20 seconds.",
+                "nl": "Een opdracht wacht zo lang als er nog een uitlezing of andere opdracht loopt, en geeft het dan op. Veilig: 20 seconden."
+              }
+            },
+            {
+              "id": "button_preheat_temp",
+              "type": "number",
+              "label": {
+                "en": "Pre-heat button temperature",
+                "nl": "Temperatuur van de voorverwarmknop"
+              },
+              "value": 21,
+              "min": 16,
+              "max": 30,
+              "units": {
+                "en": "°C",
+                "nl": "°C"
+              },
+              "hint": {
+                "en": "The \"Start pre-heat\" button on the device page asks the car for this cabin temperature. The pre-heat limits above apply. Default 21 °C.",
+                "nl": "De knop \"Voorverwarmen starten\" op de apparaatpagina vraagt de auto om deze temperatuur in de auto. De limieten voor voorverwarmen hierboven gelden. Standaard 21 °C."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "widgets": {
+    "car": {
+      "name": {
+        "en": "Toyota",
+        "nl": "Toyota"
+      },
+      "height": 150,
+      "devices": {
+        "type": "app",
+        "singular": true
+      },
+      "settings": [],
+      "api": {
+        "getCar": {
+          "method": "GET",
+          "path": "/"
+        }
+      },
+      "id": "car"
+    }
+  },
+  "capabilities": {
+    "toyota_at_home": {
+      "type": "boolean",
+      "title": {
+        "en": "At home",
+        "nl": "Thuis"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "insights": true,
+      "insightsTitleTrue": {
+        "en": "Arrived home",
+        "nl": "Thuisgekomen"
+      },
+      "insightsTitleFalse": {
+        "en": "Left home",
+        "nl": "Van huis vertrokken"
+      },
+      "icon": "/assets/capabilities/at_home.svg"
+    },
+    "toyota_btn_buzzer": {
+      "type": "boolean",
+      "title": {
+        "en": "Warning buzzer",
+        "nl": "Waarschuwingszoemer",
+        "et": "Hoiatussumisti"
+      },
+      "getable": false,
+      "setable": true,
+      "uiComponent": "button",
+      "uiQuickAction": false,
+      "icon": "/assets/capabilities/read_status.svg"
+    },
+    "toyota_btn_charge_now": {
+      "type": "boolean",
+      "title": {
+        "en": "Charge now",
+        "nl": "Nu laden",
+        "et": "Lae kohe"
+      },
+      "getable": false,
+      "setable": true,
+      "uiComponent": "button",
+      "uiQuickAction": false,
+      "icon": "/assets/capabilities/read_status.svg"
+    },
+    "toyota_btn_hazard_on": {
+      "type": "boolean",
+      "title": {
+        "en": "Hazard lights on - the car switches them off itself",
+        "nl": "Alarmlichten aan - de auto zet ze zelf weer uit",
+        "et": "Ohutuled sisse - auto lülitab need ise välja"
+      },
+      "getable": false,
+      "setable": true,
+      "uiComponent": "button",
+      "uiQuickAction": false,
+      "icon": "/assets/capabilities/read_status.svg"
+    },
+    "toyota_btn_horn": {
+      "type": "boolean",
+      "title": {
+        "en": "Sound the horn",
+        "nl": "Claxonneren",
+        "et": "Anna signaali"
+      },
+      "getable": false,
+      "setable": true,
+      "uiComponent": "button",
+      "uiQuickAction": false,
+      "icon": "/assets/capabilities/read_status.svg"
+    },
+    "toyota_btn_lock": {
+      "type": "boolean",
+      "title": {
+        "en": "Lock the car",
+        "nl": "Auto vergrendelen",
+        "et": "Lukusta auto"
+      },
+      "getable": false,
+      "setable": true,
+      "uiComponent": "button",
+      "uiQuickAction": false,
+      "icon": "/assets/capabilities/read_status.svg"
+    },
+    "toyota_btn_preheat_start": {
+      "type": "boolean",
+      "title": {
+        "en": "Start pre-heat",
+        "nl": "Voorverwarmen starten",
+        "et": "Eelsoojenduse käivitus"
+      },
+      "getable": false,
+      "setable": true,
+      "uiComponent": "button",
+      "uiQuickAction": false,
+      "icon": "/assets/capabilities/read_status.svg"
+    },
+    "toyota_btn_preheat_stop": {
+      "type": "boolean",
+      "title": {
+        "en": "Stop pre-heat",
+        "nl": "Voorverwarmen stoppen",
+        "et": "Eelsoojenduse peatamine"
+      },
+      "getable": false,
+      "setable": true,
+      "uiComponent": "button",
+      "uiQuickAction": false,
+      "icon": "/assets/capabilities/read_status.svg"
+    },
+    "toyota_btn_trunk_lock": {
+      "type": "boolean",
+      "title": {
+        "en": "Lock the tailgate",
+        "nl": "Achterklep vergrendelen",
+        "et": "Lukusta tagaluuk"
+      },
+      "getable": false,
+      "setable": true,
+      "uiComponent": "button",
+      "uiQuickAction": false,
+      "icon": "/assets/capabilities/read_status.svg"
+    },
+    "toyota_btn_trunk_unlock": {
+      "type": "boolean",
+      "title": {
+        "en": "Unlock the tailgate",
+        "nl": "Achterklep ontgrendelen",
+        "et": "Ava tagaluugi lukk"
+      },
+      "getable": false,
+      "setable": true,
+      "uiComponent": "button",
+      "uiQuickAction": false,
+      "icon": "/assets/capabilities/read_status.svg"
+    },
+    "toyota_btn_unlock": {
+      "type": "boolean",
+      "title": {
+        "en": "Unlock the car",
+        "nl": "Auto ontgrendelen",
+        "et": "Ava auto lukk"
+      },
+      "getable": false,
+      "setable": true,
+      "uiComponent": "button",
+      "uiQuickAction": false,
+      "icon": "/assets/capabilities/read_status.svg"
+    },
+    "toyota_cabin_temperature": {
+      "type": "number",
+      "title": {
+        "en": "Cabin temperature",
+        "nl": "Temperatuur in de auto"
+      },
+      "units": {
+        "en": "°C",
+        "nl": "°C"
+      },
+      "decimals": 1,
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "insights": true,
+      "icon": "/assets/capabilities/cabin_temperature.svg"
+    },
+    "toyota_car_reported": {
+      "type": "string",
+      "title": {
+        "en": "Car last reported",
+        "nl": "Laatste melding van de auto"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/capabilities/car_reported.svg"
+    },
+    "toyota_charge_info": {
+      "type": "string",
+      "title": {
+        "en": "Charging status",
+        "nl": "Laadstatus"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/capabilities/charge_info.svg"
+    },
+    "toyota_charge_kw": {
+      "type": "number",
+      "title": {
+        "en": "Charging power (estimate)",
+        "nl": "Laadvermogen (schatting)",
+        "et": "Laadimisvõimsus (hinnang)"
+      },
+      "units": {
+        "en": "kW",
+        "nl": "kW"
+      },
+      "decimals": 1,
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "insights": true,
+      "icon": "/assets/capabilities/charging.svg"
+    },
+    "toyota_charge_rate": {
+      "type": "number",
+      "title": {
+        "en": "Charging speed (estimate)",
+        "nl": "Laadsnelheid (schatting)",
+        "et": "Laadimiskiirus (hinnang)"
+      },
+      "units": {
+        "en": "%/h",
+        "nl": "%/u"
+      },
+      "decimals": 1,
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "insights": true,
+      "icon": "/assets/capabilities/charging.svg"
+    },
+    "toyota_charging": {
+      "type": "boolean",
+      "title": {
+        "en": "Charging",
+        "nl": "Laden"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "insights": true,
+      "insightsTitleTrue": {
+        "en": "Charging started",
+        "nl": "Laden begonnen"
+      },
+      "insightsTitleFalse": {
+        "en": "Charging stopped",
+        "nl": "Laden gestopt"
+      },
+      "icon": "/assets/capabilities/charging.svg"
+    },
+    "toyota_fuel": {
+      "type": "number",
+      "title": {
+        "en": "Fuel level",
+        "nl": "Brandstof"
+      },
+      "units": {
+        "en": "%",
+        "nl": "%"
+      },
+      "decimals": 0,
+      "min": 0,
+      "max": 100,
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "insights": true,
+      "icon": "/assets/capabilities/fuel.svg"
+    },
+    "toyota_fuel_range": {
+      "type": "number",
+      "title": {
+        "en": "Range on fuel",
+        "nl": "Actieradius op brandstof"
+      },
+      "units": {
+        "en": "km",
+        "nl": "km"
+      },
+      "decimals": 0,
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "insights": true,
+      "icon": "/assets/capabilities/fuel_range.svg"
+    },
+    "toyota_heaters": {
+      "type": "string",
+      "title": {
+        "en": "Heaters on",
+        "nl": "Verwarming aan"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/capabilities/heaters.svg"
+    },
+    "toyota_home_distance": {
+      "type": "number",
+      "title": {
+        "en": "Distance from home",
+        "nl": "Afstand tot thuis"
+      },
+      "units": {
+        "en": "km",
+        "nl": "km"
+      },
+      "decimals": 1,
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "insights": true,
+      "icon": "/assets/capabilities/home_distance.svg"
+    },
+    "toyota_km_today": {
+      "type": "number",
+      "title": {
+        "en": "Driven today",
+        "nl": "Vandaag gereden"
+      },
+      "units": {
+        "en": "km",
+        "nl": "km"
+      },
+      "decimals": 1,
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "insights": true,
+      "icon": "/assets/capabilities/km_today.svg"
+    },
+    "toyota_last_command": {
+      "type": "string",
+      "title": {
+        "en": "Last command",
+        "nl": "Laatste opdracht"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/capabilities/read_status.svg"
+    },
+    "toyota_locked": {
+      "type": "boolean",
+      "title": {
+        "en": "Locked",
+        "nl": "Op slot"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "insights": true,
+      "insightsTitleTrue": {
+        "en": "Locked",
+        "nl": "Op slot"
+      },
+      "insightsTitleFalse": {
+        "en": "Unlocked",
+        "nl": "Niet op slot"
+      },
+      "icon": "/assets/capabilities/locked.svg"
+    },
+    "toyota_odometer": {
+      "type": "number",
+      "title": {
+        "en": "Odometer",
+        "nl": "Kilometerstand"
+      },
+      "units": {
+        "en": "km",
+        "nl": "km"
+      },
+      "decimals": 0,
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "insights": true,
+      "icon": "/assets/capabilities/odometer.svg"
+    },
+    "toyota_open": {
+      "type": "string",
+      "title": {
+        "en": "Open",
+        "nl": "Open"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/capabilities/open.svg"
+    },
+    "toyota_preheat": {
+      "type": "boolean",
+      "title": {
+        "en": "Pre-heat",
+        "nl": "Voorverwarmen"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "insights": true,
+      "insightsTitleTrue": {
+        "en": "Pre-heat started",
+        "nl": "Voorverwarmen begonnen"
+      },
+      "insightsTitleFalse": {
+        "en": "Pre-heat stopped",
+        "nl": "Voorverwarmen gestopt"
+      },
+      "icon": "/assets/capabilities/preheat.svg"
+    },
+    "toyota_preheat_target": {
+      "type": "number",
+      "title": {
+        "en": "Pre-heat target",
+        "nl": "Doeltemperatuur voorverwarmen"
+      },
+      "units": {
+        "en": "°C",
+        "nl": "°C"
+      },
+      "decimals": 1,
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "insights": true,
+      "icon": "/assets/capabilities/preheat_target.svg"
+    },
+    "toyota_range": {
+      "type": "number",
+      "title": {
+        "en": "Range",
+        "nl": "Actieradius"
+      },
+      "units": {
+        "en": "km",
+        "nl": "km"
+      },
+      "decimals": 0,
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "insights": true,
+      "icon": "/assets/capabilities/range.svg"
+    },
+    "toyota_read_status": {
+      "type": "string",
+      "title": {
+        "en": "Last read",
+        "nl": "Laatst uitgelezen"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/capabilities/read_status.svg"
+    },
+    "toyota_warnings": {
+      "type": "number",
+      "title": {
+        "en": "Warning lights",
+        "nl": "Waarschuwingslampjes"
+      },
+      "decimals": 0,
+      "min": 0,
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "insights": true,
+      "icon": "/assets/capabilities/warnings.svg"
+    }
+  }
+}

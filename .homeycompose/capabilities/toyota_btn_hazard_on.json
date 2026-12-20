@@ -1,0 +1,13 @@
+{
+  "type": "boolean",
+  "title": {
+    "en": "Hazard lights on - the car switches them off itself",
+    "nl": "Alarmlichten aan - de auto zet ze zelf weer uit",
+    "et": "Ohutuled sisse - auto lülitab need ise välja"
+  },
+  "getable": false,
+  "setable": true,
+  "uiComponent": "button",
+  "uiQuickAction": false,
+  "icon": "/assets/capabilities/read_status.svg"
+}

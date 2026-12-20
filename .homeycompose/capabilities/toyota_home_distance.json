@@ -1,0 +1,17 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Distance from home",
+    "nl": "Afstand tot thuis"
+  },
+  "units": {
+    "en": "km",
+    "nl": "km"
+  },
+  "decimals": 1,
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "insights": true,
+  "icon": "/assets/capabilities/home_distance.svg"
+}

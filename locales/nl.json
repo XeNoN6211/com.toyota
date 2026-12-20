@@ -1,0 +1,186 @@
+{
+  "pair": {
+    "no_cars": "Er is geen auto gevonden in dit MyToyota-account. Voeg de auto eerst toe in de MyToyota-app.",
+    "wrong_car": "Deze auto staat niet in dat MyToyota-account. Log in met het account waarmee de auto is toegevoegd.",
+    "all_added": "Alle auto's van dit account zijn al toegevoegd.",
+    "dup_car": "Dit account heeft al een eigen apparaat voor deze auto. Gebruik dat, of log in met het account waar dit apparaat bij hoort."
+  },
+  "read": {
+    "busy": "Er loopt al een uitlezing",
+    "none": "geen",
+    "closed": "alles dicht",
+    "to_full": "__h____m__ min tot vol"
+  },
+  "why": {
+    "login": "login geweigerd",
+    "denied": "gegevens geweigerd",
+    "net": "geen antwoord",
+    "http": "serverfout",
+    "data": "onverwacht antwoord",
+    "auth": "loginstap mislukt",
+    "other": "mislukt",
+    "relogin": "opnieuw inloggen"
+  },
+  "warn": {
+    "login": "MyToyota heeft de login geweigerd. Uitlezen is gepauzeerd zodat je account niet geblokkeerd wordt. Log opnieuw in: kies Repareren bij dit apparaat.",
+    "denied": "MyToyota heeft de login geaccepteerd maar de autogegevens geweigerd. Controleer in de MyToyota-app of de connected services van de auto actief zijn. Volgende poging over 12 uur.",
+    "backoff": "De Toyota-cloud kon een paar keer op rij niet uitgelezen worden (__why__). Nieuwe poging elk uur.",
+    "slow": "De Toyota-cloud vroeg de app om het rustiger aan te doen. De slotcontrole draait het komende uur elk uur; de gewone uitlezingen gaan door.",
+    "relogin": "MyToyota vraagt om een nieuwe login. Kies Repareren bij dit apparaat en log opnieuw in."
+  },
+  "ph": {
+    "nologin": "Nog geen geldige login - probeer het opnieuw na de volgende uitlezing van de auto.",
+    "wait": "Er is minder dan __s__ seconden geleden een stop gestuurd (apparaatinstelling).",
+    "temp": "Kies een temperatuur tussen __min__ en __max__ °C.",
+    "gap": "Voorverwarmen is minder dan __min__ minuten geleden gestart (apparaatinstelling).",
+    "daily": "Voorverwarmen is vandaag al __max__ keer gestart (apparaatinstelling).",
+    "battery": "De batterij staat op __pct__ % (onder __min__ %) en de auto laadt niet - voorverwarmen niet gestart.",
+    "notrunning": "Voorverwarmen staat niet aan - niets om te stoppen.",
+    "stopdaily": "Voorverwarmen is vandaag al __max__ keer gestopt (apparaatinstelling).",
+    "stale": "Geen recente uitlezing van de auto - voorverwarmen niet gestart. Probeer het opnieuw na de volgende uitlezing."
+  },
+  "cmd": {
+    "unknown": "Onbekende opdracht.",
+    "gate": {
+      "allow_open": "__cmd__ staat uit: zet 'Ontgrendelen en openen toestaan' aan in de apparaatinstellingen.",
+      "allow_engine": "__cmd__ staat uit: zet 'Motor starten toestaan' aan in de apparaatinstellingen.",
+      "allow_charge": "__cmd__ staat uit: zet 'Laadopdrachten toestaan' aan in de apparaatinstellingen.",
+      "allow_wake": "__cmd__ staat uit: zet 'Auto wekken voor verse gegevens toestaan' aan in de apparaatinstellingen."
+    },
+    "gap": "Er is minder dan __min__ minuten geleden een opdracht gestuurd (apparaatinstelling).",
+    "daily": "Vandaag al __max__ opdrachten (apparaatinstelling).",
+    "securegap": "Er is minder dan __s__ seconden geleden een vergrendel- / uit-opdracht gestuurd (apparaatinstelling).",
+    "securedaily": "Vandaag al __max__ vergrendel- / uit-opdrachten (apparaatinstelling).",
+    "stale": "Geen recente uitlezing van de auto - opdracht niet gestuurd. Probeer het opnieuw na de volgende uitlezing.",
+    "battery": "De batterij staat op __pct__ % (onder __min__ %) en de auto laadt niet - opdracht niet gestuurd.",
+    "accepted": "__cmd__: geaccepteerd door Toyota (de auto meldt dit niet terug).",
+    "confirmed": "__cmd__: bevestigd door de auto na __s__ s.",
+    "unconfirmed": "__cmd__: gestuurd, maar de auto meldde de wijziging niet binnen __s__ s.",
+    "name": {
+      "lock": "Auto vergrendelen",
+      "unlock": "Auto ontgrendelen",
+      "trunk_lock": "Achterklep vergrendelen",
+      "trunk_unlock": "Achterklep ontgrendelen",
+      "hazard_on": "Alarmlichten aan",
+      "hazard_off": "Alarmlichten uit",
+      "headlight_on": "Koplampen aan",
+      "headlight_off": "Koplampen uit",
+      "horn": "Claxonneren",
+      "buzzer": "Waarschuwingszoemer",
+      "find": "Auto zoeken",
+      "ventilation": "Ventilatie aan",
+      "ac_settings": "Klimaatinstellingen aan",
+      "engine_start": "Motor starten",
+      "engine_stop": "Motor stoppen",
+      "window_open": "Ramen (power-window-on)",
+      "window_off": "Ramen (power-window-off)",
+      "window_close": "Ramen sluiten",
+      "charge_now": "Nu laden",
+      "charge_timer": "Volgende laadbeurt van de auto instellen",
+      "fresh_data": "Verse gegevens van de auto vragen"
+    },
+    "nohazardoff": "Toyota heeft geen opdracht 'alarmlichten uit' - de auto zet zijn alarmlichten na ongeveer een minuut zelf uit. Er is niets gestuurd.",
+    "offfailed": "__cmd__ kon niet automatisch gestuurd worden - controleer de lichten van de auto.",
+    "badtime": "Kies een dag en een begintijd (en een eindtijd bij 'met eindtijd').",
+    "fresh": "Verse gegevens: de auto is om een nieuwe melding gevraagd; de app leest over 30 seconden opnieuw (de auto kan er enkele minuten over doen).",
+    "freshgap": "__cmd__: hoogstens één keer per __min__ minuten (elk verzoek maakt de auto wakker).",
+    "freshdaily": "__cmd__: hoogstens __max__ keer per dag (elk verzoek maakt de auto wakker)."
+  },
+  "rec": {
+    "confirmed": "__cmd__: bevestigd door de auto na __s__ s (__src__, __time__)",
+    "unconfirmed": "__cmd__: niet bevestigd door de auto binnen __s__ s (__src__, __time__)",
+    "accepted": "__cmd__: geaccepteerd door Toyota na __s__ s (__src__, __time__)",
+    "refused": "__cmd__: geweigerd door Toyota na __s__ s (__src__, __time__)",
+    "noanswer": "__cmd__: geen antwoord van Toyota (__src__, __time__)",
+    "notsent": "__cmd__: niet gestuurd, geweigerd door de app (__src__, __time__)",
+    "src": {
+      "flow": "Flow",
+      "auto": "automatisch uit",
+      "button": "knop"
+    },
+    "name": {
+      "preheat_start": "Voorverwarmen starten",
+      "preheat_stop": "Voorverwarmen stoppen"
+    },
+    "error": "__cmd__: mislukt na __s__ s (__src__, __time__)"
+  },
+  "set": {
+    "range": "Kies tussen __min__ en __max__ minuten."
+  },
+  "tl": {
+    "stale": "Al meer dan 24 uur geen nieuwe gegevens van de auto. Controleer in de MyToyota-app of de connected services van de auto actief zijn.",
+    "cmd": "__cmd__ is niet gelukt: __why__"
+  },
+  "part": {
+    "driver_door": "bestuurdersportier",
+    "passenger_door": "passagiersportier",
+    "rear_left_door": "portier linksachter",
+    "rear_right_door": "portier rechtsachter",
+    "tailgate": "achterklep",
+    "bonnet": "motorkap",
+    "driver_window": "raam bestuurder",
+    "passenger_window": "raam passagier",
+    "rear_left_window": "raam linksachter",
+    "rear_right_window": "raam rechtsachter",
+    "steering": "stuur",
+    "driver_seat": "bestuurdersstoel",
+    "passenger_seat": "passagiersstoel",
+    "rear_left_seat": "stoel linksachter",
+    "rear_right_seat": "stoel rechtsachter",
+    "defroster": "ontdooier",
+    "rear_window": "achterruit"
+  },
+  "err": {
+    "login": "MyToyota heeft de login geweigerd.",
+    "denied": "MyToyota heeft de autogegevens geweigerd.",
+    "net": "De Toyota-cloud gaf geen antwoord.",
+    "http": "De Toyota-cloud antwoordde met een fout (__detail__).",
+    "data": "De Toyota-cloud gaf een onverwacht antwoord (__detail__).",
+    "auth": "Een loginstap is mislukt - probeer het later opnieuw.",
+    "relogin": "MyToyota vraagt om een nieuwe login: kies Repareren bij dit apparaat.",
+    "skip": "Nog geen geldige login - probeer het opnieuw na de volgende uitlezing van de auto.",
+    "refused": "De auto heeft de opdracht geweigerd (__detail__).",
+    "rate": "De Toyota-cloud vroeg de app om het rustiger aan te doen - probeer het later opnieuw.",
+    "other": "Mislukt (__detail__)."
+  },
+  "settings": {
+    "title": "Diagnose",
+    "subtitle": "De toestand van elke auto, voor ondersteuning. Zonder e-mailadres, wachtwoord, logintokens of positie.",
+    "loading": "Laden...",
+    "share": "Om te delen: tik op de tekst hieronder om alles te selecteren, kopieer het en plak het in het forumtopic of een GitHub-issue.",
+    "refresh": "Vernieuwen",
+    "last_read": "Laatst uitgelezen",
+    "ok": "OK",
+    "failed": "mislukt",
+    "at": "om",
+    "reported": "Laatste melding van de auto",
+    "min_ago": "min geleden",
+    "login": "Login",
+    "blocked": "geblokkeerd - gebruik Repareren",
+    "missing": "ontbreekt - gebruik Repareren",
+    "valid_until": "geldig tot",
+    "fails": "Mislukt op rij",
+    "no_cars": "Nog geen auto's toegevoegd.",
+    "read_failed": "Kon niet uitlezen: "
+  },
+  "widget": {
+    "choose": "Kies een auto",
+    "charging": "laadt",
+    "locked": "op slot",
+    "unlocked": "niet op slot",
+    "open": "open",
+    "preheat": "voorverwarmen aan",
+    "at_home": "thuis",
+    "away": "weg",
+    "reported": "auto gemeld"
+  },
+  "intro": {
+    "title": "Voeg je Toyota toe",
+    "login": "Op de volgende pagina log je in met het e-mailadres en wachtwoord van je <b>MyToyota</b>-app (Europa). De auto moet al in die app staan, met actieve connected services.",
+    "reads": "<b>Leest</b> batterij, actieradius, laden, kilometerstand, positie, voorverwarmen en sloten uit de laatste melding die de auto zelf stuurde. Uitlezen maakt de auto nooit wakker, dus waarden kunnen iets achterlopen.",
+    "commands": "<b>Opdrachten vanuit je Flows en de knoppen van het apparaat:</b> voorverwarmen, vergrendelen / ontgrendelen, lichten, claxon, laden en meer. Ontgrendelen, motor starten en laden staan uit tot je ze toestaat in de apparaatinstellingen.",
+    "battery": "<b>Let op de 12V-accu:</b> elke opdracht maakt de auto wakker en kost een beetje stroom uit de kleine 12V-accu, die de app niet kan zien. Lichten die een Flow aanzet, gaan na 5 minuten vanzelf uit. Houd je aan de limieten in de apparaatinstellingen - veilig: hoogstens 20 opdrachten per dag, minstens 1 minuut ertussen, en nooit een Flow die opdrachten in een lus stuurt.",
+    "password": "<b>Je wachtwoord wordt niet bewaard:</b> het gaat alleen naar Toyota voor deze login; de app bewaart alleen de logintokens van Toyota op je Homey. Een geweigerde login wordt nooit vanzelf opnieuw geprobeerd, zodat je account niet geblokkeerd wordt. Om later opnieuw in te loggen, kies je Repareren bij het apparaat.",
+    "continue": "Ga verder om in te loggen."
+  }
+}
