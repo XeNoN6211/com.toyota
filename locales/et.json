@@ -173,5 +173,14 @@
     "at_home": "kodus",
     "away": "eemal",
     "reported": "auto teatas"
+  },
+  "cond": {
+    "novalue": "__name__ pole veel teada, seega Flow peatub siin. Proovi uuesti pärast auto järgmist lugemist.",
+    "name": {
+      "measure_battery": "Aku tase",
+      "toyota_range": "Sõiduulatus",
+      "toyota_fuel": "Kütusetase",
+      "toyota_fuel_range": "Sõiduulatus kütusega"
+    }
   }
 }

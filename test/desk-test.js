@@ -1,4 +1,4 @@
-// Toyota (com.toyota) - test/desk-test.js - desk test with a fake Homey + fake Toyota cloud - v1.9.3 - 2026-12-19 12:00
+// Toyota (com.toyota) - test/desk-test.js - desk test with a fake Homey + fake Toyota cloud - v1.9.3 - 2026-12-20
 // ------------------------------------------------------------------------
 // Key Features:
 // - Target: drivers/car (driver.js + device.js) + lib/toyota.js on the desk (no network, no Homey).
@@ -54,6 +54,7 @@
 //   Review: 32o / 32p full hybrid (fuelType B) at the first read, other cars only after 3 reads in a row, 32j a refused read = unknown, 32k-32n plug-in hybrid with a failed read,
 //   one odd answer, a failed add / energy change tried again.
 // - v1.9.3 (19 Dec 2026 12:00, PR, Dutch): section 33 Dutch texts (locale keys, manifest, language setting, pair page, words).
+// - v1.9.3 (20 Dec 2026, PR, below-X conditions): section 34 battery / range / fuel level / range on fuel "is below X".
 // ------------------------------------------------------------------------
 // User Config:
 const HOME = { lat: 52.0, lon: 5.0 };     // fake Homey location (target: fake geolocation)
@@ -1407,6 +1408,30 @@ async function makeDevice(homey, driver, paired) {
   const lang33b = TL.settings.language; TL.settings.language = 'nl';
   check('33h language nl: door / heater codes become Dutch words', () => assert.strictEqual(TL.d._parts(['driver_door', 'tailgate', 'driver_seat']), 'bestuurdersportier, achterklep, bestuurdersstoel'));
   TL.settings.language = lang33b;
+
+  // 34 - v1.9.3 (PR): conditions "<value> is below X" (last known value; no value yet = the Flow stops)
+  const D34 = await makeDevice(homey, driver, { data: { id: 'VIN1' }, settings: { username: 'b@example.com', password: 'pw1', vin: 'VIN1' } });
+  const caps34 = { measure_battery: 40, toyota_range: 180, toyota_fuel: 25, toyota_fuel_range: 300 };
+  Object.entries(caps34).forEach(([k, v]) => { D34.d.added.push(k); D34.caps[k] = v; });
+  const run34 = (id, args) => homey.runs[id](Object.assign({ device: D34.d }, args));
+  const r34 = { b50: await run34('battery_below', { percent: 50 }), b40: await run34('battery_below', { percent: 40 }),
+    b20: await run34('battery_below', { percent: 20 }), r200: await run34('range_below', { km: 200 }), r100: await run34('range_below', { km: 100 }),
+    f30: await run34('fuel_level_below', { percent: 30 }), f25: await run34('fuel_level_below', { percent: 25 }),
+    fr350: await run34('fuel_range_below', { km: 350 }), fr300: await run34('fuel_range_below', { km: 300 }) };
+  check('34a battery 40 %: below 50 yes, below 40 no, below 20 no', () => assert.deepStrictEqual([r34.b50, r34.b40, r34.b20], [true, false, false]));
+  check('34b range 180 km: below 200 yes, below 100 no', () => assert.deepStrictEqual([r34.r200, r34.r100], [true, false]));
+  check('34c fuel 25 %: below 30 yes, below 25 no', () => assert.deepStrictEqual([r34.f30, r34.f25], [true, false]));
+  check('34d range on fuel 300 km: below 350 yes, below 300 no', () => assert.deepStrictEqual([r34.fr350, r34.fr300], [true, false]));
+  D34.caps.measure_battery = null;
+  let e34 = null; try { await run34('battery_below', { percent: 50 }); } catch (e) { e34 = e; }
+  check('34e no value yet: the Flow stops with a reason (not "is not below")', () => { assert.ok(e34, 'should throw'); assert.ok(/battery level/i.test(e34.message), e34.message); });
+  D34.settings.language = 'nl'; let e34nl = null; try { await run34('battery_below', { percent: 50 }); } catch (e) { e34nl = e; }
+  check('34e2 the reason in Dutch with language nl', () => assert.ok(e34nl && /batterijniveau is nog niet bekend/.test(e34nl.message), e34nl && e34nl.message));
+  check('34f manifest: each below card only for cars with that capability, with a [[limit]] in the title', () => {
+    const f34 = { battery_below: ['measure_battery', 'percent'], range_below: ['toyota_range', 'km'], fuel_level_below: ['toyota_fuel', 'percent'], fuel_range_below: ['toyota_fuel_range', 'km'] };
+    Object.entries(f34).forEach(([id, [cap, arg]]) => { const c = manifest.flow.conditions.find((x) => x.id === id); assert.ok(c, id);
+      assert.strictEqual(c.args.find((x) => x.type === 'device').filter, 'driver_id=car&capabilities=' + cap, id);
+      assert.ok(c.titleFormatted.en.includes('[[' + arg + ']]') && c.titleFormatted.nl.includes('[[' + arg + ']]'), id); }); });
 
   console.log('passed', passed, 'failed', failed);
   process.exit(failed ? 1 : 0);

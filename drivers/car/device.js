@@ -213,6 +213,8 @@
 //   Review: a sure full hybrid (fullHybrid, fuelType B) loses them at the first good read; any other car only after
 //   NO_BATT_READS good reads in a row with electric false (removing loses Insights and breaks Flows); electric null (unknown) changes nothing; a failed add / remove / energy change is tried again at the next read.
 // - v1.9.3 (19 Dec 2026 12:00, PR, Dutch): LOCALES + nl (locales/nl.json); setting language: auto / en / nl / et.
+// - v1.9.3 (20 Dec 2026, PR, below-X conditions): belowCheck(cap, limit) for the conditions battery / range / fuel level /
+//   range on fuel "is below X"; no value yet throws (locale cond.novalue), so the Flow stops instead of reading as "not below".
 // ------------------------------------------------------------------------
 // User Config:
 // TOYOTA - target: this car via the MyToyota Europe cloud (reads; commands are in PREHEAT / COMMANDS)
@@ -1696,6 +1698,16 @@ class ToyotaCarDevice extends Homey.Device {                     // one Toyota c
     const detail = e && e.detail ? e.detail : (e && e.status ? 'HTTP ' + e.status            // Toyota's reason / status
       : (e && e.message ? String(e.message).replace(/^Toyota: /, '').slice(0, 120) : '-')); // else the lib's short reason (second check: keep "no car on this account")
     return this._t('err.' + (known ? code : 'other'), { detail });
+  }
+
+  // belowCheck - v1.9.3: condition "<value> is below X" (battery, range, fuel level, range on fuel) from the last known
+  // value on the device (never wakes the car). No value yet throws (Flow stops), so "is not below" never passes on unknown.
+  belowCheck(cap, limit) {
+    const v = this.hasCapability(cap) ? this.getCapabilityValue(cap) : null; // last known value
+    if (typeof v !== 'number' || !Number.isFinite(v)) {        // no value yet: stop the Flow with a reason
+      throw new Error(this._t('cond.novalue', { name: this._t('cond.name.' + cap) }));
+    }
+    return v < Number(limit);                                  // true = below the Flow's limit
   }
 
   // _t - v1.4: one of the app's own texts in the language of setting "language" (auto = Homey's language when the app

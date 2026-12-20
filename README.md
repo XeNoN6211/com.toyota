@@ -35,7 +35,8 @@ now, pre-heat start / stop. They follow the same settings and limits as the Flow
   arrived home / left home - Charging started / stopped - Pre-heat started / stopped - The car was locked /
   unlocked - Open doors / windows changed - The range changed - The odometer changed - The fuel level changed /
   dropped below - The range on fuel changed - The number of warning lights changed - and Homey's own battery cards.
-- **And:** The car is / is not at home - charging - locked - Pre-heat is / is not running.
+- **And:** The car is / is not at home - charging - locked - Pre-heat is / is not running - The car's data is / is not
+  older than - The battery / range / fuel level / range on fuel is / is not below.
 - **Then:** Start / stop pre-heat - Lock / unlock the car - Send a command to the car (tailgate, lights, horn,
   buzzer, find, ventilation, engine, windows) - Charge the car now - Set the car's next charge - Read the car now.
 
