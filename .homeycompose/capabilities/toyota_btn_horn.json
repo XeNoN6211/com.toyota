@@ -3,7 +3,9 @@
   "title": {
     "en": "Sound the horn",
     "nl": "Claxonneren",
-    "et": "Anna signaali"
+    "et": "Anna signaali",
+    "de": "Hupen",
+    "fr": "Klaxonner"
   },
   "getable": false,
   "setable": true,

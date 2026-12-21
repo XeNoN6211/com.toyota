@@ -1,7 +1,9 @@
 {
   "name": {
     "en": "Car",
-    "nl": "Auto"
+    "nl": "Auto",
+    "de": "Auto",
+    "fr": "Voiture"
   },
   "class": "car",
   "energy": {
@@ -67,23 +69,33 @@
       "options": {
         "title": {
           "en": "Log in with your MyToyota account",
-          "nl": "Log in met je MyToyota-account"
+          "nl": "Log in met je MyToyota-account",
+          "de": "Mit deinem MyToyota-Konto anmelden",
+          "fr": "Se connecter avec votre compte MyToyota"
         },
         "usernameLabel": {
           "en": "E-mail address",
-          "nl": "E-mailadres"
+          "nl": "E-mailadres",
+          "de": "E-Mail-Adresse",
+          "fr": "Adresse e-mail"
         },
         "usernamePlaceholder": {
           "en": "you@example.com",
-          "nl": "jij@voorbeeld.nl"
+          "nl": "jij@voorbeeld.nl",
+          "de": "du@example.com",
+          "fr": "vous@example.com"
         },
         "passwordLabel": {
           "en": "Password",
-          "nl": "Wachtwoord"
+          "nl": "Wachtwoord",
+          "de": "Passwort",
+          "fr": "Mot de passe"
         },
         "passwordPlaceholder": {
           "en": "Password",
-          "nl": "Wachtwoord"
+          "nl": "Wachtwoord",
+          "de": "Passwort",
+          "fr": "Mot de passe"
         }
       }
     },
@@ -106,23 +118,33 @@
       "options": {
         "title": {
           "en": "Log in again with your MyToyota account",
-          "nl": "Log opnieuw in met je MyToyota-account"
+          "nl": "Log opnieuw in met je MyToyota-account",
+          "de": "Mit deinem MyToyota-Konto erneut anmelden",
+          "fr": "Se reconnecter avec votre compte MyToyota"
         },
         "usernameLabel": {
           "en": "E-mail address",
-          "nl": "E-mailadres"
+          "nl": "E-mailadres",
+          "de": "E-Mail-Adresse",
+          "fr": "Adresse e-mail"
         },
         "usernamePlaceholder": {
           "en": "you@example.com",
-          "nl": "jij@voorbeeld.nl"
+          "nl": "jij@voorbeeld.nl",
+          "de": "du@example.com",
+          "fr": "vous@example.com"
         },
         "passwordLabel": {
           "en": "Password",
-          "nl": "Wachtwoord"
+          "nl": "Wachtwoord",
+          "de": "Passwort",
+          "fr": "Mot de passe"
         },
         "passwordPlaceholder": {
           "en": "Password",
-          "nl": "Wachtwoord"
+          "nl": "Wachtwoord",
+          "de": "Passwort",
+          "fr": "Mot de passe"
         }
       }
     }

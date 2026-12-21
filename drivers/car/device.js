@@ -215,6 +215,8 @@
 // - v1.9.3 (19 Dec 2026 12:00, PR, Dutch): LOCALES + nl (locales/nl.json); setting language: auto / en / nl / et.
 // - v1.9.3 (20 Dec 2026 12:40, PR, below-X conditions): belowCheck(cap, limit) for the conditions battery / range / fuel level /
 //   range on fuel "is below X"; no value yet throws (locale cond.novalue), so the Flow stops instead of reading as "not below".
+// - v1.9.4 (21 Dec 2026 07:00, PR, German / French): LOCALES + de / fr (locales/de.json, fr.json); setting language: auto / en / nl /
+//   de / fr / et; every manifest text and the pair page in German and French too.
 // ------------------------------------------------------------------------
 // User Config:
 // TOYOTA - target: this car via the MyToyota Europe cloud (reads; commands are in PREHEAT / COMMANDS)
@@ -337,8 +339,9 @@ const LOW_BATT = { dflt: 10, min: 0, max: 50, hystPct: 2 };
 // TIMELINE - target: Homey timeline notices of this car (v1.9.0): at most dayMax per local day; staleMin = car data
 // older than this (minutes) counts as "no news from the car"
 const TIMELINE = { dayMax: 5, staleMin: 24 * 60 };
-// LOCALES - target: the app's own texts per language (setting language: auto / en / nl / et); en = fallback for a missing text
-const LOCALES = { en: require('../../locales/en.json'), nl: require('../../locales/nl.json'), et: require('../../locales/et.json') };
+// LOCALES - target: the app's own texts per language (setting language: auto / en / nl / de / fr / et); en = fallback for a missing text
+const LOCALES = { en: require('../../locales/en.json'), nl: require('../../locales/nl.json'), de: require('../../locales/de.json'), // v1.9.4: + de / fr
+  fr: require('../../locales/fr.json'), et: require('../../locales/et.json') };
 // CMD_LOG - target: this device's store cmdLog + capability toyota_last_command (v1.4 command record); keep = records kept
 const CMD_LOG = { keep: 50, resultMax: 300 };
 // TZ_FALLBACK - target: km today day boundary + HH:MM in "Last read" when the Homey time zone cannot be read
@@ -1717,7 +1720,7 @@ class ToyotaCarDevice extends Homey.Device {                     // one Toyota c
   // _t - v1.4: one of the app's own texts in the language of setting "language" (auto = Homey's language when the app
   // has it, else English); __name__ placeholders filled from vars; a text missing in that language = the English one
   _t(key, vars) {
-    let lang = String(this.getSetting('language') || 'auto');  // auto / en / nl / et
+    let lang = String(this.getSetting('language') || 'auto');  // auto / en / nl / de / fr / et
     if (!LOCALES[lang]) {                                      // auto (or an unknown value)
       let hl = 'en';                                           // Homey's language
       try { hl = String(this.homey.i18n.getLanguage() || 'en'); } catch (e) { hl = 'en'; }

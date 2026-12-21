@@ -55,6 +55,8 @@
 //   one odd answer, a failed add / energy change tried again.
 // - v1.9.3 (19 Dec 2026 12:00, PR, Dutch): section 33 Dutch texts (locale keys, manifest, language setting, pair page, words).
 // - v1.9.3 (20 Dec 2026 12:40, PR, below-X conditions): section 34 battery / range / fuel level / range on fuel "is below X".
+// - v1.9.4 (21 Dec 2026 07:00, PR, German / French): section 35 German and French texts (locale keys, manifest, language setting,
+//   pair page, readme, words); 23k expects en / nl / de / fr titles.
 // ------------------------------------------------------------------------
 // User Config:
 const HOME = { lat: 52.0, lon: 5.0 };     // fake Homey location (target: fake geolocation)
@@ -758,7 +760,7 @@ async function makeDevice(homey, driver, paired) {
   check('19j auto + Homey in Estonian = Estonian', () => assert.strictEqual(V.d._t('read.closed'), ET.read.closed));
   FAKE.lang = 'nl';
   check('19k auto + Homey in Dutch = Dutch (v1.9.3: nl file)', () => assert.strictEqual(V.d._t('read.closed'), 'alles dicht'));
-  FAKE.lang = 'fr';
+  FAKE.lang = 'sv'; // v1.9.4: fr is now an app language, so Swedish
   check('19k2 auto + Homey in a language the app does not have = English', () => assert.strictEqual(V.d._t('read.closed'), EN.read.closed));
   V.settings.language = 'en'; FAKE.lang = 'et';
   check('19l en chosen on an Estonian Homey = English', () => assert.strictEqual(V.d._t('read.closed'), EN.read.closed));
@@ -929,8 +931,8 @@ async function makeDevice(homey, driver, paired) {
     assert.strictEqual(HY.caps.toyota_warnings, 2); assert.strictEqual(homey.fired.fuel_below.length, 1); assert.deepStrictEqual(HY.d.removed.filter((k) => FUEL_CAPS.includes(k)), []); });
   cloud.fuel = 25; await HY.d.read('test');
   check('23j a rise fires nothing', () => assert.strictEqual(homey.fired.fuel_below.length, 1));
-  check('23k manifest: capabilities English + Dutch (v1.9.3), Insights on, not on the driver list (added per car)', () => FUEL_CAPS.forEach((k) => { const c = manifest.capabilities[k];
-    assert.ok(c && c.insights === true, k); assert.deepStrictEqual(Object.keys(c.title), ['en', 'nl']); assert.ok(!/[()]/.test(c.title.en), k); assert.ok(!drv.capabilities.includes(k), k); }));
+  check('23k manifest: capabilities English + Dutch (v1.9.3) + German / French (v1.9.4), Insights on, not on the driver list (added per car)', () => FUEL_CAPS.forEach((k) => { const c = manifest.capabilities[k];
+    assert.ok(c && c.insights === true, k); assert.deepStrictEqual(Object.keys(c.title), ['en', 'nl', 'de', 'fr']); assert.ok(!/[()]/.test(c.title.en), k); assert.ok(!drv.capabilities.includes(k), k); }));
   check('23l manifest: fuel cards only for cars with the capability', () => ['toyota_fuel_changed', 'fuel_below', 'toyota_fuel_range_changed', 'toyota_warnings_changed'].forEach((id) => {
     const t = manifest.flow.triggers.find((x) => x.id === id); assert.ok(t, id); assert.ok(/capabilities=toyota_(fuel|fuel_range|warnings)/.test(t.args.find((a) => a.type === 'device').filter), id); }));
   check('23m car_read tokens: 19 + 3 of v1.6.0 + 2 of v1.7.0 (charging speed / power estimate)', () => assert.strictEqual(tokenDefs.length, 24));
@@ -1442,6 +1444,29 @@ async function makeDevice(homey, driver, paired) {
     Object.entries(f34).forEach(([id, [cap, arg]]) => { const c = manifest.flow.conditions.find((x) => x.id === id); assert.ok(c, id);
       assert.strictEqual(c.args.find((x) => x.type === 'device').filter, 'driver_id=car&capabilities=' + cap, id);
       assert.ok(c.titleFormatted.en.includes('[[' + arg + ']]') && c.titleFormatted.nl.includes('[[' + arg + ']]'), id); }); });
+
+  // 35 - v1.9.4 (PR, German / French): every app text also in German and French
+  for (const [L, name, words] of [['de', 'Deutsch', 'Fahrertür, Heckklappe, Fahrersitz'], ['fr', 'Français', 'porte conducteur, hayon, siège conducteur']]) {
+    const LO = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'locales', L + '.json'), 'utf8'));
+    check('35a ' + L + ': every Dutch message key (incl. pair page) has a text', () => { const have = new Set(flat33(LO, '')); flat33(NL, '').forEach((k) => assert.ok(have.has(k), k)); });
+    check('35b ' + L + ': same __placeholders__ as English', () => flat33(EN, '').forEach((k) => {
+      const get = (o) => k.split('.').reduce((x, y) => x[y], o); const ph = (t) => (String(t).match(/__[a-z]+__/g) || []).sort().join(',');
+      assert.strictEqual(ph(get(LO)), ph(get(EN)), k); }));
+    const miss = [];                                             // manifest texts with English but not this language
+    const walk = (o, p) => { if (Array.isArray(o)) return o.forEach((x, i) => walk(x, p + '[' + i + ']'));
+      if (o && typeof o === 'object') { if (typeof o.en === 'string' && typeof o[L] !== 'string') miss.push(p); Object.keys(o).forEach((k) => walk(o[k], p + '.' + k)); } };
+    walk(manifest, 'app');
+    check('35c ' + L + ': every text in app.json', () => assert.deepStrictEqual(miss, []));
+    check('35d ' + L + ': Flow card titles keep their [[arguments]] and !{{ }} form', () => [...manifest.flow.triggers, ...manifest.flow.conditions, ...manifest.flow.actions]
+      .forEach((c) => ['title', 'titleFormatted'].filter((t) => c[t]).forEach((t) => { const a = (x) => (x.match(/\[\[[a-z]+\]\]/g) || []).sort().join(',') + '|' + /!\{\{[^|}]+\|[^}]+\}\}/.test(x);
+        assert.strictEqual(a(c[t][L]), a(c[t].en), c.id + ' ' + t); })));
+    check('35e ' + L + ': language setting offers ' + name, () => assert.ok(lang33.values.some((v) => v.id === L && v.label.en === name)));
+    check('35f ' + L + ': readme exists', () => assert.ok(fs.readFileSync(path.join(__dirname, '..', 'README.' + L + '.txt'), 'utf8').length > 200));
+    const before = TL.settings.language; TL.settings.language = L;
+    check('35g ' + L + ': door / heater codes become words of the language', () => assert.strictEqual(TL.d._parts(['driver_door', 'tailgate', 'driver_seat']), words));
+    check('35h ' + L + ': message text with placeholder', () => assert.strictEqual(TL.d._t('cmd.gap', { min: 1 }), LO.cmd.gap.replace('__min__', '1')));
+    TL.settings.language = before;
+  }
 
   console.log('passed', passed, 'failed', failed);
   process.exit(failed ? 1 : 0);

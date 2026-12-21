@@ -2,7 +2,9 @@
   "type": "string",
   "title": {
     "en": "Heaters on",
-    "nl": "Verwarming aan"
+    "nl": "Verwarming aan",
+    "de": "Heizungen an",
+    "fr": "Chauffages allumés"
   },
   "getable": true,
   "setable": false,

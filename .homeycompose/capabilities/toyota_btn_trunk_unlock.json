@@ -3,7 +3,9 @@
   "title": {
     "en": "Unlock the tailgate",
     "nl": "Achterklep ontgrendelen",
-    "et": "Ava tagaluugi lukk"
+    "et": "Ava tagaluugi lukk",
+    "de": "Heckklappe entriegeln",
+    "fr": "Déverrouiller le hayon"
   },
   "getable": false,
   "setable": true,

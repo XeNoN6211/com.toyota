@@ -1,0 +1,195 @@
+{
+  "pair": {
+    "no_cars": "Auf diesem MyToyota-Konto wurde kein Auto gefunden. Füge das Auto zuerst in der MyToyota-App auf dem Smartphone hinzu.",
+    "wrong_car": "Dieses Auto ist nicht auf diesem MyToyota-Konto. Melde dich mit dem Konto an, mit dem das Auto hinzugefügt wurde.",
+    "all_added": "Alle Autos dieses Kontos sind bereits hinzugefügt.",
+    "dup_car": "Dieses Konto hat bereits ein eigenes Gerät für dieses Auto. Verwende dieses oder melde dich mit dem Konto an, zu dem dieses Gerät gehört."
+  },
+  "read": {
+    "busy": "Ein Auslesen läuft bereits",
+    "none": "keine",
+    "closed": "alles geschlossen",
+    "to_full": "__h____m__ min bis voll"
+  },
+  "why": {
+    "login": "Anmeldung abgelehnt",
+    "denied": "Daten abgelehnt",
+    "net": "keine Antwort",
+    "http": "Serverfehler",
+    "data": "unerwartete Antwort",
+    "auth": "Anmeldeschritt fehlgeschlagen",
+    "other": "fehlgeschlagen",
+    "relogin": "erneut anmelden"
+  },
+  "warn": {
+    "login": "MyToyota hat die Anmeldung abgelehnt. Das Auslesen ist pausiert, damit dein Konto nicht gesperrt wird. Melde dich erneut an: wähle Reparieren für dieses Gerät.",
+    "denied": "MyToyota hat die Anmeldung angenommen, aber die Autodaten abgelehnt. Prüfe in der MyToyota-App, ob die Connected Services des Autos aktiv sind. Nächster Versuch in 12 Stunden.",
+    "backoff": "Die Toyota-Cloud konnte mehrmals hintereinander nicht ausgelesen werden (__why__). Neuer Versuch jede Stunde.",
+    "slow": "Die Toyota-Cloud hat die App gebeten, langsamer zu machen. Die Schlossprüfung läuft in der nächsten Stunde nur stündlich; das normale Auslesen geht weiter.",
+    "relogin": "MyToyota benötigt eine neue Anmeldung. Wähle Reparieren für dieses Gerät und melde dich erneut an."
+  },
+  "ph": {
+    "nologin": "Noch keine gültige Anmeldung - versuche es nach dem nächsten Auslesen des Autos erneut.",
+    "wait": "Ein Stopp wurde vor weniger als __s__ Sekunden gesendet (Geräteeinstellung).",
+    "temp": "Wähle eine Temperatur zwischen __min__ und __max__ °C.",
+    "gap": "Die Vorklimatisierung wurde vor weniger als __min__ Minuten gestartet (Geräteeinstellung).",
+    "daily": "Die Vorklimatisierung wurde heute bereits __max__ Mal gestartet (Geräteeinstellung).",
+    "battery": "Der Akku steht bei __pct__ % (unter __min__ %) und das Auto lädt nicht - Vorklimatisierung nicht gestartet.",
+    "notrunning": "Die Vorklimatisierung läuft nicht - nichts zu stoppen.",
+    "stopdaily": "Die Vorklimatisierung wurde heute bereits __max__ Mal gestoppt (Geräteeinstellung).",
+    "stale": "Kein aktuelles Auslesen des Autos - Vorklimatisierung nicht gestartet. Versuche es nach dem nächsten Auslesen erneut."
+  },
+  "cmd": {
+    "unknown": "Unbekannter Befehl.",
+    "gate": {
+      "allow_open": "__cmd__ ist ausgeschaltet: schalte 'Entriegeln und Öffnen erlauben' in den Geräteeinstellungen ein.",
+      "allow_engine": "__cmd__ ist ausgeschaltet: schalte 'Motorstart erlauben' in den Geräteeinstellungen ein.",
+      "allow_charge": "__cmd__ ist ausgeschaltet: schalte 'Ladebefehle erlauben' in den Geräteeinstellungen ein.",
+      "allow_wake": "__cmd__ ist ausgeschaltet: schalte 'Wecken des Autos für neue Daten erlauben' in den Geräteeinstellungen ein."
+    },
+    "gap": "Ein Befehl wurde vor weniger als __min__ Minuten gesendet (Geräteeinstellung).",
+    "daily": "Heute bereits __max__ Befehle (Geräteeinstellung).",
+    "securegap": "Ein Verriegel- / Aus-Befehl wurde vor weniger als __s__ Sekunden gesendet (Geräteeinstellung).",
+    "securedaily": "Heute bereits __max__ Verriegel- / Aus-Befehle (Geräteeinstellung).",
+    "stale": "Kein aktuelles Auslesen des Autos - Befehl nicht gesendet. Versuche es nach dem nächsten Auslesen erneut.",
+    "battery": "Der Akku steht bei __pct__ % (unter __min__ %) und das Auto lädt nicht - Befehl nicht gesendet.",
+    "accepted": "__cmd__: von Toyota angenommen (das Auto meldet dies nicht zurück).",
+    "confirmed": "__cmd__: vom Auto nach __s__ s bestätigt.",
+    "unconfirmed": "__cmd__: gesendet, aber das Auto hat die Änderung nicht innerhalb von __s__ s gemeldet.",
+    "name": {
+      "lock": "Auto verriegeln",
+      "unlock": "Auto entriegeln",
+      "trunk_lock": "Heckklappe verriegeln",
+      "trunk_unlock": "Heckklappe entriegeln",
+      "hazard_on": "Warnblinker an",
+      "hazard_off": "Warnblinker aus",
+      "headlight_on": "Scheinwerfer an",
+      "headlight_off": "Scheinwerfer aus",
+      "horn": "Hupen",
+      "buzzer": "Warnsummer",
+      "find": "Auto finden",
+      "ventilation": "Lüftung an",
+      "ac_settings": "Klimaeinstellungen an",
+      "engine_start": "Motor starten",
+      "engine_stop": "Motor stoppen",
+      "window_open": "Fenster (power-window-on)",
+      "window_off": "Fenster (power-window-off)",
+      "window_close": "Fenster schließen",
+      "charge_now": "Jetzt laden",
+      "charge_timer": "Nächstes Laden des Autos einstellen",
+      "fresh_data": "Neue Daten vom Auto holen"
+    },
+    "nohazardoff": "Toyota hat keinen Befehl 'Warnblinker aus' - das Auto schaltet seine Warnblinker nach etwa einer Minute selbst aus. Es wurde nichts gesendet.",
+    "offfailed": "__cmd__ konnte nicht automatisch gesendet werden - prüfe die Beleuchtung des Autos.",
+    "badtime": "Wähle einen Tag und eine Startzeit (und eine Endzeit bei 'mit Endzeit').",
+    "fresh": "Neue Daten: das Auto wurde um eine neue Meldung gebeten; die App liest in 30 Sekunden erneut aus (das Auto kann mehrere Minuten brauchen).",
+    "freshgap": "__cmd__: höchstens einmal pro __min__ Minuten (jede Anfrage weckt das Auto).",
+    "freshdaily": "__cmd__: höchstens __max__ Mal pro Tag (jede Anfrage weckt das Auto)."
+  },
+  "rec": {
+    "confirmed": "__cmd__: vom Auto nach __s__ s bestätigt (__src__, __time__)",
+    "unconfirmed": "__cmd__: vom Auto nicht innerhalb von __s__ s bestätigt (__src__, __time__)",
+    "accepted": "__cmd__: von Toyota nach __s__ s angenommen (__src__, __time__)",
+    "refused": "__cmd__: von Toyota nach __s__ s abgelehnt (__src__, __time__)",
+    "noanswer": "__cmd__: keine Antwort von Toyota (__src__, __time__)",
+    "notsent": "__cmd__: nicht gesendet, von der App abgelehnt (__src__, __time__)",
+    "src": {
+      "flow": "Flow",
+      "auto": "automatisch aus",
+      "button": "Taste"
+    },
+    "name": {
+      "preheat_start": "Vorklimatisierung starten",
+      "preheat_stop": "Vorklimatisierung stoppen"
+    },
+    "error": "__cmd__: fehlgeschlagen nach __s__ s (__src__, __time__)"
+  },
+  "set": {
+    "range": "Wähle zwischen __min__ und __max__ Minuten."
+  },
+  "tl": {
+    "stale": "Seit mehr als 24 Stunden keine neuen Daten vom Auto. Prüfe in der MyToyota-App, ob die Connected Services des Autos aktiv sind.",
+    "cmd": "__cmd__ hat nicht funktioniert: __why__"
+  },
+  "part": {
+    "driver_door": "Fahrertür",
+    "passenger_door": "Beifahrertür",
+    "rear_left_door": "Tür hinten links",
+    "rear_right_door": "Tür hinten rechts",
+    "tailgate": "Heckklappe",
+    "bonnet": "Motorhaube",
+    "driver_window": "Fahrerfenster",
+    "passenger_window": "Beifahrerfenster",
+    "rear_left_window": "Fenster hinten links",
+    "rear_right_window": "Fenster hinten rechts",
+    "steering": "Lenkrad",
+    "driver_seat": "Fahrersitz",
+    "passenger_seat": "Beifahrersitz",
+    "rear_left_seat": "Sitz hinten links",
+    "rear_right_seat": "Sitz hinten rechts",
+    "defroster": "Scheibenenteisung",
+    "rear_window": "Heckscheibe"
+  },
+  "err": {
+    "login": "MyToyota hat die Anmeldung abgelehnt.",
+    "denied": "MyToyota hat die Autodaten abgelehnt.",
+    "net": "Die Toyota-Cloud hat nicht geantwortet.",
+    "http": "Die Toyota-Cloud hat mit einem Fehler geantwortet (__detail__).",
+    "data": "Die Toyota-Cloud hat eine unerwartete Antwort gegeben (__detail__).",
+    "auth": "Ein Anmeldeschritt ist fehlgeschlagen - versuche es später erneut.",
+    "relogin": "MyToyota benötigt eine neue Anmeldung: wähle Reparieren für dieses Gerät.",
+    "skip": "Noch keine gültige Anmeldung - versuche es nach dem nächsten Auslesen des Autos erneut.",
+    "refused": "Das Auto hat den Befehl abgelehnt (__detail__).",
+    "rate": "Die Toyota-Cloud hat die App gebeten, langsamer zu machen - versuche es später erneut.",
+    "other": "Fehlgeschlagen (__detail__)."
+  },
+  "settings": {
+    "title": "Diagnose",
+    "subtitle": "Der Zustand jedes Autos, für den Support. Enthält keine E-Mail, kein Passwort, keine Anmelde-Tokens und keine Position.",
+    "loading": "Laden...",
+    "share": "Zum Teilen: tippe auf den Text unten, um alles auszuwählen, kopiere ihn und füge ihn im Forenthema oder in einem GitHub-Issue ein.",
+    "refresh": "Aktualisieren",
+    "last_read": "Zuletzt ausgelesen",
+    "ok": "OK",
+    "failed": "fehlgeschlagen",
+    "at": "um",
+    "reported": "Letzte Meldung des Autos",
+    "min_ago": "min her",
+    "login": "Anmeldung",
+    "blocked": "gesperrt - Reparieren verwenden",
+    "missing": "fehlt - Reparieren verwenden",
+    "valid_until": "gültig bis",
+    "fails": "Fehler hintereinander",
+    "no_cars": "Noch keine Autos hinzugefügt.",
+    "read_failed": "Konnte nicht lesen: "
+  },
+  "widget": {
+    "choose": "Wähle ein Auto",
+    "charging": "lädt",
+    "locked": "verriegelt",
+    "unlocked": "entriegelt",
+    "open": "offen",
+    "preheat": "Vorklimatisierung an",
+    "at_home": "zu Hause",
+    "away": "unterwegs",
+    "reported": "Auto gemeldet"
+  },
+  "cond": {
+    "novalue": "__name__ ist noch nicht bekannt, daher stoppt der Flow hier. Versuche es nach dem nächsten Auslesen des Autos erneut.",
+    "name": {
+      "measure_battery": "Der Akkustand",
+      "toyota_range": "Die Reichweite",
+      "toyota_fuel": "Der Kraftstoffstand",
+      "toyota_fuel_range": "Die Reichweite mit Kraftstoff"
+    }
+  },
+  "intro": {
+    "title": "Füge deinen Toyota hinzu",
+    "login": "Auf der nächsten Seite meldest du dich mit der E-Mail-Adresse und dem Passwort deiner <b>MyToyota</b>-App (Europa) an. Das Auto muss bereits in dieser App sein, mit aktiven Connected Services.",
+    "reads": "<b>Liest</b> Akku, Reichweite, Laden, Kilometerstand, Position, Vorklimatisierung und Schlösser aus der letzten Meldung, die das Auto selbst gesendet hat. Das Auslesen weckt das Auto nie, daher können Werte etwas hinterherhinken.",
+    "commands": "<b>Befehle aus deinen Flows und über die Tasten des Geräts:</b> Vorklimatisierung, Verriegeln / Entriegeln, Licht, Hupe, Laden und mehr. Entriegeln, Motorstart und Laden sind ausgeschaltet, bis du sie in den Geräteeinstellungen erlaubst.",
+    "battery": "<b>Achte auf die 12-V-Batterie:</b> jeder Befehl weckt das Auto und verbraucht etwas Strom aus der kleinen 12-V-Batterie, die die App nicht sehen kann. Von einem Flow eingeschaltetes Licht geht nach 5 Minuten von selbst aus. Halte dich an die Grenzen in den Geräteeinstellungen - sicher: höchstens 20 Befehle pro Tag, mindestens 1 Minute dazwischen und nie ein Flow, der Befehle in einer Schleife sendet.",
+    "password": "<b>Dein Passwort wird nicht gespeichert:</b> es geht nur für diese Anmeldung an Toyota; die App speichert nur Toyotas Anmelde-Tokens auf deinem Homey. Eine abgelehnte Anmeldung wird nie automatisch wiederholt, damit dein Konto nicht gesperrt wird. Um dich später erneut anzumelden, wähle Reparieren beim Gerät.",
+    "continue": "Fahre fort, um dich anzumelden."
+  }
+}

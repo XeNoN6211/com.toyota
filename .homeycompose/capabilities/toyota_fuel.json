@@ -2,11 +2,15 @@
   "type": "number",
   "title": {
     "en": "Fuel level",
-    "nl": "Brandstof"
+    "nl": "Brandstof",
+    "de": "Kraftstoffstand",
+    "fr": "Niveau de carburant"
   },
   "units": {
     "en": "%",
-    "nl": "%"
+    "nl": "%",
+    "de": "%",
+    "fr": "%"
   },
   "decimals": 0,
   "min": 0,

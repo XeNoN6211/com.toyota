@@ -2,7 +2,9 @@
   "type": "boolean",
   "title": {
     "en": "At home",
-    "nl": "Thuis"
+    "nl": "Thuis",
+    "de": "Zu Hause",
+    "fr": "À la maison"
   },
   "getable": true,
   "setable": false,
@@ -10,11 +12,15 @@
   "insights": true,
   "insightsTitleTrue": {
     "en": "Arrived home",
-    "nl": "Thuisgekomen"
+    "nl": "Thuisgekomen",
+    "de": "Zu Hause angekommen",
+    "fr": "Arrivée à la maison"
   },
   "insightsTitleFalse": {
     "en": "Left home",
-    "nl": "Van huis vertrokken"
+    "nl": "Van huis vertrokken",
+    "de": "Zuhause verlassen",
+    "fr": "A quitté la maison"
   },
   "icon": "/assets/capabilities/at_home.svg"
 }

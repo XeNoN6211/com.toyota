@@ -3,7 +3,9 @@
   "title": {
     "en": "Unlock the car",
     "nl": "Auto ontgrendelen",
-    "et": "Ava auto lukk"
+    "et": "Ava auto lukk",
+    "de": "Auto entriegeln",
+    "fr": "Déverrouiller la voiture"
   },
   "getable": false,
   "setable": true,

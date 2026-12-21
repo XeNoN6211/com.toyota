@@ -2,7 +2,9 @@
   "type": "string",
   "title": {
     "en": "Car last reported",
-    "nl": "Laatste melding van de auto"
+    "nl": "Laatste melding van de auto",
+    "de": "Letzte Meldung des Autos",
+    "fr": "Dernier rapport de la voiture"
   },
   "getable": true,
   "setable": false,

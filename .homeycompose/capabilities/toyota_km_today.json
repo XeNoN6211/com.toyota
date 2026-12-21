@@ -2,11 +2,15 @@
   "type": "number",
   "title": {
     "en": "Driven today",
-    "nl": "Vandaag gereden"
+    "nl": "Vandaag gereden",
+    "de": "Heute gefahren",
+    "fr": "Parcouru aujourd'hui"
   },
   "units": {
     "en": "km",
-    "nl": "km"
+    "nl": "km",
+    "de": "km",
+    "fr": "km"
   },
   "decimals": 1,
   "getable": true,

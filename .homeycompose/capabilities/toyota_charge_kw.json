@@ -3,11 +3,15 @@
   "title": {
     "en": "Charging power (estimate)",
     "nl": "Laadvermogen (schatting)",
-    "et": "Laadimisvõimsus (hinnang)"
+    "et": "Laadimisvõimsus (hinnang)",
+    "de": "Ladeleistung (Schätzung)",
+    "fr": "Puissance de charge (estimation)"
   },
   "units": {
     "en": "kW",
-    "nl": "kW"
+    "nl": "kW",
+    "de": "kW",
+    "fr": "kW"
   },
   "decimals": 1,
   "getable": true,

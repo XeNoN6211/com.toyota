@@ -2,11 +2,15 @@
   "type": "number",
   "title": {
     "en": "Distance from home",
-    "nl": "Afstand tot thuis"
+    "nl": "Afstand tot thuis",
+    "de": "Entfernung von zu Hause",
+    "fr": "Distance de la maison"
   },
   "units": {
     "en": "km",
-    "nl": "km"
+    "nl": "km",
+    "de": "km",
+    "fr": "km"
   },
   "decimals": 1,
   "getable": true,

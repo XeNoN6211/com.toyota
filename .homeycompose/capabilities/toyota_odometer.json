@@ -2,11 +2,15 @@
   "type": "number",
   "title": {
     "en": "Odometer",
-    "nl": "Kilometerstand"
+    "nl": "Kilometerstand",
+    "de": "Kilometerstand",
+    "fr": "Kilométrage"
   },
   "units": {
     "en": "km",
-    "nl": "km"
+    "nl": "km",
+    "de": "km",
+    "fr": "km"
   },
   "decimals": 0,
   "getable": true,

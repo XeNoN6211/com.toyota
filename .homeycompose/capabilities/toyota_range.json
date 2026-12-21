@@ -2,11 +2,15 @@
   "type": "number",
   "title": {
     "en": "Range",
-    "nl": "Actieradius"
+    "nl": "Actieradius",
+    "de": "Reichweite",
+    "fr": "Autonomie"
   },
   "units": {
     "en": "km",
-    "nl": "km"
+    "nl": "km",
+    "de": "km",
+    "fr": "km"
   },
   "decimals": 0,
   "getable": true,

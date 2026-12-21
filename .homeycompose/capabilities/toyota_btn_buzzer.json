@@ -3,7 +3,9 @@
   "title": {
     "en": "Warning buzzer",
     "nl": "Waarschuwingszoemer",
-    "et": "Hoiatussumisti"
+    "et": "Hoiatussumisti",
+    "de": "Warnsummer",
+    "fr": "Alarme sonore"
   },
   "getable": false,
   "setable": true,

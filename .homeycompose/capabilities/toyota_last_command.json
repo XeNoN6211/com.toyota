@@ -2,7 +2,9 @@
   "type": "string",
   "title": {
     "en": "Last command",
-    "nl": "Laatste opdracht"
+    "nl": "Laatste opdracht",
+    "de": "Letzter Befehl",
+    "fr": "Dernière commande"
   },
   "getable": true,
   "setable": false,

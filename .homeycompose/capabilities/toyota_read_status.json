@@ -2,7 +2,9 @@
   "type": "string",
   "title": {
     "en": "Last read",
-    "nl": "Laatst uitgelezen"
+    "nl": "Laatst uitgelezen",
+    "de": "Zuletzt ausgelesen",
+    "fr": "Dernière lecture"
   },
   "getable": true,
   "setable": false,

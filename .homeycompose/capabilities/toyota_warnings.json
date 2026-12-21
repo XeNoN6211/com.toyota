@@ -2,7 +2,9 @@
   "type": "number",
   "title": {
     "en": "Warning lights",
-    "nl": "Waarschuwingslampjes"
+    "nl": "Waarschuwingslampjes",
+    "de": "Warnleuchten",
+    "fr": "Voyants d'alerte"
   },
   "decimals": 0,
   "min": 0,

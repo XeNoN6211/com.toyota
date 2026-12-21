@@ -2,7 +2,9 @@
   "type": "string",
   "title": {
     "en": "Open",
-    "nl": "Open"
+    "nl": "Open",
+    "de": "Offen",
+    "fr": "Ouvert"
   },
   "getable": true,
   "setable": false,
