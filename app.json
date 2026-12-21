@@ -2768,7 +2768,7 @@
       "setable": false,
       "uiComponent": "sensor",
       "insights": true,
-      "icon": "/assets/capabilities/range.svg"
+      "icon": "/assets/capabilities/range_ac.svg"
     },
     "toyota_read_status": {
       "type": "string",
