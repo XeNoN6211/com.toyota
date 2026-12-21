@@ -655,6 +655,7 @@ class ToyotaCarDevice extends Homey.Device {                     // one Toyota c
         // v1.3: electric false = hybrid (no battery values at all); v1.9.2: null (unknown this time) = as the last good read
         const ev = r.electric === null ? pg.electric !== false : r.electric !== false;
         out = { ok: true, at, batteryPct: ev ? known(r.batteryPct, pg.batteryPct) : r.batteryPct, rangeKm: ev ? known(r.rangeKm, pg.rangeKm) : r.rangeKm,
+          rangeAcKm: ev ? known(Number.isFinite(r.rangeAcKm) && r.rangeAcKm >= 0 ? r.rangeAcKm : null, pg.rangeAcKm) : null,
           chargingStatus: r.chargingStatus, remainingMin: r.remainingMin, carAt: known(r.carAt, pg.carAt), electric: ev }; // v1.7.1: a half-filled report keeps the last known battery / range / time
         Object.assign(out, this._carStats(r, this._get('good', null))); // odometer, km today, home, pre-heat
         Object.assign(out, await this._chargeRate(r, this._get('good', null))); // v1.7.0: charging speed estimate
@@ -683,6 +684,9 @@ class ToyotaCarDevice extends Homey.Device {                     // one Toyota c
         if (!this._get('offWarn', false)) this.unsetWarning().catch(() => {}); // v1.3: no lights-off warning = clear
         await this._fuelCaps(r);                                 // v1.4.5: add the fuel capabilities when the car reports fuel
         await this._evCaps(r);                                   // v1.9.2: battery / charging capabilities only for a car with a drive battery
+        if (Number.isFinite(out.rangeAcKm) && !this.hasCapability('toyota_range_ac')) {
+          await this.addCapability('toyota_range_ac').catch((e) => this.error('addCapability', 'toyota_range_ac', e.message));
+        }
         await this._show(out);                                   // capabilities
         this._fire(out, true);                                   // trigger "Car data was read"
         this._fuelBelow(prevFuel, Number.isFinite(r.fuelPct) ? r.fuelPct : null); // v1.4.5: "The fuel level dropped below"
@@ -1806,6 +1810,9 @@ class ToyotaCarDevice extends Homey.Device {                     // one Toyota c
       if (noBattery && r.fullHybrid !== true && count < NO_BATT_READS) return; // not sure yet: wait for the next good read
       let done = true;                                           // every step below worked
       const failed = (what) => (e) => { done = false; this.error(what, e.message); }; // log + try again at the next read
+      if (noBattery && this.hasCapability('toyota_range_ac')) {
+        await this.removeCapability('toyota_range_ac').catch(failed('removeCapability toyota_range_ac'));
+      }
       for (const cap of EV_CAPS) {                               // each battery / charging capability
         if (noBattery && this.hasCapability(cap)) {
           await this.removeCapability(cap).catch(failed('removeCapability ' + cap));
@@ -1851,6 +1858,7 @@ class ToyotaCarDevice extends Homey.Device {                     // one Toyota c
     const vals = {
       measure_battery: n(g.batteryPct, 0),                       // %
       toyota_range: n(g.rangeKm, 0),                             // km
+      toyota_range_ac: n(g.rangeAcKm, 1),
       toyota_charging: this._isCharging(g.chargingStatus),       // yes / no
       ev_charging_state: this._evState(g.chargingStatus),        // v1.4: Homey's EV state (null = not known)
       alarm_battery: this._lowAlarm(n(g.batteryPct, 0)),         // v1.4: low battery (null = % unknown)
