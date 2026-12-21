@@ -215,6 +215,10 @@
 // - v1.9.3 (19 Dec 2026 12:00, PR, Dutch): LOCALES + nl (locales/nl.json); setting language: auto / en / nl / et.
 // - v1.9.3 (20 Dec 2026 12:40, PR, below-X conditions): belowCheck(cap, limit) for the conditions battery / range / fuel level /
 //   range on fuel "is below X"; no value yet throws (locale cond.novalue), so the Flow stops instead of reading as "not below".
+// - v1.9.4 (20 Dec 2026 19:43, PR, contributor - range with AC): toyota_range_ac from evRangeWithAc (one decimal), added when the car
+//   first reports it, kept when a report omits it, removed with the EV capabilities for a car without a drive battery.
+// - v1.9.4 (21 Dec 2026 07:00, PR, German / French): LOCALES + de / fr (locales/de.json, fr.json); setting language: auto / en / nl /
+//   de / fr / et; every manifest text and the pair page in German and French too.
 // ------------------------------------------------------------------------
 // User Config:
 // TOYOTA - target: this car via the MyToyota Europe cloud (reads; commands are in PREHEAT / COMMANDS)
@@ -337,8 +341,9 @@ const LOW_BATT = { dflt: 10, min: 0, max: 50, hystPct: 2 };
 // TIMELINE - target: Homey timeline notices of this car (v1.9.0): at most dayMax per local day; staleMin = car data
 // older than this (minutes) counts as "no news from the car"
 const TIMELINE = { dayMax: 5, staleMin: 24 * 60 };
-// LOCALES - target: the app's own texts per language (setting language: auto / en / nl / et); en = fallback for a missing text
-const LOCALES = { en: require('../../locales/en.json'), nl: require('../../locales/nl.json'), et: require('../../locales/et.json') };
+// LOCALES - target: the app's own texts per language (setting language: auto / en / nl / de / fr / et); en = fallback for a missing text
+const LOCALES = { en: require('../../locales/en.json'), nl: require('../../locales/nl.json'), de: require('../../locales/de.json'), // v1.9.4: + de / fr
+  fr: require('../../locales/fr.json'), et: require('../../locales/et.json') };
 // CMD_LOG - target: this device's store cmdLog + capability toyota_last_command (v1.4 command record); keep = records kept
 const CMD_LOG = { keep: 50, resultMax: 300 };
 // TZ_FALLBACK - target: km today day boundary + HH:MM in "Last read" when the Homey time zone cannot be read
@@ -655,7 +660,7 @@ class ToyotaCarDevice extends Homey.Device {                     // one Toyota c
         // v1.3: electric false = hybrid (no battery values at all); v1.9.2: null (unknown this time) = as the last good read
         const ev = r.electric === null ? pg.electric !== false : r.electric !== false;
         out = { ok: true, at, batteryPct: ev ? known(r.batteryPct, pg.batteryPct) : r.batteryPct, rangeKm: ev ? known(r.rangeKm, pg.rangeKm) : r.rangeKm,
-          rangeAcKm: ev ? known(Number.isFinite(r.rangeAcKm) && r.rangeAcKm >= 0 ? r.rangeAcKm : null, pg.rangeAcKm) : null,
+          rangeAcKm: ev ? known(Number.isFinite(r.rangeAcKm) && r.rangeAcKm >= 0 ? r.rangeAcKm : null, pg.rangeAcKm) : null, // v1.9.4: range with AC (kept when a report omits it)
           chargingStatus: r.chargingStatus, remainingMin: r.remainingMin, carAt: known(r.carAt, pg.carAt), electric: ev }; // v1.7.1: a half-filled report keeps the last known battery / range / time
         Object.assign(out, this._carStats(r, this._get('good', null))); // odometer, km today, home, pre-heat
         Object.assign(out, await this._chargeRate(r, this._get('good', null))); // v1.7.0: charging speed estimate
@@ -684,7 +689,7 @@ class ToyotaCarDevice extends Homey.Device {                     // one Toyota c
         if (!this._get('offWarn', false)) this.unsetWarning().catch(() => {}); // v1.3: no lights-off warning = clear
         await this._fuelCaps(r);                                 // v1.4.5: add the fuel capabilities when the car reports fuel
         await this._evCaps(r);                                   // v1.9.2: battery / charging capabilities only for a car with a drive battery
-        if (Number.isFinite(out.rangeAcKm) && !this.hasCapability('toyota_range_ac')) {
+        if (Number.isFinite(out.rangeAcKm) && !this.hasCapability('toyota_range_ac')) { // v1.9.4: add "Range with AC" when the car first reports it
           await this.addCapability('toyota_range_ac').catch((e) => this.error('addCapability', 'toyota_range_ac', e.message));
         }
         await this._show(out);                                   // capabilities
@@ -1717,7 +1722,7 @@ class ToyotaCarDevice extends Homey.Device {                     // one Toyota c
   // _t - v1.4: one of the app's own texts in the language of setting "language" (auto = Homey's language when the app
   // has it, else English); __name__ placeholders filled from vars; a text missing in that language = the English one
   _t(key, vars) {
-    let lang = String(this.getSetting('language') || 'auto');  // auto / en / nl / et
+    let lang = String(this.getSetting('language') || 'auto');  // auto / en / nl / de / fr / et
     if (!LOCALES[lang]) {                                      // auto (or an unknown value)
       let hl = 'en';                                           // Homey's language
       try { hl = String(this.homey.i18n.getLanguage() || 'en'); } catch (e) { hl = 'en'; }
@@ -1810,7 +1815,7 @@ class ToyotaCarDevice extends Homey.Device {                     // one Toyota c
       if (noBattery && r.fullHybrid !== true && count < NO_BATT_READS) return; // not sure yet: wait for the next good read
       let done = true;                                           // every step below worked
       const failed = (what) => (e) => { done = false; this.error(what, e.message); }; // log + try again at the next read
-      if (noBattery && this.hasCapability('toyota_range_ac')) {
+      if (noBattery && this.hasCapability('toyota_range_ac')) {   // v1.9.4: a car without a drive battery loses "Range with AC" too
         await this.removeCapability('toyota_range_ac').catch(failed('removeCapability toyota_range_ac'));
       }
       for (const cap of EV_CAPS) {                               // each battery / charging capability
@@ -1858,7 +1863,7 @@ class ToyotaCarDevice extends Homey.Device {                     // one Toyota c
     const vals = {
       measure_battery: n(g.batteryPct, 0),                       // %
       toyota_range: n(g.rangeKm, 0),                             // km
-      toyota_range_ac: n(g.rangeAcKm, 1),
+      toyota_range_ac: n(g.rangeAcKm, 1),                        // v1.9.4: km with climate on (only on a car that reports it)
       toyota_charging: this._isCharging(g.chargingStatus),       // yes / no
       ev_charging_state: this._evState(g.chargingStatus),        // v1.4: Homey's EV state (null = not known)
       alarm_battery: this._lowAlarm(n(g.batteryPct, 0)),         // v1.4: low battery (null = % unknown)

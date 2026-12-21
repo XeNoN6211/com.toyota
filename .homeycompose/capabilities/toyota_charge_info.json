@@ -2,7 +2,9 @@
   "type": "string",
   "title": {
     "en": "Charging status",
-    "nl": "Laadstatus"
+    "nl": "Laadstatus",
+    "de": "Ladestatus",
+    "fr": "État de charge"
   },
   "getable": true,
   "setable": false,

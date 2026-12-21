@@ -9,11 +9,15 @@
   ],
   "name": {
     "en": "Toyota",
-    "nl": "Toyota"
+    "nl": "Toyota",
+    "de": "Toyota",
+    "fr": "Toyota"
   },
   "description": {
     "en": "Your car's charge, range and whereabouts, ready for your Flows",
-    "nl": "De lading, actieradius en plek van je auto, klaar voor je Flows"
+    "nl": "De lading, actieradius en plek van je auto, klaar voor je Flows",
+    "de": "Ladestand, Reichweite und Standort deines Autos, bereit für deine Flows",
+    "fr": "La charge, l'autonomie et la position de votre voiture, prêtes pour vos Flows"
   },
   "category": [
     "energy"

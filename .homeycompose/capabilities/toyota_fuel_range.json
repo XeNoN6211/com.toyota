@@ -2,11 +2,15 @@
   "type": "number",
   "title": {
     "en": "Range on fuel",
-    "nl": "Actieradius op brandstof"
+    "nl": "Actieradius op brandstof",
+    "de": "Reichweite mit Kraftstoff",
+    "fr": "Autonomie en carburant"
   },
   "units": {
     "en": "km",
-    "nl": "km"
+    "nl": "km",
+    "de": "km",
+    "fr": "km"
   },
   "decimals": 0,
   "getable": true,

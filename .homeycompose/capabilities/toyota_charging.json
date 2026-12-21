@@ -2,7 +2,9 @@
   "type": "boolean",
   "title": {
     "en": "Charging",
-    "nl": "Laden"
+    "nl": "Laden",
+    "de": "Lädt",
+    "fr": "En charge"
   },
   "getable": true,
   "setable": false,
@@ -10,11 +12,15 @@
   "insights": true,
   "insightsTitleTrue": {
     "en": "Charging started",
-    "nl": "Laden begonnen"
+    "nl": "Laden begonnen",
+    "de": "Laden gestartet",
+    "fr": "Charge démarrée"
   },
   "insightsTitleFalse": {
     "en": "Charging stopped",
-    "nl": "Laden gestopt"
+    "nl": "Laden gestopt",
+    "de": "Laden gestoppt",
+    "fr": "Charge arrêtée"
   },
   "icon": "/assets/capabilities/charging.svg"
 }

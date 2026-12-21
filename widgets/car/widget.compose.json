@@ -1,7 +1,9 @@
 {
   "name": {
     "en": "Toyota",
-    "nl": "Toyota"
+    "nl": "Toyota",
+    "de": "Toyota",
+    "fr": "Toyota"
   },
   "height": 150,
   "devices": {

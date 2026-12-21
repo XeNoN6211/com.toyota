@@ -2,11 +2,15 @@
   "type": "number",
   "title": {
     "en": "Pre-heat target",
-    "nl": "Doeltemperatuur voorverwarmen"
+    "nl": "Doeltemperatuur voorverwarmen",
+    "de": "Zieltemperatur Vorklimatisierung",
+    "fr": "Température cible de préclimatisation"
   },
   "units": {
     "en": "°C",
-    "nl": "°C"
+    "nl": "°C",
+    "de": "°C",
+    "fr": "°C"
   },
   "decimals": 1,
   "getable": true,

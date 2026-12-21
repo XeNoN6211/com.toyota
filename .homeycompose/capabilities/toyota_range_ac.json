@@ -3,11 +3,15 @@
   "title": {
     "en": "Range with AC",
     "nl": "Actieradius met airco",
-    "et": "Sõiduulatus kliimaseadmega"
+    "et": "Sõiduulatus kliimaseadmega",
+    "de": "Reichweite mit Klimaanlage",
+    "fr": "Autonomie avec climatisation"
   },
   "units": {
     "en": "km",
-    "nl": "km"
+    "nl": "km",
+    "de": "km",
+    "fr": "km"
   },
   "decimals": 1,
   "getable": true,

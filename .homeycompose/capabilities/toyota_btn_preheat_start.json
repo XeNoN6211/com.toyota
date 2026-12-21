@@ -3,7 +3,9 @@
   "title": {
     "en": "Start pre-heat",
     "nl": "Voorverwarmen starten",
-    "et": "Eelsoojenduse käivitus"
+    "et": "Eelsoojenduse käivitus",
+    "de": "Vorklimatisierung starten",
+    "fr": "Démarrer la préclimatisation"
   },
   "getable": false,
   "setable": true,

@@ -3,7 +3,9 @@
   "title": {
     "en": "Lock the car",
     "nl": "Auto vergrendelen",
-    "et": "Lukusta auto"
+    "et": "Lukusta auto",
+    "de": "Auto verriegeln",
+    "fr": "Verrouiller la voiture"
   },
   "getable": false,
   "setable": true,

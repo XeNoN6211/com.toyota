@@ -3,7 +3,9 @@
   "title": {
     "en": "Stop pre-heat",
     "nl": "Voorverwarmen stoppen",
-    "et": "Eelsoojenduse peatamine"
+    "et": "Eelsoojenduse peatamine",
+    "de": "Vorklimatisierung stoppen",
+    "fr": "Arrêter la préclimatisation"
   },
   "getable": false,
   "setable": true,

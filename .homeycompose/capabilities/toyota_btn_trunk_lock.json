@@ -3,7 +3,9 @@
   "title": {
     "en": "Lock the tailgate",
     "nl": "Achterklep vergrendelen",
-    "et": "Lukusta tagaluuk"
+    "et": "Lukusta tagaluuk",
+    "de": "Heckklappe verriegeln",
+    "fr": "Verrouiller le hayon"
   },
   "getable": false,
   "setable": true,

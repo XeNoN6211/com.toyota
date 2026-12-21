@@ -3,7 +3,9 @@
   "title": {
     "en": "Hazard lights on - the car switches them off itself",
     "nl": "Alarmlichten aan - de auto zet ze zelf weer uit",
-    "et": "Ohutuled sisse - auto lülitab need ise välja"
+    "et": "Ohutuled sisse - auto lülitab need ise välja",
+    "de": "Warnblinker an - das Auto schaltet sie selbst aus",
+    "fr": "Feux de détresse allumés - la voiture les éteint elle-même"
   },
   "getable": false,
   "setable": true,

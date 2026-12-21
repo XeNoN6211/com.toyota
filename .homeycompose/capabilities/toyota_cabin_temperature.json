@@ -2,11 +2,15 @@
   "type": "number",
   "title": {
     "en": "Cabin temperature",
-    "nl": "Temperatuur in de auto"
+    "nl": "Temperatuur in de auto",
+    "de": "Innenraumtemperatur",
+    "fr": "Température de l'habitacle"
   },
   "units": {
     "en": "°C",
-    "nl": "°C"
+    "nl": "°C",
+    "de": "°C",
+    "fr": "°C"
   },
   "decimals": 1,
   "getable": true,

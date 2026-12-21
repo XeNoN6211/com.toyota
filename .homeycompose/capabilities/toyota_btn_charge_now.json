@@ -3,7 +3,9 @@
   "title": {
     "en": "Charge now",
     "nl": "Nu laden",
-    "et": "Lae kohe"
+    "et": "Lae kohe",
+    "de": "Jetzt laden",
+    "fr": "Charger maintenant"
   },
   "getable": false,
   "setable": true,

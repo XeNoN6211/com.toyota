@@ -2,7 +2,9 @@
   "type": "boolean",
   "title": {
     "en": "Pre-heat",
-    "nl": "Voorverwarmen"
+    "nl": "Voorverwarmen",
+    "de": "Vorklimatisierung",
+    "fr": "Préclimatisation"
   },
   "getable": true,
   "setable": false,
@@ -10,11 +12,15 @@
   "insights": true,
   "insightsTitleTrue": {
     "en": "Pre-heat started",
-    "nl": "Voorverwarmen begonnen"
+    "nl": "Voorverwarmen begonnen",
+    "de": "Vorklimatisierung gestartet",
+    "fr": "Préclimatisation démarrée"
   },
   "insightsTitleFalse": {
     "en": "Pre-heat stopped",
-    "nl": "Voorverwarmen gestopt"
+    "nl": "Voorverwarmen gestopt",
+    "de": "Vorklimatisierung gestoppt",
+    "fr": "Préclimatisation arrêtée"
   },
   "icon": "/assets/capabilities/preheat.svg"
 }

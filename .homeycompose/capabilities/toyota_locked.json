@@ -2,7 +2,9 @@
   "type": "boolean",
   "title": {
     "en": "Locked",
-    "nl": "Op slot"
+    "nl": "Op slot",
+    "de": "Verriegelt",
+    "fr": "Verrouillée"
   },
   "getable": true,
   "setable": false,
@@ -10,11 +12,15 @@
   "insights": true,
   "insightsTitleTrue": {
     "en": "Locked",
-    "nl": "Op slot"
+    "nl": "Op slot",
+    "de": "Verriegelt",
+    "fr": "Verrouillée"
   },
   "insightsTitleFalse": {
     "en": "Unlocked",
-    "nl": "Niet op slot"
+    "nl": "Niet op slot",
+    "de": "Entriegelt",
+    "fr": "Déverrouillée"
   },
   "icon": "/assets/capabilities/locked.svg"
 }
