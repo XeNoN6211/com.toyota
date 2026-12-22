@@ -1,4 +1,4 @@
-// Toyota (com.toyota) - test/desk-test.js - desk test with a fake Homey + fake Toyota cloud - v1.9.3 - 2026-12-20 12:40
+// Toyota (com.toyota) - test/desk-test.js - desk test with a fake Homey + fake Toyota cloud - v1.9.4 - 2026-12-22 19:15
 // ------------------------------------------------------------------------
 // Key Features:
 // - Target: drivers/car (driver.js + device.js) + lib/toyota.js on the desk (no network, no Homey).

@@ -1,4 +1,4 @@
-// Toyota (com.toyota) - drivers/car/device.js - one car, read + car commands - v1.9.3 - 2026-12-19 12:00
+// Toyota (com.toyota) - drivers/car/device.js - one car, read + car commands - v1.9.4 - 2026-12-22 19:15
 // ------------------------------------------------------------------------
 // Key Features:
 // - Target: one Toyota (by VIN) through the MyToyota Europe cloud (lib/toyota.js; reads never wake the car - only commands, and v1.7.0 fresh_data when the user allows it).
