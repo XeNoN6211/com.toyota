@@ -1,4 +1,11 @@
 {
+  "1.9.4": {
+    "en": "New sensor Range with AC for electric cars that report it. German and French translation. Own icons for EV range, range with AC and open doors/windows. New app image and widget preview.",
+    "nl": "Nieuwe sensor Actieradius met airco voor elektrische auto's die deze doorgeven. Duitse en Franse vertaling. Eigen iconen voor actieradius (EV), actieradius met airco en open portieren/ramen. Nieuwe app-afbeelding en widget-voorbeeld.",
+    "de": "Neuer Sensor Reichweite mit Klimaanlage für Elektroautos, die ihn melden. Deutsche und französische Übersetzung. Eigene Symbole für Reichweite (EV), Reichweite mit Klimaanlage und offene Türen/Fenster. Neues App-Bild und Widget-Vorschau.",
+    "fr": "Nouveau capteur Autonomie avec climatisation pour les voitures électriques qui l'envoient. Traduction allemande et française. Icônes propres pour l'autonomie (VE), l'autonomie avec climatisation et les portes/vitres ouvertes. Nouvelle image de l'app et aperçu du widget.",
+    "et": "Uus andur Sõiduulatus kliimaseadmega elektriautodele, mis seda edastavad. Saksa ja prantsuse tõlge. Omad ikoonid sõiduulatusele (EV), sõiduulatusele kliimaseadmega ja avatud ustele/akendele. Uus rakenduse pilt ja vidina eelvaade."
+  },
   "1.9.3": {
     "en": "Dutch translation: device, Flow cards, settings, pairing, messages, widget and diagnostics. New condition cards: battery, range, fuel level and range on fuel is below X. Own icons for the device buttons, the last command, odometer, range and heaters.",
     "nl": "Nederlandse vertaling: apparaat, Flow-kaarten, instellingen, koppelen, meldingen, widget en diagnose. Nieuwe voorwaardekaarten: batterij, actieradius, brandstof en actieradius op brandstof is lager dan X. Eigen iconen voor de knoppen op het apparaat, de laatste opdracht, kilometerstand, actieradius en verwarming."
