@@ -4,7 +4,15 @@
     "en": "Pre-heat",
     "nl": "Voorverwarmen",
     "de": "Vorklimatisierung",
-    "fr": "Préclimatisation"
+    "fr": "Préclimatisation",
+    "it": "Preclimatizzazione",
+    "es": "Preclimatización",
+    "sv": "Förvärmning",
+    "no": "Forvarming",
+    "da": "Forvarmning",
+    "pl": "Klimatyzacja postojowa",
+    "ru": "Предпрогрев",
+    "ko": "사전 공조"
   },
   "getable": true,
   "setable": false,
@@ -14,13 +22,29 @@
     "en": "Pre-heat started",
     "nl": "Voorverwarmen begonnen",
     "de": "Vorklimatisierung gestartet",
-    "fr": "Préclimatisation démarrée"
+    "fr": "Préclimatisation démarrée",
+    "it": "Preclimatizzazione avviata",
+    "es": "Preclimatización iniciada",
+    "sv": "Förvärmning startade",
+    "no": "Forvarming startet",
+    "da": "Forvarmning startede",
+    "pl": "Klimatyzacja postojowa uruchomiona",
+    "ru": "Предпрогрев запущен",
+    "ko": "사전 공조 시작됨"
   },
   "insightsTitleFalse": {
     "en": "Pre-heat stopped",
     "nl": "Voorverwarmen gestopt",
     "de": "Vorklimatisierung gestoppt",
-    "fr": "Préclimatisation arrêtée"
+    "fr": "Préclimatisation arrêtée",
+    "it": "Preclimatizzazione fermata",
+    "es": "Preclimatización detenida",
+    "sv": "Förvärmning stoppades",
+    "no": "Forvarming stoppet",
+    "da": "Forvarmning stoppede",
+    "pl": "Klimatyzacja postojowa zatrzymana",
+    "ru": "Предпрогрев остановлен",
+    "ko": "사전 공조 중지됨"
   },
   "icon": "/assets/capabilities/preheat.svg"
 }

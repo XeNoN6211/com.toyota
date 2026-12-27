@@ -1,0 +1,195 @@
+{
+  "pair": {
+    "no_cars": "No se encontró ningún coche en esta cuenta MyToyota. Añade primero el coche en la app MyToyota del móvil.",
+    "wrong_car": "Este coche no está en esa cuenta MyToyota. Inicia sesión con la cuenta con la que se añadió el coche.",
+    "all_added": "Todos los coches de esta cuenta ya están añadidos.",
+    "dup_car": "Esta cuenta ya tiene su propio dispositivo para este coche. Usa ese, o inicia sesión con la cuenta a la que pertenece este dispositivo."
+  },
+  "read": {
+    "busy": "Ya hay una lectura en curso",
+    "none": "ninguno",
+    "closed": "todo cerrado",
+    "to_full": "__h____m__ min hasta lleno"
+  },
+  "why": {
+    "login": "inicio de sesión rechazado",
+    "denied": "datos rechazados",
+    "net": "sin respuesta",
+    "http": "error del servidor",
+    "data": "respuesta inesperada",
+    "auth": "falló un paso del inicio de sesión",
+    "other": "falló",
+    "relogin": "inicia sesión de nuevo"
+  },
+  "warn": {
+    "login": "MyToyota rechazó el inicio de sesión. La lectura está en pausa para que tu cuenta no se bloquee. Inicia sesión de nuevo: elige Reparar para este dispositivo.",
+    "denied": "MyToyota aceptó el inicio de sesión pero rechazó los datos del coche. Comprueba en la app MyToyota que los servicios conectados del coche están activos. Próximo intento en 12 horas.",
+    "backoff": "No se pudo leer la nube de Toyota varias veces seguidas (__why__). Nuevo intento cada hora.",
+    "slow": "La nube de Toyota pidió a la app que vaya más despacio. Durante la próxima hora la comprobación de cierres solo se hace cada hora; las lecturas normales continúan.",
+    "relogin": "MyToyota pide un nuevo inicio de sesión. Elige Reparar para este dispositivo e inicia sesión de nuevo."
+  },
+  "ph": {
+    "nologin": "Aún no hay inicio de sesión válido - inténtalo de nuevo tras la próxima lectura del coche.",
+    "wait": "Se envió una parada hace menos de __s__ segundos (ajuste del dispositivo).",
+    "temp": "Elige una temperatura entre __min__ y __max__ °C.",
+    "gap": "La preclimatización se inició hace menos de __min__ minutos (ajuste del dispositivo).",
+    "daily": "La preclimatización ya se inició __max__ veces hoy (ajuste del dispositivo).",
+    "battery": "La batería está al __pct__ % (por debajo del __min__ %) y el coche no está cargando - preclimatización no iniciada.",
+    "notrunning": "La preclimatización no está activa - nada que detener.",
+    "stopdaily": "La preclimatización ya se detuvo __max__ veces hoy (ajuste del dispositivo).",
+    "stale": "No hay lectura reciente del coche - preclimatización no iniciada. Inténtalo de nuevo tras la próxima lectura."
+  },
+  "cmd": {
+    "unknown": "Comando desconocido.",
+    "gate": {
+      "allow_open": "__cmd__ está desactivado: activa 'Permitir desbloqueo y apertura' en los ajustes del dispositivo.",
+      "allow_engine": "__cmd__ está desactivado: activa 'Permitir arranque del motor' en los ajustes del dispositivo.",
+      "allow_charge": "__cmd__ está desactivado: activa 'Permitir comandos de carga' en los ajustes del dispositivo.",
+      "allow_wake": "__cmd__ está desactivado: activa 'Permitir despertar el coche para datos nuevos' en los ajustes del dispositivo."
+    },
+    "gap": "Se envió un comando hace menos de __min__ minutos (ajuste del dispositivo).",
+    "daily": "Ya __max__ comandos hoy (ajuste del dispositivo).",
+    "securegap": "Se envió un comando de bloqueo / apagado hace menos de __s__ segundos (ajuste del dispositivo).",
+    "securedaily": "Ya __max__ comandos de bloqueo / apagado hoy (ajuste del dispositivo).",
+    "stale": "No hay lectura reciente del coche - comando no enviado. Inténtalo de nuevo tras la próxima lectura.",
+    "battery": "La batería está al __pct__ % (por debajo del __min__ %) y el coche no está cargando - comando no enviado.",
+    "accepted": "__cmd__: aceptado por Toyota (el coche no lo confirma).",
+    "confirmed": "__cmd__: confirmado por el coche tras __s__ s.",
+    "unconfirmed": "__cmd__: enviado, pero el coche no informó del cambio en __s__ s.",
+    "name": {
+      "lock": "Bloquear el coche",
+      "unlock": "Desbloquear el coche",
+      "trunk_lock": "Bloquear el portón trasero",
+      "trunk_unlock": "Desbloquear el portón trasero",
+      "hazard_on": "Luces de emergencia encendidas",
+      "hazard_off": "Luces de emergencia apagadas",
+      "headlight_on": "Faros encendidos",
+      "headlight_off": "Faros apagados",
+      "horn": "Tocar el claxon",
+      "buzzer": "Zumbador de aviso",
+      "find": "Encontrar el coche",
+      "ventilation": "Ventilación encendida",
+      "ac_settings": "Ajustes de clima activados",
+      "engine_start": "Arrancar el motor",
+      "engine_stop": "Parar el motor",
+      "window_open": "Ventanillas (power-window-on)",
+      "window_off": "Ventanillas (power-window-off)",
+      "window_close": "Cerrar las ventanillas",
+      "charge_now": "Cargar ahora",
+      "charge_timer": "Fijar la próxima carga del coche",
+      "fresh_data": "Obtener datos nuevos del coche"
+    },
+    "nohazardoff": "Toyota no tiene un comando 'luces de emergencia apagadas' - el coche apaga sus luces de emergencia solo tras un minuto aprox. No se envió nada.",
+    "offfailed": "__cmd__ no se pudo enviar automáticamente - comprueba las luces del coche.",
+    "badtime": "Elige un día y una hora de inicio (y una hora de fin para 'con hora de fin').",
+    "fresh": "Datos nuevos: se pidió al coche un informe nuevo; la app vuelve a leer en 30 segundos (el coche puede tardar varios minutos).",
+    "freshgap": "__cmd__: como máximo una vez cada __min__ minutos (cada petición despierta el coche).",
+    "freshdaily": "__cmd__: como máximo __max__ veces al día (cada petición despierta el coche)."
+  },
+  "rec": {
+    "confirmed": "__cmd__: confirmado por el coche tras __s__ s (__src__, __time__)",
+    "unconfirmed": "__cmd__: no confirmado por el coche en __s__ s (__src__, __time__)",
+    "accepted": "__cmd__: aceptado por Toyota tras __s__ s (__src__, __time__)",
+    "refused": "__cmd__: rechazado por Toyota tras __s__ s (__src__, __time__)",
+    "noanswer": "__cmd__: sin respuesta de Toyota (__src__, __time__)",
+    "notsent": "__cmd__: no enviado, rechazado por la app (__src__, __time__)",
+    "src": {
+      "flow": "Flow",
+      "auto": "apagado automático",
+      "button": "botón"
+    },
+    "name": {
+      "preheat_start": "Iniciar preclimatización",
+      "preheat_stop": "Detener preclimatización"
+    },
+    "error": "__cmd__: falló tras __s__ s (__src__, __time__)"
+  },
+  "set": {
+    "range": "Elige entre __min__ y __max__ minutos."
+  },
+  "tl": {
+    "stale": "No hay datos nuevos del coche desde hace más de 24 horas. Comprueba en la app MyToyota que los servicios conectados del coche están activos.",
+    "cmd": "__cmd__ no funcionó: __why__"
+  },
+  "part": {
+    "driver_door": "puerta del conductor",
+    "passenger_door": "puerta del acompañante",
+    "rear_left_door": "puerta trasera izquierda",
+    "rear_right_door": "puerta trasera derecha",
+    "tailgate": "portón trasero",
+    "bonnet": "capó",
+    "driver_window": "ventanilla del conductor",
+    "passenger_window": "ventanilla del acompañante",
+    "rear_left_window": "ventanilla trasera izquierda",
+    "rear_right_window": "ventanilla trasera derecha",
+    "steering": "volante",
+    "driver_seat": "asiento del conductor",
+    "passenger_seat": "asiento del acompañante",
+    "rear_left_seat": "asiento trasero izquierdo",
+    "rear_right_seat": "asiento trasero derecho",
+    "defroster": "desempañador",
+    "rear_window": "luneta trasera"
+  },
+  "err": {
+    "login": "MyToyota rechazó el inicio de sesión.",
+    "denied": "MyToyota rechazó los datos del coche.",
+    "net": "La nube de Toyota no respondió.",
+    "http": "La nube de Toyota respondió con un error (__detail__).",
+    "data": "La nube de Toyota dio una respuesta inesperada (__detail__).",
+    "auth": "Falló un paso del inicio de sesión - inténtalo más tarde.",
+    "relogin": "MyToyota pide un nuevo inicio de sesión: elige Reparar para este dispositivo.",
+    "skip": "Aún no hay inicio de sesión válido - inténtalo de nuevo tras la próxima lectura del coche.",
+    "refused": "El coche rechazó el comando (__detail__).",
+    "rate": "La nube de Toyota pidió a la app que vaya más despacio - inténtalo más tarde.",
+    "other": "Falló (__detail__)."
+  },
+  "settings": {
+    "title": "Diagnóstico",
+    "subtitle": "El estado de cada coche, para soporte. No contiene correo, contraseña, tokens de inicio de sesión ni posición.",
+    "loading": "Cargando...",
+    "share": "Para compartirlo: toca el texto de abajo para seleccionarlo todo, cópialo y pégalo en el tema del foro o en una issue de GitHub.",
+    "refresh": "Actualizar",
+    "last_read": "Última lectura",
+    "ok": "OK",
+    "failed": "falló",
+    "at": "a las",
+    "reported": "Último informe del coche",
+    "min_ago": "min atrás",
+    "login": "Inicio de sesión",
+    "blocked": "bloqueado - usa Reparar",
+    "missing": "falta - usa Reparar",
+    "valid_until": "válido hasta",
+    "fails": "Fallos seguidos",
+    "no_cars": "Aún no se ha añadido ningún coche.",
+    "read_failed": "No se pudo leer: "
+  },
+  "widget": {
+    "choose": "Elige un coche",
+    "charging": "cargando",
+    "locked": "bloqueado",
+    "unlocked": "desbloqueado",
+    "open": "abierto",
+    "preheat": "preclimatización activa",
+    "at_home": "en casa",
+    "away": "fuera",
+    "reported": "informe del coche"
+  },
+  "cond": {
+    "novalue": "__name__ aún no se conoce, así que el Flow se detiene aquí. Inténtalo de nuevo tras la próxima lectura del coche.",
+    "name": {
+      "measure_battery": "El nivel de batería",
+      "toyota_range": "La autonomía",
+      "toyota_fuel": "El nivel de combustible",
+      "toyota_fuel_range": "La autonomía con combustible"
+    }
+  },
+  "intro": {
+    "title": "Añade tu Toyota",
+    "login": "En la página siguiente inicias sesión con el correo y la contraseña de tu app <b>MyToyota</b> (Europa). El coche ya debe estar en esa app, con los servicios conectados activos.",
+    "reads": "<b>Lee</b> la batería, la autonomía, la carga, el cuentakilómetros, la posición, la preclimatización y los cierres del último informe que envió el propio coche. La lectura nunca despierta el coche, así que los valores pueden ir algo retrasados.",
+    "commands": "<b>Comandos desde tus Flows y los botones del dispositivo:</b> preclimatización, bloqueo / desbloqueo, luces, claxon, carga y más. El desbloqueo, el arranque del motor y la carga están desactivados hasta que los permitas en los ajustes del dispositivo.",
+    "battery": "<b>Cuida la batería de 12 V:</b> cada comando despierta el coche y gasta un poco de la pequeña batería de 12 V, que la app no puede ver. Las luces encendidas por un Flow se apagan solas tras 5 minutos. Respeta los límites de los ajustes del dispositivo - seguro: como máximo 20 comandos al día, al menos 1 minuto entre ellos y nunca un Flow que envíe comandos en bucle.",
+    "password": "<b>Tu contraseña no se guarda:</b> solo va a Toyota para este inicio de sesión; la app solo guarda los tokens de inicio de sesión de Toyota en tu Homey. Un inicio de sesión rechazado nunca se repite automáticamente, para que tu cuenta no se bloquee. Para iniciar sesión de nuevo más tarde, elige Reparar en el dispositivo.",
+    "continue": "Continúa para iniciar sesión."
+  }
+}

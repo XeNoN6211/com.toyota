@@ -1,4 +1,4 @@
-// Toyota (com.toyota) - test/desk-test.js - desk test with a fake Homey + fake Toyota cloud - v1.9.4 - 2026-12-22 19:15
+// Toyota (com.toyota) - test/desk-test.js - desk test with a fake Homey + fake Toyota cloud - v1.9.5 - 2026-12-27 10:00
 // ------------------------------------------------------------------------
 // Key Features:
 // - Target: drivers/car (driver.js + device.js) + lib/toyota.js on the desk (no network, no Homey).
@@ -57,6 +57,7 @@
 // - v1.9.3 (20 Dec 2026 12:40, PR, below-X conditions): section 34 battery / range / fuel level / range on fuel "is below X".
 // - v1.9.4 (21 Dec 2026 07:00, PR, German / French): section 35 German and French texts (locale keys, manifest, language setting,
 //   pair page, readme, words); 23k expects en / nl / de / fr titles.
+// - v1.9.5 (27 Dec 2026 10:00, PR, more languages): section 35 also for it / es / sv / no / da / pl / ru / ko; 23k expects 12 titles.
 // ------------------------------------------------------------------------
 // User Config:
 const HOME = { lat: 52.0, lon: 5.0 };     // fake Homey location (target: fake geolocation)
@@ -760,7 +761,7 @@ async function makeDevice(homey, driver, paired) {
   check('19j auto + Homey in Estonian = Estonian', () => assert.strictEqual(V.d._t('read.closed'), ET.read.closed));
   FAKE.lang = 'nl';
   check('19k auto + Homey in Dutch = Dutch (v1.9.3: nl file)', () => assert.strictEqual(V.d._t('read.closed'), 'alles dicht'));
-  FAKE.lang = 'sv'; // v1.9.4: fr is now an app language, so Swedish
+  FAKE.lang = 'fi'; // v1.9.5: fr and sv are app languages now, so Finnish
   check('19k2 auto + Homey in a language the app does not have = English', () => assert.strictEqual(V.d._t('read.closed'), EN.read.closed));
   V.settings.language = 'en'; FAKE.lang = 'et';
   check('19l en chosen on an Estonian Homey = English', () => assert.strictEqual(V.d._t('read.closed'), EN.read.closed));
@@ -931,8 +932,8 @@ async function makeDevice(homey, driver, paired) {
     assert.strictEqual(HY.caps.toyota_warnings, 2); assert.strictEqual(homey.fired.fuel_below.length, 1); assert.deepStrictEqual(HY.d.removed.filter((k) => FUEL_CAPS.includes(k)), []); });
   cloud.fuel = 25; await HY.d.read('test');
   check('23j a rise fires nothing', () => assert.strictEqual(homey.fired.fuel_below.length, 1));
-  check('23k manifest: capabilities English + Dutch (v1.9.3) + German / French (v1.9.4), Insights on, not on the driver list (added per car)', () => FUEL_CAPS.forEach((k) => { const c = manifest.capabilities[k];
-    assert.ok(c && c.insights === true, k); assert.deepStrictEqual(Object.keys(c.title), ['en', 'nl', 'de', 'fr']); assert.ok(!/[()]/.test(c.title.en), k); assert.ok(!drv.capabilities.includes(k), k); }));
+  check('23k manifest: capabilities English + Dutch (v1.9.3) + German / French (v1.9.4) + 8 more (v1.9.5), Insights on, not on the driver list (added per car)', () => FUEL_CAPS.forEach((k) => { const c = manifest.capabilities[k];
+    assert.ok(c && c.insights === true, k); assert.deepStrictEqual(Object.keys(c.title), ['en', 'nl', 'de', 'fr', 'it', 'es', 'sv', 'no', 'da', 'pl', 'ru', 'ko']); assert.ok(!/[()]/.test(c.title.en), k); assert.ok(!drv.capabilities.includes(k), k); }));
   check('23l manifest: fuel cards only for cars with the capability', () => ['toyota_fuel_changed', 'fuel_below', 'toyota_fuel_range_changed', 'toyota_warnings_changed'].forEach((id) => {
     const t = manifest.flow.triggers.find((x) => x.id === id); assert.ok(t, id); assert.ok(/capabilities=toyota_(fuel|fuel_range|warnings)/.test(t.args.find((a) => a.type === 'device').filter), id); }));
   check('23m car_read tokens: 19 + 3 of v1.6.0 + 2 of v1.7.0 (charging speed / power estimate)', () => assert.strictEqual(tokenDefs.length, 24));
@@ -1446,8 +1447,13 @@ async function makeDevice(homey, driver, paired) {
       assert.ok(c.titleFormatted.en.includes('[[' + arg + ']]') && c.titleFormatted.nl.includes('[[' + arg + ']]'), id); }); });
 
   // 35 - v1.9.4 (PR, German / French): every app text also in German and French
-  for (const [L, name, words] of [['de', 'Deutsch', 'Fahrertür, Heckklappe, Fahrersitz'], ['fr', 'Français', 'porte conducteur, hayon, siège conducteur']]) {
+  // v1.9.5: the same checks for Italian, Spanish, Swedish, Norwegian, Danish, Polish, Russian and Korean; words come from the locale file
+  const LANG35 = [['de', 'Deutsch'], ['fr', 'Français'], ['it', 'Italiano'], ['es', 'Español'], ['sv', 'Svenska'], ['no', 'Norsk'], ['da', 'Dansk'],
+    ['pl', 'Polski'], ['ru', 'Русский'], ['ko', '한국어']];
+  for (const [L, name] of LANG35) {
     const LO = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'locales', L + '.json'), 'utf8'));
+    const words = L === 'de' ? 'Fahrertür, Heckklappe, Fahrersitz' : L === 'fr' ? 'porte conducteur, hayon, siège conducteur'
+      : [LO.part.driver_door, LO.part.tailgate, LO.part.driver_seat].join(', ');
     check('35a ' + L + ': every Dutch message key (incl. pair page) has a text', () => { const have = new Set(flat33(LO, '')); flat33(NL, '').forEach((k) => assert.ok(have.has(k), k)); });
     check('35b ' + L + ': same __placeholders__ as English', () => flat33(EN, '').forEach((k) => {
       const get = (o) => k.split('.').reduce((x, y) => x[y], o); const ph = (t) => (String(t).match(/__[a-z]+__/g) || []).sort().join(',');

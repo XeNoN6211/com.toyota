@@ -1,0 +1,195 @@
+{
+  "pair": {
+    "no_cars": "Fant ingen bil på denne MyToyota-kontoen. Legg til bilen i MyToyota-appen på telefonen først.",
+    "wrong_car": "Denne bilen er ikke på den MyToyota-kontoen. Logg inn med kontoen bilen ble lagt til med.",
+    "all_added": "Alle bilene på denne kontoen er allerede lagt til.",
+    "dup_car": "Denne kontoen har allerede en egen enhet for denne bilen. Bruk den, eller logg inn med kontoen denne enheten tilhører."
+  },
+  "read": {
+    "busy": "En avlesning pågår allerede",
+    "none": "ingen",
+    "closed": "alt lukket",
+    "to_full": "__h____m__ min til full"
+  },
+  "why": {
+    "login": "innlogging avvist",
+    "denied": "data avvist",
+    "net": "ikke noe svar",
+    "http": "serverfeil",
+    "data": "uventet svar",
+    "auth": "innloggingstrinn mislyktes",
+    "other": "mislyktes",
+    "relogin": "logg inn igjen"
+  },
+  "warn": {
+    "login": "MyToyota avviste innloggingen. Avlesningen er satt på pause så kontoen din ikke blir sperret. Logg inn igjen: velg Reparer for denne enheten.",
+    "denied": "MyToyota godtok innloggingen, men avviste bildataene. Sjekk i MyToyota-appen at bilens tilkoblede tjenester er aktive. Neste forsøk om 12 timer.",
+    "backoff": "Toyota-skyen kunne ikke leses flere ganger på rad (__why__). Nytt forsøk hver time.",
+    "slow": "Toyota-skyen ba appen om å senke tempoet. Låskontrollen kjører bare hver time den neste timen; vanlige avlesninger fortsetter.",
+    "relogin": "MyToyota krever en ny innlogging. Velg Reparer for denne enheten og logg inn igjen."
+  },
+  "ph": {
+    "nologin": "Ingen gyldig innlogging ennå - prøv igjen etter bilens neste avlesning.",
+    "wait": "En stopp ble sendt for mindre enn __s__ sekunder siden (enhetsinnstilling).",
+    "temp": "Velg en temperatur mellom __min__ og __max__ °C.",
+    "gap": "Forvarmingen ble startet for mindre enn __min__ minutter siden (enhetsinnstilling).",
+    "daily": "Forvarmingen er allerede startet __max__ ganger i dag (enhetsinnstilling).",
+    "battery": "Batteriet er på __pct__ % (under __min__ %) og bilen lader ikke - forvarming ble ikke startet.",
+    "notrunning": "Forvarmingen er ikke i gang - ingenting å stoppe.",
+    "stopdaily": "Forvarmingen er allerede stoppet __max__ ganger i dag (enhetsinnstilling).",
+    "stale": "Ingen fersk avlesning av bilen - forvarming ble ikke startet. Prøv igjen etter neste avlesning."
+  },
+  "cmd": {
+    "unknown": "Ukjent kommando.",
+    "gate": {
+      "allow_open": "__cmd__ er slått av: slå på 'Tillat opplåsing og åpning' i enhetsinnstillingene.",
+      "allow_engine": "__cmd__ er slått av: slå på 'Tillat motorstart' i enhetsinnstillingene.",
+      "allow_charge": "__cmd__ er slått av: slå på 'Tillat ladekommandoer' i enhetsinnstillingene.",
+      "allow_wake": "__cmd__ er slått av: slå på 'Tillat å vekke bilen for ferske data' i enhetsinnstillingene."
+    },
+    "gap": "En kommando ble sendt for mindre enn __min__ minutter siden (enhetsinnstilling).",
+    "daily": "Allerede __max__ kommandoer i dag (enhetsinnstilling).",
+    "securegap": "En lås- / av-kommando ble sendt for mindre enn __s__ sekunder siden (enhetsinnstilling).",
+    "securedaily": "Allerede __max__ lås- / av-kommandoer i dag (enhetsinnstilling).",
+    "stale": "Ingen fersk avlesning av bilen - kommandoen ble ikke sendt. Prøv igjen etter neste avlesning.",
+    "battery": "Batteriet er på __pct__ % (under __min__ %) og bilen lader ikke - kommandoen ble ikke sendt.",
+    "accepted": "__cmd__: godtatt av Toyota (bilen rapporterer ikke dette tilbake).",
+    "confirmed": "__cmd__: bekreftet av bilen etter __s__ s.",
+    "unconfirmed": "__cmd__: sendt, men bilen rapporterte ikke endringen innen __s__ s.",
+    "name": {
+      "lock": "Lås bilen",
+      "unlock": "Lås opp bilen",
+      "trunk_lock": "Lås bakluken",
+      "trunk_unlock": "Lås opp bakluken",
+      "hazard_on": "Nødblink på",
+      "hazard_off": "Nødblink av",
+      "headlight_on": "Frontlys på",
+      "headlight_off": "Frontlys av",
+      "horn": "Tut med hornet",
+      "buzzer": "Varselsummer",
+      "find": "Finn bilen",
+      "ventilation": "Ventilasjon på",
+      "ac_settings": "Klimainnstillinger på",
+      "engine_start": "Start motoren",
+      "engine_stop": "Stopp motoren",
+      "window_open": "Vinduer (power-window-on)",
+      "window_off": "Vinduer (power-window-off)",
+      "window_close": "Lukk vinduene",
+      "charge_now": "Lad nå",
+      "charge_timer": "Still inn bilens neste lading",
+      "fresh_data": "Hent ferske data fra bilen"
+    },
+    "nohazardoff": "Toyota har ingen kommando for 'nødblink av' - bilen slår av nødblinken selv etter omtrent ett minutt. Ingenting ble sendt.",
+    "offfailed": "__cmd__ kunne ikke sendes automatisk - sjekk lysene på bilen.",
+    "badtime": "Velg en dag og et starttidspunkt (og en sluttid for 'med sluttid').",
+    "fresh": "Ferske data: bilen ble bedt om en ny rapport; appen leser igjen om 30 sekunder (bilen kan bruke flere minutter).",
+    "freshgap": "__cmd__: høyst én gang per __min__ minutter (hver forespørsel vekker bilen).",
+    "freshdaily": "__cmd__: høyst __max__ ganger per dag (hver forespørsel vekker bilen)."
+  },
+  "rec": {
+    "confirmed": "__cmd__: bekreftet av bilen etter __s__ s (__src__, __time__)",
+    "unconfirmed": "__cmd__: ikke bekreftet av bilen innen __s__ s (__src__, __time__)",
+    "accepted": "__cmd__: godtatt av Toyota etter __s__ s (__src__, __time__)",
+    "refused": "__cmd__: avvist av Toyota etter __s__ s (__src__, __time__)",
+    "noanswer": "__cmd__: ikke noe svar fra Toyota (__src__, __time__)",
+    "notsent": "__cmd__: ikke sendt, avvist av appen (__src__, __time__)",
+    "src": {
+      "flow": "Flyt",
+      "auto": "automatisk av",
+      "button": "knapp"
+    },
+    "name": {
+      "preheat_start": "Start forvarming",
+      "preheat_stop": "Stopp forvarming"
+    },
+    "error": "__cmd__: mislyktes etter __s__ s (__src__, __time__)"
+  },
+  "set": {
+    "range": "Velg mellom __min__ og __max__ minutter."
+  },
+  "tl": {
+    "stale": "Ingen nye data fra bilen på mer enn 24 timer. Sjekk i MyToyota-appen at bilens tilkoblede tjenester er aktive.",
+    "cmd": "__cmd__ virket ikke: __why__"
+  },
+  "part": {
+    "driver_door": "førerdør",
+    "passenger_door": "passasjerdør",
+    "rear_left_door": "dør bak venstre",
+    "rear_right_door": "dør bak høyre",
+    "tailgate": "baklukke",
+    "bonnet": "panser",
+    "driver_window": "førervindu",
+    "passenger_window": "passasjervindu",
+    "rear_left_window": "vindu bak venstre",
+    "rear_right_window": "vindu bak høyre",
+    "steering": "ratt",
+    "driver_seat": "førersete",
+    "passenger_seat": "passasjersete",
+    "rear_left_seat": "sete bak venstre",
+    "rear_right_seat": "sete bak høyre",
+    "defroster": "defroster",
+    "rear_window": "bakrute"
+  },
+  "err": {
+    "login": "MyToyota avviste innloggingen.",
+    "denied": "MyToyota avviste bildataene.",
+    "net": "Toyota-skyen svarte ikke.",
+    "http": "Toyota-skyen svarte med en feil (__detail__).",
+    "data": "Toyota-skyen ga et uventet svar (__detail__).",
+    "auth": "Et innloggingstrinn mislyktes - prøv igjen senere.",
+    "relogin": "MyToyota krever en ny innlogging: velg Reparer for denne enheten.",
+    "skip": "Ingen gyldig innlogging ennå - prøv igjen etter bilens neste avlesning.",
+    "refused": "Bilen avviste kommandoen (__detail__).",
+    "rate": "Toyota-skyen ba appen om å senke tempoet - prøv igjen senere.",
+    "other": "Mislyktes (__detail__)."
+  },
+  "settings": {
+    "title": "Diagnostikk",
+    "subtitle": "Statusen til hver bil, for support. Inneholder ingen e-post, passord, innloggingstokener eller posisjon.",
+    "loading": "Laster...",
+    "share": "For å dele: trykk på teksten nedenfor for å merke alt, kopier den og lim den inn i forumtråden eller i en GitHub-sak.",
+    "refresh": "Oppdater",
+    "last_read": "Sist lest",
+    "ok": "OK",
+    "failed": "mislyktes",
+    "at": "kl.",
+    "reported": "Bilen rapporterte sist",
+    "min_ago": "min siden",
+    "login": "Innlogging",
+    "blocked": "sperret - bruk Reparer",
+    "missing": "mangler - bruk Reparer",
+    "valid_until": "gyldig til",
+    "fails": "Feil på rad",
+    "no_cars": "Ingen biler lagt til ennå.",
+    "read_failed": "Kunne ikke lese: "
+  },
+  "widget": {
+    "choose": "Velg en bil",
+    "charging": "lader",
+    "locked": "låst",
+    "unlocked": "ulåst",
+    "open": "åpen",
+    "preheat": "forvarming på",
+    "at_home": "hjemme",
+    "away": "borte",
+    "reported": "bilen rapporterte"
+  },
+  "cond": {
+    "novalue": "__name__ er ikke kjent ennå, så flyten stopper her. Prøv igjen etter bilens neste avlesning.",
+    "name": {
+      "measure_battery": "Batterinivået",
+      "toyota_range": "Rekkevidden",
+      "toyota_fuel": "Drivstoffnivået",
+      "toyota_fuel_range": "Rekkevidden på drivstoff"
+    }
+  },
+  "intro": {
+    "title": "Legg til Toyotaen din",
+    "login": "På neste side logger du inn med e-postadressen og passordet til <b>MyToyota</b>-appen din (Europa). Bilen må allerede være i den appen, med tilkoblede tjenester aktive.",
+    "reads": "<b>Leser</b> batteri, rekkevidde, lading, kilometerstand, posisjon, forvarming og låser fra den siste rapporten bilen selv sendte. Avlesning vekker aldri bilen, så verdier kan ligge litt etter.",
+    "commands": "<b>Kommandoer fra flytene dine og enhetens knapper:</b> forvarming, lås / lås opp, lys, horn, lading og mer. Opplåsing, motorstart og lading er slått av til du tillater dem i enhetsinnstillingene.",
+    "battery": "<b>Pass på 12 V-batteriet:</b> hver kommando vekker bilen og bruker litt av det lille 12 V-batteriet, som appen ikke kan se. Lys som er slått på av en flyt, slås av av seg selv etter 5 minutter. Hold deg til grensene i enhetsinnstillingene - trygt: høyst 20 kommandoer per dag, minst 1 minutt mellom dem og aldri en flyt som sender kommandoer i en løkke.",
+    "password": "<b>Passordet ditt lagres ikke:</b> det går bare til Toyota for denne innloggingen; appen lagrer bare Toyotas innloggingstokener på Homeyen din. En avvist innlogging prøves aldri igjen automatisk, slik at kontoen din ikke blir sperret. For å logge inn igjen senere, velg Reparer på enheten.",
+    "continue": "Fortsett for å logge inn."
+  }
+}

@@ -4,7 +4,15 @@
     "en": "Heaters on",
     "nl": "Verwarming aan",
     "de": "Heizungen an",
-    "fr": "Chauffages allumés"
+    "fr": "Chauffages allumés",
+    "it": "Riscaldamenti accesi",
+    "es": "Calefacciones encendidas",
+    "sv": "Värmare på",
+    "no": "Varmere på",
+    "da": "Varmere til",
+    "pl": "Ogrzewanie włączone",
+    "ru": "Обогрев вкл.",
+    "ko": "히터 켜기"
   },
   "getable": true,
   "setable": false,

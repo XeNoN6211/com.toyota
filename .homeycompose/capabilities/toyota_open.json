@@ -4,7 +4,15 @@
     "en": "Open",
     "nl": "Open",
     "de": "Offen",
-    "fr": "Ouvert"
+    "fr": "Ouvert",
+    "it": "Aperto",
+    "es": "Abierto",
+    "sv": "Öppen",
+    "no": "Åpen",
+    "da": "Åben",
+    "pl": "Otwarte",
+    "ru": "Открыто",
+    "ko": "열림"
   },
   "getable": true,
   "setable": false,

@@ -4,7 +4,15 @@
     "en": "Locked",
     "nl": "Op slot",
     "de": "Verriegelt",
-    "fr": "Verrouillée"
+    "fr": "Verrouillée",
+    "it": "Bloccata",
+    "es": "Bloqueado",
+    "sv": "Låst",
+    "no": "Låst",
+    "da": "Låst",
+    "pl": "Zablokowany",
+    "ru": "Заблокирован",
+    "ko": "잠김"
   },
   "getable": true,
   "setable": false,
@@ -14,13 +22,29 @@
     "en": "Locked",
     "nl": "Op slot",
     "de": "Verriegelt",
-    "fr": "Verrouillée"
+    "fr": "Verrouillée",
+    "it": "Bloccata",
+    "es": "Bloqueado",
+    "sv": "Låst",
+    "no": "Låst",
+    "da": "Låst",
+    "pl": "Zablokowany",
+    "ru": "Заблокирован",
+    "ko": "잠김"
   },
   "insightsTitleFalse": {
     "en": "Unlocked",
     "nl": "Niet op slot",
     "de": "Entriegelt",
-    "fr": "Déverrouillée"
+    "fr": "Déverrouillée",
+    "it": "Sbloccata",
+    "es": "Desbloqueado",
+    "sv": "Olåst",
+    "no": "Ulåst",
+    "da": "Ulåst",
+    "pl": "Odblokowany",
+    "ru": "Разблокирован",
+    "ko": "잠금 해제됨"
   },
   "icon": "/assets/capabilities/locked.svg"
 }

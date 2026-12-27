@@ -4,13 +4,29 @@
     "en": "Pre-heat target",
     "nl": "Doeltemperatuur voorverwarmen",
     "de": "Zieltemperatur Vorklimatisierung",
-    "fr": "Température cible de préclimatisation"
+    "fr": "Température cible de préclimatisation",
+    "it": "Obiettivo preclimatizzazione",
+    "es": "Objetivo de preclimatización",
+    "sv": "Förvärmningsmål",
+    "no": "Forvarmingsmål",
+    "da": "Forvarmningsmål",
+    "pl": "Cel klimatyzacji postojowej",
+    "ru": "Цель предпрогрева",
+    "ko": "사전 공조 목표"
   },
   "units": {
     "en": "°C",
     "nl": "°C",
     "de": "°C",
-    "fr": "°C"
+    "fr": "°C",
+    "it": "°C",
+    "es": "°C",
+    "sv": "°C",
+    "no": "°C",
+    "da": "°C",
+    "pl": "°C",
+    "ru": "°C",
+    "ko": "°C"
   },
   "decimals": 1,
   "getable": true,

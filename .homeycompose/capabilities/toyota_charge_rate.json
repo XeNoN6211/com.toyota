@@ -5,13 +5,29 @@
     "nl": "Laadsnelheid (schatting)",
     "et": "Laadimiskiirus (hinnang)",
     "de": "Ladegeschwindigkeit (Schätzung)",
-    "fr": "Vitesse de charge (estimation)"
+    "fr": "Vitesse de charge (estimation)",
+    "it": "Velocità di ricarica (stima)",
+    "es": "Velocidad de carga (estimación)",
+    "sv": "Laddhastighet (uppskattning)",
+    "no": "Ladehastighet (estimat)",
+    "da": "Opladningshastighed (estimat)",
+    "pl": "Prędkość ładowania (szacunek)",
+    "ru": "Скорость зарядки (оценка)",
+    "ko": "충전 속도(추정)"
   },
   "units": {
     "en": "%/h",
     "nl": "%/u",
     "de": "%/h",
-    "fr": "%/h"
+    "fr": "%/h",
+    "it": "%/h",
+    "es": "%/h",
+    "sv": "%/h",
+    "no": "%/h",
+    "da": "%/h",
+    "pl": "%/h",
+    "ru": "%/ч",
+    "ko": "%/h"
   },
   "decimals": 1,
   "getable": true,

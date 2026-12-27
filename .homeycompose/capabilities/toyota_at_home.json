@@ -4,7 +4,15 @@
     "en": "At home",
     "nl": "Thuis",
     "de": "Zu Hause",
-    "fr": "À la maison"
+    "fr": "À la maison",
+    "it": "A casa",
+    "es": "En casa",
+    "sv": "Hemma",
+    "no": "Hjemme",
+    "da": "Hjemme",
+    "pl": "W domu",
+    "ru": "Дома",
+    "ko": "집에 있음"
   },
   "getable": true,
   "setable": false,
@@ -14,13 +22,29 @@
     "en": "Arrived home",
     "nl": "Thuisgekomen",
     "de": "Zu Hause angekommen",
-    "fr": "Arrivée à la maison"
+    "fr": "Arrivée à la maison",
+    "it": "Arrivata a casa",
+    "es": "Llegó a casa",
+    "sv": "Kom hem",
+    "no": "Kom hjem",
+    "da": "Kom hjem",
+    "pl": "Przyjechał do domu",
+    "ru": "Прибыл домой",
+    "ko": "집에 도착함"
   },
   "insightsTitleFalse": {
     "en": "Left home",
     "nl": "Van huis vertrokken",
     "de": "Zuhause verlassen",
-    "fr": "A quitté la maison"
+    "fr": "A quitté la maison",
+    "it": "Uscita da casa",
+    "es": "Salió de casa",
+    "sv": "Lämnade hemmet",
+    "no": "Dro hjemmefra",
+    "da": "Forlod hjemmet",
+    "pl": "Wyjechał z domu",
+    "ru": "Уехал из дома",
+    "ko": "집을 떠남"
   },
   "icon": "/assets/capabilities/at_home.svg"
 }

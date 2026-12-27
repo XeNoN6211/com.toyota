@@ -1,0 +1,195 @@
+{
+  "pair": {
+    "no_cars": "Na tym koncie MyToyota nie znaleziono samochodu. Najpierw dodaj samochód w aplikacji MyToyota w telefonie.",
+    "wrong_car": "Tego samochodu nie ma na tym koncie MyToyota. Zaloguj się kontem, na którym dodano samochód.",
+    "all_added": "Wszystkie samochody z tego konta zostały już dodane.",
+    "dup_car": "To konto ma już własne urządzenie dla tego samochodu. Użyj go albo zaloguj się kontem, do którego należy to urządzenie."
+  },
+  "read": {
+    "busy": "Odczyt już trwa",
+    "none": "brak",
+    "closed": "wszystko zamknięte",
+    "to_full": "__h____m__ min do pełna"
+  },
+  "why": {
+    "login": "logowanie odrzucone",
+    "denied": "dane odrzucone",
+    "net": "brak odpowiedzi",
+    "http": "błąd serwera",
+    "data": "nieoczekiwana odpowiedź",
+    "auth": "krok logowania nie powiódł się",
+    "other": "niepowodzenie",
+    "relogin": "zaloguj się ponownie"
+  },
+  "warn": {
+    "login": "MyToyota odrzuciło logowanie. Odczyt jest wstrzymany, aby Twoje konto nie zostało zablokowane. Zaloguj się ponownie: wybierz Napraw dla tego urządzenia.",
+    "denied": "MyToyota przyjęło logowanie, ale odrzuciło dane samochodu. Sprawdź w aplikacji MyToyota, czy usługi online samochodu są aktywne. Następna próba za 12 godzin.",
+    "backoff": "Chmury Toyoty nie udało się odczytać kilka razy z rzędu (__why__). Nowa próba co godzinę.",
+    "slow": "Chmura Toyoty poprosiła aplikację o zwolnienie. Przez następną godzinę zamki są sprawdzane tylko co godzinę; zwykłe odczyty trwają dalej.",
+    "relogin": "MyToyota wymaga ponownego logowania. Wybierz Napraw dla tego urządzenia i zaloguj się ponownie."
+  },
+  "ph": {
+    "nologin": "Brak jeszcze ważnego logowania - spróbuj ponownie po następnym odczycie samochodu.",
+    "wait": "Zatrzymanie wysłano mniej niż __s__ sekund temu (ustawienie urządzenia).",
+    "temp": "Wybierz temperaturę między __min__ a __max__ °C.",
+    "gap": "Klimatyzację postojową uruchomiono mniej niż __min__ minut temu (ustawienie urządzenia).",
+    "daily": "Klimatyzację postojową uruchomiono już dziś __max__ razy (ustawienie urządzenia).",
+    "battery": "Bateria jest na poziomie __pct__ % (poniżej __min__ %), a samochód się nie ładuje - klimatyzacja postojowa nie została uruchomiona.",
+    "notrunning": "Klimatyzacja postojowa nie działa - nie ma czego zatrzymać.",
+    "stopdaily": "Klimatyzację postojową zatrzymano już dziś __max__ razy (ustawienie urządzenia).",
+    "stale": "Brak świeżego odczytu samochodu - klimatyzacja postojowa nie została uruchomiona. Spróbuj ponownie po następnym odczycie."
+  },
+  "cmd": {
+    "unknown": "Nieznane polecenie.",
+    "gate": {
+      "allow_open": "__cmd__ jest wyłączone: włącz 'Zezwalaj na odblokowanie i otwieranie' w ustawieniach urządzenia.",
+      "allow_engine": "__cmd__ jest wyłączone: włącz 'Zezwalaj na uruchomienie silnika' w ustawieniach urządzenia.",
+      "allow_charge": "__cmd__ jest wyłączone: włącz 'Zezwalaj na polecenia ładowania' w ustawieniach urządzenia.",
+      "allow_wake": "__cmd__ jest wyłączone: włącz 'Zezwalaj na budzenie samochodu po świeże dane' w ustawieniach urządzenia."
+    },
+    "gap": "Polecenie wysłano mniej niż __min__ minut temu (ustawienie urządzenia).",
+    "daily": "Już __max__ poleceń dzisiaj (ustawienie urządzenia).",
+    "securegap": "Polecenie blokowania / wyłączania wysłano mniej niż __s__ sekund temu (ustawienie urządzenia).",
+    "securedaily": "Już __max__ poleceń blokowania / wyłączania dzisiaj (ustawienie urządzenia).",
+    "stale": "Brak świeżego odczytu samochodu - polecenie nie zostało wysłane. Spróbuj ponownie po następnym odczycie.",
+    "battery": "Bateria jest na poziomie __pct__ % (poniżej __min__ %), a samochód się nie ładuje - polecenie nie zostało wysłane.",
+    "accepted": "__cmd__: zaakceptowane przez Toyotę (samochód tego nie potwierdza).",
+    "confirmed": "__cmd__: potwierdzone przez samochód po __s__ s.",
+    "unconfirmed": "__cmd__: wysłane, ale samochód nie zgłosił zmiany w ciągu __s__ s.",
+    "name": {
+      "lock": "Zablokuj samochód",
+      "unlock": "Odblokuj samochód",
+      "trunk_lock": "Zablokuj klapę bagażnika",
+      "trunk_unlock": "Odblokuj klapę bagażnika",
+      "hazard_on": "Światła awaryjne włączone",
+      "hazard_off": "Światła awaryjne wyłączone",
+      "headlight_on": "Reflektory włączone",
+      "headlight_off": "Reflektory wyłączone",
+      "horn": "Użyj klaksonu",
+      "buzzer": "Brzęczyk ostrzegawczy",
+      "find": "Znajdź samochód",
+      "ventilation": "Wentylacja włączona",
+      "ac_settings": "Ustawienia klimatyzacji włączone",
+      "engine_start": "Uruchom silnik",
+      "engine_stop": "Zatrzymaj silnik",
+      "window_open": "Szyby (power-window-on)",
+      "window_off": "Szyby (power-window-off)",
+      "window_close": "Zamknij szyby",
+      "charge_now": "Ładuj teraz",
+      "charge_timer": "Ustaw następne ładowanie samochodu",
+      "fresh_data": "Pobierz świeże dane z samochodu"
+    },
+    "nohazardoff": "Toyota nie ma polecenia 'wyłącz światła awaryjne' - samochód sam wyłącza światła awaryjne po około minucie. Nic nie zostało wysłane.",
+    "offfailed": "__cmd__ nie udało się wysłać automatycznie - sprawdź światła samochodu.",
+    "badtime": "Wybierz dzień i godzinę rozpoczęcia (oraz godzinę końca dla 'z godziną końca').",
+    "fresh": "Świeże dane: poproszono samochód o nowy raport; aplikacja odczyta ponownie za 30 sekund (samochód może potrzebować kilku minut).",
+    "freshgap": "__cmd__: najwyżej raz na __min__ minut (każda prośba budzi samochód).",
+    "freshdaily": "__cmd__: najwyżej __max__ razy dziennie (każda prośba budzi samochód)."
+  },
+  "rec": {
+    "confirmed": "__cmd__: potwierdzone przez samochód po __s__ s (__src__, __time__)",
+    "unconfirmed": "__cmd__: niepotwierdzone przez samochód w ciągu __s__ s (__src__, __time__)",
+    "accepted": "__cmd__: zaakceptowane przez Toyotę po __s__ s (__src__, __time__)",
+    "refused": "__cmd__: odrzucone przez Toyotę po __s__ s (__src__, __time__)",
+    "noanswer": "__cmd__: brak odpowiedzi od Toyoty (__src__, __time__)",
+    "notsent": "__cmd__: niewysłane, odrzucone przez aplikację (__src__, __time__)",
+    "src": {
+      "flow": "Flow",
+      "auto": "automatyczne wyłączenie",
+      "button": "przycisk"
+    },
+    "name": {
+      "preheat_start": "Uruchom klimatyzację postojową",
+      "preheat_stop": "Zatrzymaj klimatyzację postojową"
+    },
+    "error": "__cmd__: niepowodzenie po __s__ s (__src__, __time__)"
+  },
+  "set": {
+    "range": "Wybierz od __min__ do __max__ minut."
+  },
+  "tl": {
+    "stale": "Brak nowych danych z samochodu od ponad 24 godzin. Sprawdź w aplikacji MyToyota, czy usługi online samochodu są aktywne.",
+    "cmd": "__cmd__ nie zadziałało: __why__"
+  },
+  "part": {
+    "driver_door": "drzwi kierowcy",
+    "passenger_door": "drzwi pasażera",
+    "rear_left_door": "drzwi tylne lewe",
+    "rear_right_door": "drzwi tylne prawe",
+    "tailgate": "klapa bagażnika",
+    "bonnet": "maska",
+    "driver_window": "szyba kierowcy",
+    "passenger_window": "szyba pasażera",
+    "rear_left_window": "szyba tylna lewa",
+    "rear_right_window": "szyba tylna prawa",
+    "steering": "kierownica",
+    "driver_seat": "fotel kierowcy",
+    "passenger_seat": "fotel pasażera",
+    "rear_left_seat": "fotel tylny lewy",
+    "rear_right_seat": "fotel tylny prawy",
+    "defroster": "odmrażacz",
+    "rear_window": "tylna szyba"
+  },
+  "err": {
+    "login": "MyToyota odrzuciło logowanie.",
+    "denied": "MyToyota odrzuciło dane samochodu.",
+    "net": "Chmura Toyoty nie odpowiedziała.",
+    "http": "Chmura Toyoty odpowiedziała błędem (__detail__).",
+    "data": "Chmura Toyoty dała nieoczekiwaną odpowiedź (__detail__).",
+    "auth": "Krok logowania nie powiódł się - spróbuj później.",
+    "relogin": "MyToyota wymaga ponownego logowania: wybierz Napraw dla tego urządzenia.",
+    "skip": "Brak jeszcze ważnego logowania - spróbuj ponownie po następnym odczycie samochodu.",
+    "refused": "Samochód odrzucił polecenie (__detail__).",
+    "rate": "Chmura Toyoty poprosiła aplikację o zwolnienie - spróbuj później.",
+    "other": "Niepowodzenie (__detail__)."
+  },
+  "settings": {
+    "title": "Diagnostyka",
+    "subtitle": "Stan każdego samochodu, dla wsparcia. Nie zawiera e-maila, hasła, tokenów logowania ani pozycji.",
+    "loading": "Ładowanie...",
+    "share": "Aby udostępnić: dotknij tekstu poniżej, aby zaznaczyć całość, skopiuj go i wklej w wątku na forum lub w zgłoszeniu na GitHubie.",
+    "refresh": "Odśwież",
+    "last_read": "Ostatni odczyt",
+    "ok": "OK",
+    "failed": "niepowodzenie",
+    "at": "o",
+    "reported": "Ostatni raport samochodu",
+    "min_ago": "min temu",
+    "login": "Logowanie",
+    "blocked": "zablokowane - użyj Napraw",
+    "missing": "brak - użyj Napraw",
+    "valid_until": "ważne do",
+    "fails": "Błędy z rzędu",
+    "no_cars": "Nie dodano jeszcze samochodów.",
+    "read_failed": "Nie udało się odczytać: "
+  },
+  "widget": {
+    "choose": "Wybierz samochód",
+    "charging": "ładowanie",
+    "locked": "zablokowany",
+    "unlocked": "odblokowany",
+    "open": "otwarty",
+    "preheat": "klimatyzacja postojowa włączona",
+    "at_home": "w domu",
+    "away": "poza domem",
+    "reported": "raport samochodu"
+  },
+  "cond": {
+    "novalue": "__name__ nie jest jeszcze znany, więc Flow zatrzymuje się tutaj. Spróbuj ponownie po następnym odczycie samochodu.",
+    "name": {
+      "measure_battery": "Poziom baterii",
+      "toyota_range": "Zasięg",
+      "toyota_fuel": "Poziom paliwa",
+      "toyota_fuel_range": "Zasięg na paliwie"
+    }
+  },
+  "intro": {
+    "title": "Dodaj swoją Toyotę",
+    "login": "Na następnej stronie zalogujesz się adresem e-mail i hasłem z aplikacji <b>MyToyota</b> (Europa). Samochód musi już być w tej aplikacji, z aktywnymi usługami online.",
+    "reads": "<b>Odczytuje</b> baterię, zasięg, ładowanie, licznik kilometrów, pozycję, klimatyzację postojową i zamki z ostatniego raportu wysłanego przez sam samochód. Odczyt nigdy nie budzi samochodu, więc wartości mogą być nieco opóźnione.",
+    "commands": "<b>Polecenia z Twoich Flow i przycisków urządzenia:</b> klimatyzacja postojowa, blokowanie / odblokowanie, światła, klakson, ładowanie i więcej. Odblokowanie, uruchomienie silnika i ładowanie są wyłączone, dopóki nie zezwolisz na nie w ustawieniach urządzenia.",
+    "battery": "<b>Uważaj na akumulator 12 V:</b> każde polecenie budzi samochód i zużywa trochę małego akumulatora 12 V, którego aplikacja nie widzi. Światła włączone przez Flow wyłączają się same po 5 minutach. Trzymaj się limitów w ustawieniach urządzenia - bezpiecznie: najwyżej 20 poleceń dziennie, co najmniej 1 minuta odstępu i nigdy Flow wysyłający polecenia w pętli.",
+    "password": "<b>Twoje hasło nie jest przechowywane:</b> trafia tylko do Toyoty przy tym logowaniu; aplikacja przechowuje na Twoim Homey tylko tokeny logowania Toyoty. Odrzucone logowanie nigdy nie jest ponawiane automatycznie, aby Twoje konto nie zostało zablokowane. Aby zalogować się ponownie później, wybierz Napraw przy urządzeniu.",
+    "continue": "Kontynuuj, aby się zalogować."
+  }
+}

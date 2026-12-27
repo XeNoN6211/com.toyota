@@ -4,13 +4,29 @@
     "en": "Cabin temperature",
     "nl": "Temperatuur in de auto",
     "de": "Innenraumtemperatur",
-    "fr": "Température de l'habitacle"
+    "fr": "Température de l'habitacle",
+    "it": "Temperatura abitacolo",
+    "es": "Temperatura del habitáculo",
+    "sv": "Kupétemperatur",
+    "no": "Kupétemperatur",
+    "da": "Kabinetemperatur",
+    "pl": "Temperatura w kabinie",
+    "ru": "Температура в салоне",
+    "ko": "실내 온도"
   },
   "units": {
     "en": "°C",
     "nl": "°C",
     "de": "°C",
-    "fr": "°C"
+    "fr": "°C",
+    "it": "°C",
+    "es": "°C",
+    "sv": "°C",
+    "no": "°C",
+    "da": "°C",
+    "pl": "°C",
+    "ru": "°C",
+    "ko": "°C"
   },
   "decimals": 1,
   "getable": true,

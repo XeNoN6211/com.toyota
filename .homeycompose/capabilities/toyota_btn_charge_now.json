@@ -5,7 +5,15 @@
     "nl": "Nu laden",
     "et": "Lae kohe",
     "de": "Jetzt laden",
-    "fr": "Charger maintenant"
+    "fr": "Charger maintenant",
+    "it": "Ricarica ora",
+    "es": "Cargar ahora",
+    "sv": "Ladda nu",
+    "no": "Lad nå",
+    "da": "Oplad nu",
+    "pl": "Ładuj teraz",
+    "ru": "Зарядить сейчас",
+    "ko": "지금 충전"
   },
   "getable": false,
   "setable": true,

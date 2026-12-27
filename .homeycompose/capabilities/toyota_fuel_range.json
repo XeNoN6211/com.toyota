@@ -4,13 +4,29 @@
     "en": "Range on fuel",
     "nl": "Actieradius op brandstof",
     "de": "Reichweite mit Kraftstoff",
-    "fr": "Autonomie en carburant"
+    "fr": "Autonomie en carburant",
+    "it": "Autonomia a carburante",
+    "es": "Autonomía con combustible",
+    "sv": "Räckvidd på bränsle",
+    "no": "Rekkevidde på drivstoff",
+    "da": "Rækkevidde på brændstof",
+    "pl": "Zasięg na paliwie",
+    "ru": "Запас хода на топливе",
+    "ko": "연료 주행 가능 거리"
   },
   "units": {
     "en": "km",
     "nl": "km",
     "de": "km",
-    "fr": "km"
+    "fr": "km",
+    "it": "km",
+    "es": "km",
+    "sv": "km",
+    "no": "km",
+    "da": "km",
+    "pl": "km",
+    "ru": "км",
+    "ko": "km"
   },
   "decimals": 0,
   "getable": true,

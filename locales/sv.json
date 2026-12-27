@@ -1,0 +1,195 @@
+{
+  "pair": {
+    "no_cars": "Ingen bil hittades på det här MyToyota-kontot. Lägg först till bilen i MyToyota-appen på telefonen.",
+    "wrong_car": "Den här bilen finns inte på det MyToyota-kontot. Logga in med kontot som bilen lades till med.",
+    "all_added": "Alla bilar på det här kontot är redan tillagda.",
+    "dup_car": "Det här kontot har redan en egen enhet för den här bilen. Använd den, eller logga in med kontot som den här enheten tillhör."
+  },
+  "read": {
+    "busy": "En avläsning pågår redan",
+    "none": "inga",
+    "closed": "allt stängt",
+    "to_full": "__h____m__ min till full"
+  },
+  "why": {
+    "login": "inloggning avvisad",
+    "denied": "data avvisade",
+    "net": "inget svar",
+    "http": "serverfel",
+    "data": "oväntat svar",
+    "auth": "inloggningssteg misslyckades",
+    "other": "misslyckades",
+    "relogin": "logga in igen"
+  },
+  "warn": {
+    "login": "MyToyota avvisade inloggningen. Avläsningen är pausad så att ditt konto inte spärras. Logga in igen: välj Reparera för den här enheten.",
+    "denied": "MyToyota accepterade inloggningen men avvisade bildata. Kontrollera i MyToyota-appen att bilens uppkopplade tjänster är aktiva. Nästa försök om 12 timmar.",
+    "backoff": "Toyota-molnet kunde inte läsas flera gånger i rad (__why__). Nytt försök varje timme.",
+    "slow": "Toyota-molnet bad appen att sakta ner. Låskontrollen körs bara varje timme under den kommande timmen; vanliga avläsningar fortsätter.",
+    "relogin": "MyToyota kräver en ny inloggning. Välj Reparera för den här enheten och logga in igen."
+  },
+  "ph": {
+    "nologin": "Ingen giltig inloggning än - försök igen efter bilens nästa avläsning.",
+    "wait": "Ett stopp skickades för mindre än __s__ sekunder sedan (enhetsinställning).",
+    "temp": "Välj en temperatur mellan __min__ och __max__ °C.",
+    "gap": "Förvärmningen startades för mindre än __min__ minuter sedan (enhetsinställning).",
+    "daily": "Förvärmningen har redan startats __max__ gånger idag (enhetsinställning).",
+    "battery": "Batteriet är på __pct__ % (under __min__ %) och bilen laddar inte - förvärmning startades inte.",
+    "notrunning": "Förvärmningen är inte igång - inget att stoppa.",
+    "stopdaily": "Förvärmningen har redan stoppats __max__ gånger idag (enhetsinställning).",
+    "stale": "Ingen färsk avläsning av bilen - förvärmning startades inte. Försök igen efter nästa avläsning."
+  },
+  "cmd": {
+    "unknown": "Okänt kommando.",
+    "gate": {
+      "allow_open": "__cmd__ är avstängt: slå på 'Tillåt upplåsning och öppning' i enhetsinställningarna.",
+      "allow_engine": "__cmd__ är avstängt: slå på 'Tillåt motorstart' i enhetsinställningarna.",
+      "allow_charge": "__cmd__ är avstängt: slå på 'Tillåt laddkommandon' i enhetsinställningarna.",
+      "allow_wake": "__cmd__ är avstängt: slå på 'Tillåt att väcka bilen för färska data' i enhetsinställningarna."
+    },
+    "gap": "Ett kommando skickades för mindre än __min__ minuter sedan (enhetsinställning).",
+    "daily": "Redan __max__ kommandon idag (enhetsinställning).",
+    "securegap": "Ett lås- / av-kommando skickades för mindre än __s__ sekunder sedan (enhetsinställning).",
+    "securedaily": "Redan __max__ lås- / av-kommandon idag (enhetsinställning).",
+    "stale": "Ingen färsk avläsning av bilen - kommandot skickades inte. Försök igen efter nästa avläsning.",
+    "battery": "Batteriet är på __pct__ % (under __min__ %) och bilen laddar inte - kommandot skickades inte.",
+    "accepted": "__cmd__: accepterat av Toyota (bilen rapporterar inte detta).",
+    "confirmed": "__cmd__: bekräftat av bilen efter __s__ s.",
+    "unconfirmed": "__cmd__: skickat, men bilen rapporterade inte ändringen inom __s__ s.",
+    "name": {
+      "lock": "Lås bilen",
+      "unlock": "Lås upp bilen",
+      "trunk_lock": "Lås bakluckan",
+      "trunk_unlock": "Lås upp bakluckan",
+      "hazard_on": "Varningsblinkers på",
+      "hazard_off": "Varningsblinkers av",
+      "headlight_on": "Strålkastare på",
+      "headlight_off": "Strålkastare av",
+      "horn": "Tuta",
+      "buzzer": "Varningssummer",
+      "find": "Hitta bilen",
+      "ventilation": "Ventilation på",
+      "ac_settings": "Klimatinställningar på",
+      "engine_start": "Starta motorn",
+      "engine_stop": "Stäng av motorn",
+      "window_open": "Fönster (power-window-on)",
+      "window_off": "Fönster (power-window-off)",
+      "window_close": "Stäng fönstren",
+      "charge_now": "Ladda nu",
+      "charge_timer": "Ställ in bilens nästa laddning",
+      "fresh_data": "Hämta färska data från bilen"
+    },
+    "nohazardoff": "Toyota har inget kommando 'varningsblinkers av' - bilen stänger själv av sina varningsblinkers efter ungefär en minut. Inget skickades.",
+    "offfailed": "__cmd__ kunde inte skickas automatiskt - kontrollera bilens lampor.",
+    "badtime": "Välj en dag och en starttid (och en sluttid för 'med sluttid').",
+    "fresh": "Färska data: bilen ombads skicka en ny rapport; appen läser igen om 30 sekunder (bilen kan behöva flera minuter).",
+    "freshgap": "__cmd__: högst en gång per __min__ minuter (varje förfrågan väcker bilen).",
+    "freshdaily": "__cmd__: högst __max__ gånger per dag (varje förfrågan väcker bilen)."
+  },
+  "rec": {
+    "confirmed": "__cmd__: bekräftat av bilen efter __s__ s (__src__, __time__)",
+    "unconfirmed": "__cmd__: inte bekräftat av bilen inom __s__ s (__src__, __time__)",
+    "accepted": "__cmd__: accepterat av Toyota efter __s__ s (__src__, __time__)",
+    "refused": "__cmd__: avvisat av Toyota efter __s__ s (__src__, __time__)",
+    "noanswer": "__cmd__: inget svar från Toyota (__src__, __time__)",
+    "notsent": "__cmd__: inte skickat, avvisat av appen (__src__, __time__)",
+    "src": {
+      "flow": "Flöde",
+      "auto": "automatiskt av",
+      "button": "knapp"
+    },
+    "name": {
+      "preheat_start": "Starta förvärmning",
+      "preheat_stop": "Stoppa förvärmning"
+    },
+    "error": "__cmd__: misslyckades efter __s__ s (__src__, __time__)"
+  },
+  "set": {
+    "range": "Välj mellan __min__ och __max__ minuter."
+  },
+  "tl": {
+    "stale": "Inga nya data från bilen på mer än 24 timmar. Kontrollera i MyToyota-appen att bilens uppkopplade tjänster är aktiva.",
+    "cmd": "__cmd__ fungerade inte: __why__"
+  },
+  "part": {
+    "driver_door": "förardörr",
+    "passenger_door": "passagerardörr",
+    "rear_left_door": "dörr bak vänster",
+    "rear_right_door": "dörr bak höger",
+    "tailgate": "baklucka",
+    "bonnet": "motorhuv",
+    "driver_window": "förarfönster",
+    "passenger_window": "passagerarfönster",
+    "rear_left_window": "fönster bak vänster",
+    "rear_right_window": "fönster bak höger",
+    "steering": "ratt",
+    "driver_seat": "förarsäte",
+    "passenger_seat": "passagerarsäte",
+    "rear_left_seat": "säte bak vänster",
+    "rear_right_seat": "säte bak höger",
+    "defroster": "defroster",
+    "rear_window": "bakruta"
+  },
+  "err": {
+    "login": "MyToyota avvisade inloggningen.",
+    "denied": "MyToyota avvisade bildata.",
+    "net": "Toyota-molnet svarade inte.",
+    "http": "Toyota-molnet svarade med ett fel (__detail__).",
+    "data": "Toyota-molnet gav ett oväntat svar (__detail__).",
+    "auth": "Ett inloggningssteg misslyckades - försök igen senare.",
+    "relogin": "MyToyota kräver en ny inloggning: välj Reparera för den här enheten.",
+    "skip": "Ingen giltig inloggning än - försök igen efter bilens nästa avläsning.",
+    "refused": "Bilen avvisade kommandot (__detail__).",
+    "rate": "Toyota-molnet bad appen att sakta ner - försök igen senare.",
+    "other": "Misslyckades (__detail__)."
+  },
+  "settings": {
+    "title": "Diagnostik",
+    "subtitle": "Status för varje bil, för support. Innehåller ingen e-post, inget lösenord, inga inloggningstokens och ingen position.",
+    "loading": "Laddar...",
+    "share": "För att dela: tryck på texten nedan för att markera allt, kopiera den och klistra in den i forumtråden eller i ett GitHub-ärende.",
+    "refresh": "Uppdatera",
+    "last_read": "Senast läst",
+    "ok": "OK",
+    "failed": "misslyckades",
+    "at": "kl.",
+    "reported": "Bilen rapporterade senast",
+    "min_ago": "min sedan",
+    "login": "Inloggning",
+    "blocked": "spärrad - använd Reparera",
+    "missing": "saknas - använd Reparera",
+    "valid_until": "giltig till",
+    "fails": "Fel i rad",
+    "no_cars": "Inga bilar tillagda än.",
+    "read_failed": "Kunde inte läsa: "
+  },
+  "widget": {
+    "choose": "Välj en bil",
+    "charging": "laddar",
+    "locked": "låst",
+    "unlocked": "olåst",
+    "open": "öppen",
+    "preheat": "förvärmning på",
+    "at_home": "hemma",
+    "away": "borta",
+    "reported": "bilen rapporterade"
+  },
+  "cond": {
+    "novalue": "__name__ är inte känd än, så flödet stoppar här. Försök igen efter bilens nästa avläsning.",
+    "name": {
+      "measure_battery": "Batterinivån",
+      "toyota_range": "Räckvidden",
+      "toyota_fuel": "Bränslenivån",
+      "toyota_fuel_range": "Räckvidden på bränsle"
+    }
+  },
+  "intro": {
+    "title": "Lägg till din Toyota",
+    "login": "På nästa sida loggar du in med e-postadressen och lösenordet för din <b>MyToyota</b>-app (Europa). Bilen måste redan finnas i den appen, med uppkopplade tjänster aktiva.",
+    "reads": "<b>Läser</b> batteri, räckvidd, laddning, vägmätare, position, förvärmning och lås från den senaste rapport som bilen själv skickade. Avläsning väcker aldrig bilen, så värden kan ligga lite efter.",
+    "commands": "<b>Kommandon från dina flöden och enhetens knappar:</b> förvärmning, lås / lås upp, lampor, signalhorn, laddning med mera. Upplåsning, motorstart och laddning är avstängda tills du tillåter dem i enhetsinställningarna.",
+    "battery": "<b>Tänk på 12 V-batteriet:</b> varje kommando väcker bilen och använder lite av det lilla 12 V-batteriet, som appen inte kan se. Lampor som tänts av ett flöde släcks själva efter 5 minuter. Håll dig till gränserna i enhetsinställningarna - säkert: högst 20 kommandon per dag, minst 1 minut mellan dem och aldrig ett flöde som skickar kommandon i en loop.",
+    "password": "<b>Ditt lösenord sparas inte:</b> det går bara till Toyota för den här inloggningen; appen sparar bara Toyotas inloggningstokens på din Homey. En avvisad inloggning försöks aldrig igen automatiskt, så att ditt konto inte spärras. För att logga in igen senare, välj Reparera på enheten.",
+    "continue": "Fortsätt för att logga in."
+  }
+}

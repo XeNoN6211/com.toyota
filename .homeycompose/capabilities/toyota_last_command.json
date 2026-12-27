@@ -4,7 +4,15 @@
     "en": "Last command",
     "nl": "Laatste opdracht",
     "de": "Letzter Befehl",
-    "fr": "Dernière commande"
+    "fr": "Dernière commande",
+    "it": "Ultimo comando",
+    "es": "Último comando",
+    "sv": "Senaste kommando",
+    "no": "Siste kommando",
+    "da": "Seneste kommando",
+    "pl": "Ostatnie polecenie",
+    "ru": "Последняя команда",
+    "ko": "마지막 명령"
   },
   "getable": true,
   "setable": false,

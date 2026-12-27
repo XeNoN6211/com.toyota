@@ -5,7 +5,15 @@
     "nl": "Voorverwarmen stoppen",
     "et": "Eelsoojenduse peatamine",
     "de": "Vorklimatisierung stoppen",
-    "fr": "Arrêter la préclimatisation"
+    "fr": "Arrêter la préclimatisation",
+    "it": "Ferma preclimatizzazione",
+    "es": "Detener preclimatización",
+    "sv": "Stoppa förvärmning",
+    "no": "Stopp forvarming",
+    "da": "Stop forvarmning",
+    "pl": "Zatrzymaj klimatyzację postojową",
+    "ru": "Остановить предпрогрев",
+    "ko": "사전 공조 중지"
   },
   "getable": false,
   "setable": true,

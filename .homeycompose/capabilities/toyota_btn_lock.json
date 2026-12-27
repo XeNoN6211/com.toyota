@@ -5,7 +5,15 @@
     "nl": "Auto vergrendelen",
     "et": "Lukusta auto",
     "de": "Auto verriegeln",
-    "fr": "Verrouiller la voiture"
+    "fr": "Verrouiller la voiture",
+    "it": "Blocca l'auto",
+    "es": "Bloquear el coche",
+    "sv": "Lås bilen",
+    "no": "Lås bilen",
+    "da": "Lås bilen",
+    "pl": "Zablokuj samochód",
+    "ru": "Заблокировать автомобиль",
+    "ko": "차량 잠그기"
   },
   "getable": false,
   "setable": true,

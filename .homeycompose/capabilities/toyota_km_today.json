@@ -4,13 +4,29 @@
     "en": "Driven today",
     "nl": "Vandaag gereden",
     "de": "Heute gefahren",
-    "fr": "Parcouru aujourd'hui"
+    "fr": "Parcouru aujourd'hui",
+    "it": "Percorsi oggi",
+    "es": "Recorrido hoy",
+    "sv": "Körd idag",
+    "no": "Kjørt i dag",
+    "da": "Kørt i dag",
+    "pl": "Przejechane dziś",
+    "ru": "Пройдено сегодня",
+    "ko": "오늘 주행 거리"
   },
   "units": {
     "en": "km",
     "nl": "km",
     "de": "km",
-    "fr": "km"
+    "fr": "km",
+    "it": "km",
+    "es": "km",
+    "sv": "km",
+    "no": "km",
+    "da": "km",
+    "pl": "km",
+    "ru": "км",
+    "ko": "km"
   },
   "decimals": 1,
   "getable": true,
