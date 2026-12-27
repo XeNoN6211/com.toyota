@@ -6,13 +6,29 @@
         "en": "Car data was read",
         "nl": "Autogegevens zijn uitgelezen",
         "de": "Autodaten wurden ausgelesen",
-        "fr": "Les données de la voiture ont été lues"
+        "fr": "Les données de la voiture ont été lues",
+        "it": "I dati dell'auto sono stati letti",
+        "es": "Se leyeron los datos del coche",
+        "sv": "Bildata lästes",
+        "no": "Bildata ble lest",
+        "da": "Bildata blev læst",
+        "pl": "Dane samochodu zostały odczytane",
+        "ru": "Данные автомобиля прочитаны",
+        "ko": "차량 데이터를 읽음"
       },
       "hint": {
         "en": "Runs after every read of the car (at most once per read interval). On a failed read the last known values come again, with the reason in 'Last read'.",
         "nl": "Na elke uitlezing van de auto (hoogstens één keer per uitleesinterval). Mislukt het uitlezen, dan komen de laatst bekende waarden opnieuw, met de reden in 'Laatst uitgelezen'.",
         "de": "Startet nach jedem Auslesen des Autos (höchstens einmal pro Ausleseintervall). Bei einem fehlgeschlagenen Auslesen kommen die zuletzt bekannten Werte erneut, mit dem Grund in 'Zuletzt ausgelesen'.",
-        "fr": "Se déclenche après chaque lecture de la voiture (au maximum une fois par intervalle de lecture). En cas d'échec de lecture, les dernières valeurs connues reviennent, avec la raison dans « Dernière lecture »."
+        "fr": "Se déclenche après chaque lecture de la voiture (au maximum une fois par intervalle de lecture). En cas d'échec de lecture, les dernières valeurs connues reviennent, avec la raison dans « Dernière lecture ».",
+        "it": "Si avvia dopo ogni lettura dell'auto (al massimo una volta per intervallo di lettura). Se una lettura fallisce, tornano gli ultimi valori noti, con il motivo in 'Ultima lettura'.",
+        "es": "Se ejecuta tras cada lectura del coche (como máximo una vez por intervalo de lectura). Si una lectura falla, vuelven los últimos valores conocidos, con el motivo en 'Última lectura'.",
+        "sv": "Körs efter varje avläsning av bilen (högst en gång per avläsningsintervall). Vid en misslyckad avläsning kommer de senast kända värdena igen, med orsaken i 'Senast läst'.",
+        "no": "Kjører etter hver avlesning av bilen (høyst én gang per avlesningsintervall). Ved en mislykket avlesning kommer de sist kjente verdiene igjen, med årsaken i 'Sist lest'.",
+        "da": "Kører efter hver aflæsning af bilen (højst én gang pr. aflæsningsinterval). Ved en mislykket aflæsning kommer de senest kendte værdier igen med årsagen i 'Sidst læst'.",
+        "pl": "Uruchamia się po każdym odczycie samochodu (najwyżej raz na interwał odczytu). Przy nieudanym odczycie wracają ostatnie znane wartości, z powodem w 'Ostatni odczyt'.",
+        "ru": "Срабатывает после каждого чтения автомобиля (не чаще одного раза за интервал чтения). При неудачном чтении возвращаются последние известные значения, с причиной в 'Последнее чтение'.",
+        "ko": "차량을 읽을 때마다 실행됩니다(읽기 간격당 최대 한 번). 읽기에 실패하면 마지막으로 알려진 값이 다시 오며, 이유는 '마지막 읽기'에 있습니다."
       },
       "tokens": [
         {
@@ -22,7 +38,15 @@
             "en": "Battery %",
             "nl": "Batterij %",
             "de": "Akku %",
-            "fr": "Batterie %"
+            "fr": "Batterie %",
+            "it": "Batteria %",
+            "es": "Batería %",
+            "sv": "Batteri %",
+            "no": "Batteri %",
+            "da": "Batteri %",
+            "pl": "Bateria %",
+            "ru": "Заряд %",
+            "ko": "배터리 %"
           },
           "example": 64
         },
@@ -33,7 +57,15 @@
             "en": "Battery known",
             "nl": "Batterij bekend",
             "de": "Akkustand bekannt",
-            "fr": "Batterie connue"
+            "fr": "Batterie connue",
+            "it": "Batteria nota",
+            "es": "Batería conocida",
+            "sv": "Batteri känt",
+            "no": "Batteri kjent",
+            "da": "Batteri kendt",
+            "pl": "Bateria znana",
+            "ru": "Заряд известен",
+            "ko": "배터리 알려짐"
           },
           "example": true
         },
@@ -44,7 +76,15 @@
             "en": "Range km",
             "nl": "Actieradius km",
             "de": "Reichweite km",
-            "fr": "Autonomie km"
+            "fr": "Autonomie km",
+            "it": "Autonomia km",
+            "es": "Autonomía km",
+            "sv": "Räckvidd km",
+            "no": "Rekkevidde km",
+            "da": "Rækkevidde km",
+            "pl": "Zasięg km",
+            "ru": "Запас хода км",
+            "ko": "주행 가능 거리 km"
           },
           "example": 280
         },
@@ -55,7 +95,15 @@
             "en": "Odometer km",
             "nl": "Kilometerstand km",
             "de": "Kilometerstand km",
-            "fr": "Kilométrage km"
+            "fr": "Kilométrage km",
+            "it": "Contachilometri km",
+            "es": "Cuentakilómetros km",
+            "sv": "Vägmätare km",
+            "no": "Kilometerstand km",
+            "da": "Kilometertæller km",
+            "pl": "Licznik kilometrów km",
+            "ru": "Одометр км",
+            "ko": "주행 거리계 km"
           },
           "example": 12345
         },
@@ -66,7 +114,15 @@
             "en": "Driven today km",
             "nl": "Vandaag gereden km",
             "de": "Heute gefahren km",
-            "fr": "Parcouru aujourd'hui km"
+            "fr": "Parcouru aujourd'hui km",
+            "it": "Percorsi oggi km",
+            "es": "Recorrido hoy km",
+            "sv": "Körd idag km",
+            "no": "Kjørt i dag km",
+            "da": "Kørt i dag km",
+            "pl": "Przejechane dziś km",
+            "ru": "Пройдено сегодня км",
+            "ko": "오늘 주행 거리 km"
           },
           "example": 21.6
         },
@@ -77,7 +133,15 @@
             "en": "Distance from home km",
             "nl": "Afstand tot thuis km",
             "de": "Entfernung von zu Hause km",
-            "fr": "Distance de la maison km"
+            "fr": "Distance de la maison km",
+            "it": "Distanza da casa km",
+            "es": "Distancia de casa km",
+            "sv": "Avstånd hemifrån km",
+            "no": "Avstand hjemmefra km",
+            "da": "Afstand hjemmefra km",
+            "pl": "Odległość od domu km",
+            "ru": "Расстояние от дома км",
+            "ko": "집까지 거리 km"
           },
           "example": 0.1
         },
@@ -88,7 +152,15 @@
             "en": "At home",
             "nl": "Thuis",
             "de": "Zu Hause",
-            "fr": "À la maison"
+            "fr": "À la maison",
+            "it": "A casa",
+            "es": "En casa",
+            "sv": "Hemma",
+            "no": "Hjemme",
+            "da": "Hjemme",
+            "pl": "W domu",
+            "ru": "Дома",
+            "ko": "집에 있음"
           },
           "example": true
         },
@@ -99,7 +171,15 @@
             "en": "Charging",
             "nl": "Laden",
             "de": "Lädt",
-            "fr": "En charge"
+            "fr": "En charge",
+            "it": "In carica",
+            "es": "Cargando",
+            "sv": "Laddar",
+            "no": "Lader",
+            "da": "Oplader",
+            "pl": "Ładowanie",
+            "ru": "Заряжается",
+            "ko": "충전 중"
           },
           "example": false
         },
@@ -110,7 +190,15 @@
             "en": "Charging status",
             "nl": "Laadstatus",
             "de": "Ladestatus",
-            "fr": "État de charge"
+            "fr": "État de charge",
+            "it": "Stato di ricarica",
+            "es": "Estado de carga",
+            "sv": "Laddstatus",
+            "no": "Ladestatus",
+            "da": "Opladningsstatus",
+            "pl": "Stan ładowania",
+            "ru": "Состояние зарядки",
+            "ko": "충전 상태"
           },
           "example": "charging – 1 h 20 min to full"
         },
@@ -121,7 +209,15 @@
             "en": "Cabin temperature °C",
             "nl": "Temperatuur in de auto °C",
             "de": "Innenraumtemperatur °C",
-            "fr": "Température de l'habitacle °C"
+            "fr": "Température de l'habitacle °C",
+            "it": "Temperatura abitacolo °C",
+            "es": "Temperatura del habitáculo °C",
+            "sv": "Kupétemperatur °C",
+            "no": "Kupétemperatur °C",
+            "da": "Kabinetemperatur °C",
+            "pl": "Temperatura w kabinie °C",
+            "ru": "Температура в салоне °C",
+            "ko": "실내 온도 °C"
           },
           "example": 19.5
         },
@@ -132,7 +228,15 @@
             "en": "Pre-heat target °C",
             "nl": "Doeltemperatuur voorverwarmen °C",
             "de": "Zieltemperatur Vorklimatisierung °C",
-            "fr": "Température cible de préclimatisation °C"
+            "fr": "Température cible de préclimatisation °C",
+            "it": "Obiettivo preclimatizzazione °C",
+            "es": "Objetivo de preclimatización °C",
+            "sv": "Förvärmningsmål °C",
+            "no": "Forvarmingsmål °C",
+            "da": "Forvarmningsmål °C",
+            "pl": "Cel klimatyzacji postojowej °C",
+            "ru": "Цель предпрогрева °C",
+            "ko": "사전 공조 목표 °C"
           },
           "example": 21
         },
@@ -143,7 +247,15 @@
             "en": "Pre-heat running",
             "nl": "Voorverwarmen aan",
             "de": "Vorklimatisierung läuft",
-            "fr": "Préclimatisation en cours"
+            "fr": "Préclimatisation en cours",
+            "it": "Preclimatizzazione attiva",
+            "es": "Preclimatización activa",
+            "sv": "Förvärmning igång",
+            "no": "Forvarming i gang",
+            "da": "Forvarmning i gang",
+            "pl": "Klimatyzacja postojowa działa",
+            "ru": "Предпрогрев работает",
+            "ko": "사전 공조 작동 중"
           },
           "example": false
         },
@@ -154,7 +266,15 @@
             "en": "Heaters on",
             "nl": "Verwarming aan",
             "de": "Heizungen an",
-            "fr": "Chauffages allumés"
+            "fr": "Chauffages allumés",
+            "it": "Riscaldamenti accesi",
+            "es": "Calefacciones encendidas",
+            "sv": "Värmare på",
+            "no": "Varmere på",
+            "da": "Varmere til",
+            "pl": "Ogrzewanie włączone",
+            "ru": "Обогрев вкл.",
+            "ko": "히터 켜기"
           },
           "example": "driver seat, steering"
         },
@@ -165,7 +285,15 @@
             "en": "Last read",
             "nl": "Laatst uitgelezen",
             "de": "Zuletzt ausgelesen",
-            "fr": "Dernière lecture"
+            "fr": "Dernière lecture",
+            "it": "Ultima lettura",
+            "es": "Última lectura",
+            "sv": "Senast läst",
+            "no": "Sist lest",
+            "da": "Sidst læst",
+            "pl": "Ostatni odczyt",
+            "ru": "Последнее чтение",
+            "ko": "마지막 읽기"
           },
           "example": "✓ 21:45"
         },
@@ -176,7 +304,15 @@
             "en": "Read succeeded",
             "nl": "Uitlezen gelukt",
             "de": "Auslesen erfolgreich",
-            "fr": "Lecture réussie"
+            "fr": "Lecture réussie",
+            "it": "Lettura riuscita",
+            "es": "Lectura correcta",
+            "sv": "Avläsning lyckades",
+            "no": "Avlesning lyktes",
+            "da": "Aflæsning lykkedes",
+            "pl": "Odczyt udany",
+            "ru": "Чтение успешно",
+            "ko": "읽기 성공"
           },
           "example": true
         },
@@ -187,7 +323,15 @@
             "en": "Position known",
             "nl": "Positie bekend",
             "de": "Position bekannt",
-            "fr": "Position connue"
+            "fr": "Position connue",
+            "it": "Posizione nota",
+            "es": "Posición conocida",
+            "sv": "Position känd",
+            "no": "Posisjon kjent",
+            "da": "Position kendt",
+            "pl": "Pozycja znana",
+            "ru": "Положение известно",
+            "ko": "위치 알려짐"
           },
           "example": true
         },
@@ -198,7 +342,15 @@
             "en": "Locked",
             "nl": "Op slot",
             "de": "Verriegelt",
-            "fr": "Verrouillée"
+            "fr": "Verrouillée",
+            "it": "Bloccata",
+            "es": "Bloqueado",
+            "sv": "Låst",
+            "no": "Låst",
+            "da": "Låst",
+            "pl": "Zablokowany",
+            "ru": "Заблокирован",
+            "ko": "잠김"
           },
           "example": true
         },
@@ -209,7 +361,15 @@
             "en": "Lock state known",
             "nl": "Slotstatus bekend",
             "de": "Schlossstatus bekannt",
-            "fr": "État des serrures connu"
+            "fr": "État des serrures connu",
+            "it": "Stato serrature noto",
+            "es": "Estado de cierres conocido",
+            "sv": "Låsstatus känd",
+            "no": "Låsstatus kjent",
+            "da": "Låsestatus kendt",
+            "pl": "Stan zamków znany",
+            "ru": "Состояние замков известно",
+            "ko": "잠금 상태 알려짐"
           },
           "example": true
         },
@@ -220,7 +380,15 @@
             "en": "Open doors / windows",
             "nl": "Open portieren / ramen",
             "de": "Offene Türen / Fenster",
-            "fr": "Portes / vitres ouvertes"
+            "fr": "Portes / vitres ouvertes",
+            "it": "Porte / finestrini aperti",
+            "es": "Puertas / ventanillas abiertas",
+            "sv": "Öppna dörrar / fönster",
+            "no": "Åpne dører / vinduer",
+            "da": "Åbne døre / vinduer",
+            "pl": "Otwarte drzwi / szyby",
+            "ru": "Открытые двери / окна",
+            "ko": "열린 문 / 창문"
           },
           "example": "all closed"
         },
@@ -231,7 +399,15 @@
             "en": "Data age (min)",
             "nl": "Ouderdom gegevens (min)",
             "de": "Datenalter (min)",
-            "fr": "Âge des données (min)"
+            "fr": "Âge des données (min)",
+            "it": "Età dei dati (min)",
+            "es": "Antigüedad de los datos (min)",
+            "sv": "Dataålder (min)",
+            "no": "Dataalder (min)",
+            "da": "Dataalder (min)",
+            "pl": "Wiek danych (min)",
+            "ru": "Возраст данных (мин)",
+            "ko": "데이터 경과 시간(분)"
           },
           "example": 12
         },
@@ -242,7 +418,15 @@
             "en": "Latitude",
             "nl": "Breedtegraad",
             "de": "Breitengrad",
-            "fr": "Latitude"
+            "fr": "Latitude",
+            "it": "Latitudine",
+            "es": "Latitud",
+            "sv": "Latitud",
+            "no": "Breddegrad",
+            "da": "Breddegrad",
+            "pl": "Szerokość geograficzna",
+            "ru": "Широта",
+            "ko": "위도"
           },
           "example": 52.1
         },
@@ -253,7 +437,15 @@
             "en": "Longitude",
             "nl": "Lengtegraad",
             "de": "Längengrad",
-            "fr": "Longitude"
+            "fr": "Longitude",
+            "it": "Longitudine",
+            "es": "Longitud",
+            "sv": "Longitud",
+            "no": "Lengdegrad",
+            "da": "Længdegrad",
+            "pl": "Długość geograficzna",
+            "ru": "Долгота",
+            "ko": "경도"
           },
           "example": 5.1
         },
@@ -264,7 +456,15 @@
             "en": "Charging speed estimate (%/h, 0 = unknown)",
             "nl": "Geschatte laadsnelheid (%/u, 0 = onbekend)",
             "de": "Geschätzte Ladegeschwindigkeit (%/h, 0 = unbekannt)",
-            "fr": "Estimation de la vitesse de charge (%/h, 0 = inconnue)"
+            "fr": "Estimation de la vitesse de charge (%/h, 0 = inconnue)",
+            "it": "Stima della velocità di ricarica (%/h, 0 = sconosciuta)",
+            "es": "Estimación de velocidad de carga (%/h, 0 = desconocida)",
+            "sv": "Uppskattad laddhastighet (%/h, 0 = okänd)",
+            "no": "Estimert ladehastighet (%/t, 0 = ukjent)",
+            "da": "Estimeret opladningshastighed (%/t, 0 = ukendt)",
+            "pl": "Szacowana prędkość ładowania (%/h, 0 = nieznana)",
+            "ru": "Оценка скорости зарядки (%/ч, 0 = неизвестно)",
+            "ko": "충전 속도 추정 (%/h, 0 = 알 수 없음)"
           },
           "example": 11.5
         },
@@ -275,7 +475,15 @@
             "en": "Charging power estimate (kW, 0 = unknown)",
             "nl": "Geschat laadvermogen (kW, 0 = onbekend)",
             "de": "Geschätzte Ladeleistung (kW, 0 = unbekannt)",
-            "fr": "Estimation de la puissance de charge (kW, 0 = inconnue)"
+            "fr": "Estimation de la puissance de charge (kW, 0 = inconnue)",
+            "it": "Stima della potenza di ricarica (kW, 0 = sconosciuta)",
+            "es": "Estimación de potencia de carga (kW, 0 = desconocida)",
+            "sv": "Uppskattad laddeffekt (kW, 0 = okänd)",
+            "no": "Estimert ladeeffekt (kW, 0 = ukjent)",
+            "da": "Estimeret ladeeffekt (kW, 0 = ukendt)",
+            "pl": "Szacowana moc ładowania (kW, 0 = nieznana)",
+            "ru": "Оценка мощности зарядки (кВт, 0 = неизвестно)",
+            "ko": "충전 전력 추정 (kW, 0 = 알 수 없음)"
           },
           "example": 8.2
         }
@@ -287,13 +495,29 @@
         "en": "Reading the car failed",
         "nl": "Uitlezen van de auto is mislukt",
         "de": "Auslesen des Autos fehlgeschlagen",
-        "fr": "La lecture de la voiture a échoué"
+        "fr": "La lecture de la voiture a échoué",
+        "it": "Lettura dell'auto non riuscita",
+        "es": "Falló la lectura del coche",
+        "sv": "Avläsning av bilen misslyckades",
+        "no": "Avlesning av bilen mislyktes",
+        "da": "Aflæsning af bilen mislykkedes",
+        "pl": "Odczyt samochodu nie powiódł się",
+        "ru": "Не удалось прочитать автомобиль",
+        "ko": "차량 읽기 실패"
       },
       "hint": {
         "en": "Runs when the Toyota cloud could not be read. The device keeps its last known values.",
         "nl": "Als de Toyota-cloud niet uitgelezen kon worden. Het apparaat houdt de laatst bekende waarden.",
         "de": "Startet, wenn die Toyota-Cloud nicht ausgelesen werden konnte. Das Gerät behält seine zuletzt bekannten Werte.",
-        "fr": "Se déclenche lorsque le cloud Toyota n'a pas pu être lu. L'appareil conserve ses dernières valeurs connues."
+        "fr": "Se déclenche lorsque le cloud Toyota n'a pas pu être lu. L'appareil conserve ses dernières valeurs connues.",
+        "it": "Si avvia quando il cloud Toyota non è stato letto. Il dispositivo mantiene gli ultimi valori noti.",
+        "es": "Se ejecuta cuando no se pudo leer la nube de Toyota. El dispositivo conserva sus últimos valores conocidos.",
+        "sv": "Körs när Toyota-molnet inte kunde läsas. Enheten behåller sina senast kända värden.",
+        "no": "Kjører når Toyota-skyen ikke kunne leses. Enheten beholder de sist kjente verdiene.",
+        "da": "Kører, når Toyota-skyen ikke kunne læses. Enheden beholder sine senest kendte værdier.",
+        "pl": "Uruchamia się, gdy nie udało się odczytać chmury Toyoty. Urządzenie zachowuje ostatnie znane wartości.",
+        "ru": "Срабатывает, когда не удалось прочитать облако Toyota. Устройство сохраняет последние известные значения.",
+        "ko": "Toyota 클라우드를 읽을 수 없을 때 실행됩니다. 기기는 마지막으로 알려진 값을 유지합니다."
       },
       "tokens": [
         {
@@ -303,7 +527,15 @@
             "en": "Reason",
             "nl": "Reden",
             "de": "Grund",
-            "fr": "Raison"
+            "fr": "Raison",
+            "it": "Motivo",
+            "es": "Motivo",
+            "sv": "Orsak",
+            "no": "Årsak",
+            "da": "Årsag",
+            "pl": "Powód",
+            "ru": "Причина",
+            "ko": "이유"
           },
           "example": "no answer"
         }
@@ -315,13 +547,29 @@
         "en": "Reading keeps failing",
         "nl": "Uitlezen blijft mislukken",
         "de": "Auslesen schlägt weiterhin fehl",
-        "fr": "La lecture échoue toujours"
+        "fr": "La lecture échoue toujours",
+        "it": "La lettura continua a fallire",
+        "es": "La lectura sigue fallando",
+        "sv": "Avläsningen misslyckas hela tiden",
+        "no": "Avlesningen mislykkes stadig",
+        "da": "Aflæsningen fejler fortsat",
+        "pl": "Odczyt wciąż się nie udaje",
+        "ru": "Чтение продолжает не удаваться",
+        "ko": "읽기가 계속 실패함"
       },
       "hint": {
         "en": "Runs once when the car can no longer be read: 3 failed reads in a row (the app then reads every hour), a refused login, or car data refused. Runs again only after reading has worked again.",
         "nl": "Eén keer als de auto niet meer uitgelezen kan worden: 3 mislukte uitlezingen op rij (de app leest dan elk uur), een geweigerde login of geweigerde autogegevens. Pas weer nadat uitlezen opnieuw gelukt is.",
         "de": "Startet einmal, wenn das Auto nicht mehr ausgelesen werden kann: 3 fehlgeschlagene Auslesungen hintereinander (die App liest dann stündlich aus), eine abgelehnte Anmeldung oder abgelehnte Autodaten. Startet erst wieder, nachdem das Auslesen wieder funktioniert hat.",
-        "fr": "Se déclenche une fois lorsque la voiture ne peut plus être lue : 3 lectures échouées d'affilée (l'app lit alors toutes les heures), une connexion refusée ou des données de la voiture refusées. Ne se déclenche à nouveau qu'après que la lecture a refonctionné."
+        "fr": "Se déclenche une fois lorsque la voiture ne peut plus être lue : 3 lectures échouées d'affilée (l'app lit alors toutes les heures), une connexion refusée ou des données de la voiture refusées. Ne se déclenche à nouveau qu'après que la lecture a refonctionné.",
+        "it": "Si avvia una volta quando l'auto non può più essere letta: 3 letture fallite di seguito (l'app poi legge ogni ora), un accesso rifiutato o dati dell'auto rifiutati. Si avvia di nuovo solo dopo che la lettura ha funzionato di nuovo.",
+        "es": "Se ejecuta una vez cuando el coche ya no puede leerse: 3 lecturas fallidas seguidas (la app lee entonces cada hora), un inicio de sesión rechazado o datos del coche rechazados. Solo vuelve a ejecutarse cuando la lectura ha funcionado de nuevo.",
+        "sv": "Körs en gång när bilen inte längre kan läsas: 3 misslyckade avläsningar i rad (appen läser sedan varje timme), en avvisad inloggning eller avvisade bildata. Körs igen först efter att avläsningen har fungerat igen.",
+        "no": "Kjører én gang når bilen ikke lenger kan leses: 3 mislykkede avlesninger på rad (appen leser da hver time), en avvist innlogging eller avviste bildata. Kjører igjen først etter at avlesningen har virket igjen.",
+        "da": "Kører én gang, når bilen ikke længere kan læses: 3 mislykkede aflæsninger i træk (appen læser så hver time), et afvist login eller afviste bildata. Kører først igen, når aflæsningen har virket igen.",
+        "pl": "Uruchamia się raz, gdy samochodu nie da się już odczytać: 3 nieudane odczyty z rzędu (aplikacja odczytuje wtedy co godzinę), odrzucone logowanie lub odrzucone dane samochodu. Uruchamia się ponownie dopiero, gdy odczyt znów zadziała.",
+        "ru": "Срабатывает один раз, когда автомобиль больше не удаётся прочитать: 3 неудачных чтения подряд (затем приложение читает каждый час), отклонённый вход или отклонённые данные автомобиля. Снова срабатывает только после того, как чтение снова заработает.",
+        "ko": "차량을 더 이상 읽을 수 없을 때 한 번 실행됩니다: 연속 3회 읽기 실패(이후 앱은 매시간 읽음), 로그인 거부 또는 차량 데이터 거부. 읽기가 다시 작동한 후에만 다시 실행됩니다."
       },
       "tokens": [
         {
@@ -331,7 +579,15 @@
             "en": "Reason",
             "nl": "Reden",
             "de": "Grund",
-            "fr": "Raison"
+            "fr": "Raison",
+            "it": "Motivo",
+            "es": "Motivo",
+            "sv": "Orsak",
+            "no": "Årsak",
+            "da": "Årsag",
+            "pl": "Powód",
+            "ru": "Причина",
+            "ko": "이유"
           },
           "example": "server error"
         }
@@ -343,13 +599,29 @@
         "en": "Reading works again",
         "nl": "Uitlezen werkt weer",
         "de": "Auslesen funktioniert wieder",
-        "fr": "La lecture fonctionne à nouveau"
+        "fr": "La lecture fonctionne à nouveau",
+        "it": "La lettura funziona di nuovo",
+        "es": "La lectura funciona de nuevo",
+        "sv": "Avläsningen fungerar igen",
+        "no": "Avlesningen virker igjen",
+        "da": "Aflæsningen virker igen",
+        "pl": "Odczyt znów działa",
+        "ru": "Чтение снова работает",
+        "ko": "읽기가 다시 작동함"
       },
       "hint": {
         "en": "Runs once when the car is read again after \"Reading keeps failing\".",
         "nl": "Eén keer als de auto weer uitgelezen wordt na \"Uitlezen blijft mislukken\".",
         "de": "Startet einmal, wenn das Auto nach \"Auslesen schlägt weiterhin fehl\" wieder ausgelesen wird.",
-        "fr": "Se déclenche une fois lorsque la voiture est de nouveau lue après « La lecture échoue toujours »."
+        "fr": "Se déclenche une fois lorsque la voiture est de nouveau lue après « La lecture échoue toujours ».",
+        "it": "Si avvia una volta quando l'auto viene letta di nuovo dopo \"La lettura continua a fallire\".",
+        "es": "Se ejecuta una vez cuando el coche se lee de nuevo tras \"La lectura sigue fallando\".",
+        "sv": "Körs en gång när bilen läses igen efter \"Avläsningen misslyckas hela tiden\".",
+        "no": "Kjører én gang når bilen leses igjen etter \"Avlesningen mislykkes stadig\".",
+        "da": "Kører én gang, når bilen læses igen efter \"Aflæsningen fejler fortsat\".",
+        "pl": "Uruchamia się raz, gdy samochód zostanie znów odczytany po \"Odczyt wciąż się nie udaje\".",
+        "ru": "Срабатывает один раз, когда автомобиль снова прочитан после \"Чтение продолжает не удаваться\".",
+        "ko": "\"읽기가 계속 실패함\" 후 차량을 다시 읽으면 한 번 실행됩니다."
       }
     },
     {
@@ -358,13 +630,29 @@
         "en": "A car command finished",
         "nl": "Een opdracht aan de auto is klaar",
         "de": "Ein Autobefehl wurde beendet",
-        "fr": "Une commande de la voiture est terminée"
+        "fr": "Une commande de la voiture est terminée",
+        "it": "Un comando dell'auto è terminato",
+        "es": "Un comando del coche ha terminado",
+        "sv": "Ett bilkommando är klart",
+        "no": "En bilkommando er ferdig",
+        "da": "En bilkommando er færdig",
+        "pl": "Polecenie samochodu zakończone",
+        "ru": "Команда автомобилю выполнена",
+        "ko": "차량 명령이 완료됨"
       },
       "hint": {
         "en": "Runs after every lock / unlock / command / charging card of this car, also when it was refused or not confirmed.",
         "nl": "Na elke kaart voor vergrendelen / ontgrendelen / opdracht / laden van deze auto, ook als die geweigerd of niet bevestigd is.",
         "de": "Startet nach jeder Verriegeln- / Entriegeln- / Befehl- / Laden-Karte dieses Autos, auch wenn sie abgelehnt oder nicht bestätigt wurde.",
-        "fr": "Se déclenche après chaque carte verrouiller / déverrouiller / commande / charge de cette voiture, même si elle a été refusée ou non confirmée."
+        "fr": "Se déclenche après chaque carte verrouiller / déverrouiller / commande / charge de cette voiture, même si elle a été refusée ou non confirmée.",
+        "it": "Si avvia dopo ogni scheda blocca / sblocca / comando / ricarica di quest'auto, anche se è stata rifiutata o non confermata.",
+        "es": "Se ejecuta tras cada tarjeta de bloquear / desbloquear / comando / carga de este coche, incluso si se rechazó o no se confirmó.",
+        "sv": "Körs efter varje lås- / lås upp- / kommando- / laddkort för denna bil, även om det avvisades eller inte bekräftades.",
+        "no": "Kjører etter hvert lås- / lås opp- / kommando- / ladekort for denne bilen, også hvis det ble avvist eller ikke bekreftet.",
+        "da": "Kører efter hvert låse- / oplåse- / kommando- / opladningskort for denne bil, også hvis det blev afvist eller ikke bekræftet.",
+        "pl": "Uruchamia się po każdej karcie blokowania / odblokowania / polecenia / ładowania tego samochodu, nawet jeśli została odrzucona lub nie potwierdzona.",
+        "ru": "Срабатывает после каждой карты блокировки / разблокировки / команды / зарядки этого автомобиля, даже если она была отклонена или не подтверждена.",
+        "ko": "이 차량의 모든 잠금 / 잠금 해제 / 명령 / 충전 카드 후에 실행되며, 거부되었거나 확인되지 않은 경우에도 실행됩니다."
       },
       "tokens": [
         {
@@ -374,7 +662,15 @@
             "en": "Command",
             "nl": "Opdracht",
             "de": "Befehl",
-            "fr": "Commande"
+            "fr": "Commande",
+            "it": "Comando",
+            "es": "Comando",
+            "sv": "Kommando",
+            "no": "Kommando",
+            "da": "Kommando",
+            "pl": "Polecenie",
+            "ru": "Команда",
+            "ko": "명령"
           },
           "example": "Lock the car"
         },
@@ -385,7 +681,15 @@
             "en": "Done",
             "nl": "Gelukt",
             "de": "Fertig",
-            "fr": "Terminé"
+            "fr": "Terminé",
+            "it": "Fatto",
+            "es": "Hecho",
+            "sv": "Klar",
+            "no": "Ferdig",
+            "da": "Færdig",
+            "pl": "Gotowe",
+            "ru": "Готово",
+            "ko": "완료"
           }
         },
         {
@@ -395,7 +699,15 @@
             "en": "Result",
             "nl": "Resultaat",
             "de": "Ergebnis",
-            "fr": "Résultat"
+            "fr": "Résultat",
+            "it": "Risultato",
+            "es": "Resultado",
+            "sv": "Resultat",
+            "no": "Resultat",
+            "da": "Resultat",
+            "pl": "Wynik",
+            "ru": "Результат",
+            "ko": "결과"
           },
           "example": "Lock the car: confirmed by the car after 12 s"
         }
@@ -408,7 +720,15 @@
         "en": "The range changed",
         "nl": "De actieradius is veranderd",
         "de": "Die Reichweite hat sich geändert",
-        "fr": "L'autonomie a changé"
+        "fr": "L'autonomie a changé",
+        "it": "L'autonomia è cambiata",
+        "es": "La autonomía cambió",
+        "sv": "Räckvidden ändrades",
+        "no": "Rekkevidden endret seg",
+        "da": "Rækkevidden ændrede sig",
+        "pl": "Zasięg się zmienił",
+        "ru": "Запас хода изменился",
+        "ko": "주행 가능 거리가 바뀜"
       },
       "tokens": [
         {
@@ -418,7 +738,15 @@
             "en": "Range km",
             "nl": "Actieradius km",
             "de": "Reichweite km",
-            "fr": "Autonomie km"
+            "fr": "Autonomie km",
+            "it": "Autonomia km",
+            "es": "Autonomía km",
+            "sv": "Räckvidd km",
+            "no": "Rekkevidde km",
+            "da": "Rækkevidde km",
+            "pl": "Zasięg km",
+            "ru": "Запас хода км",
+            "ko": "주행 가능 거리 km"
           },
           "example": 280
         }
@@ -430,7 +758,15 @@
         "en": "The odometer changed",
         "nl": "De kilometerstand is veranderd",
         "de": "Der Kilometerstand hat sich geändert",
-        "fr": "Le kilométrage a changé"
+        "fr": "Le kilométrage a changé",
+        "it": "Il contachilometri è cambiato",
+        "es": "El cuentakilómetros cambió",
+        "sv": "Vägmätaren ändrades",
+        "no": "Kilometerstanden endret seg",
+        "da": "Kilometertælleren ændrede sig",
+        "pl": "Licznik kilometrów się zmienił",
+        "ru": "Одометр изменился",
+        "ko": "주행 거리계가 바뀜"
       },
       "tokens": [
         {
@@ -440,7 +776,15 @@
             "en": "Odometer km",
             "nl": "Kilometerstand km",
             "de": "Kilometerstand km",
-            "fr": "Kilométrage km"
+            "fr": "Kilométrage km",
+            "it": "Contachilometri km",
+            "es": "Cuentakilómetros km",
+            "sv": "Vägmätare km",
+            "no": "Kilometerstand km",
+            "da": "Kilometertæller km",
+            "pl": "Licznik kilometrów km",
+            "ru": "Одометр км",
+            "ko": "주행 거리계 km"
           },
           "example": 12345
         }
@@ -452,13 +796,29 @@
         "en": "The car arrived home",
         "nl": "De auto is thuisgekomen",
         "de": "Das Auto ist zu Hause angekommen",
-        "fr": "La voiture est arrivée à la maison"
+        "fr": "La voiture est arrivée à la maison",
+        "it": "L'auto è arrivata a casa",
+        "es": "El coche llegó a casa",
+        "sv": "Bilen kom hem",
+        "no": "Bilen kom hjem",
+        "da": "Bilen kom hjem",
+        "pl": "Samochód przyjechał do domu",
+        "ru": "Автомобиль прибыл домой",
+        "ko": "차량이 집에 도착함"
       },
       "hint": {
         "en": "Based on the car's last parked position, so it shows after the car has parked and reported.",
         "nl": "Op basis van de laatste parkeerplek, dus zichtbaar nadat de auto geparkeerd is en zich gemeld heeft.",
         "de": "Basiert auf der letzten Parkposition des Autos, wird also angezeigt, nachdem das Auto geparkt und gemeldet hat.",
-        "fr": "Basé sur la dernière position de stationnement de la voiture, donc affiché après que la voiture s'est garée et a envoyé son rapport."
+        "fr": "Basé sur la dernière position de stationnement de la voiture, donc affiché après que la voiture s'est garée et a envoyé son rapport.",
+        "it": "Basato sull'ultima posizione di parcheggio dell'auto, quindi appare dopo che l'auto ha parcheggiato e inviato il rapporto.",
+        "es": "Basado en la última posición de aparcamiento del coche, así que aparece después de que el coche haya aparcado e informado.",
+        "sv": "Baseras på bilens senaste parkeringsposition, så den visas efter att bilen har parkerat och rapporterat.",
+        "no": "Basert på bilens siste parkeringsposisjon, så den vises etter at bilen har parkert og rapportert.",
+        "da": "Baseret på bilens seneste parkeringsposition, så den vises, efter at bilen har parkeret og rapporteret.",
+        "pl": "Na podstawie ostatniej pozycji parkowania samochodu, więc pojawia się po tym, jak samochód zaparkował i wysłał raport.",
+        "ru": "На основе последнего места парковки автомобиля, поэтому появляется после того, как автомобиль припарковался и отправил отчёт.",
+        "ko": "차량의 마지막 주차 위치를 기준으로 하므로, 차량이 주차하고 보고한 후에 표시됩니다."
       }
     },
     {
@@ -467,13 +827,29 @@
         "en": "The car left home",
         "nl": "De auto is van huis vertrokken",
         "de": "Das Auto hat das Zuhause verlassen",
-        "fr": "La voiture a quitté la maison"
+        "fr": "La voiture a quitté la maison",
+        "it": "L'auto è uscita da casa",
+        "es": "El coche salió de casa",
+        "sv": "Bilen lämnade hemmet",
+        "no": "Bilen dro hjemmefra",
+        "da": "Bilen forlod hjemmet",
+        "pl": "Samochód wyjechał z domu",
+        "ru": "Автомобиль уехал из дома",
+        "ko": "차량이 집을 떠남"
       },
       "hint": {
         "en": "Based on the car's last reported position.",
         "nl": "Op basis van de laatst gemelde positie van de auto.",
         "de": "Basiert auf der zuletzt gemeldeten Position des Autos.",
-        "fr": "Basé sur la dernière position signalée de la voiture."
+        "fr": "Basé sur la dernière position signalée de la voiture.",
+        "it": "Basato sull'ultima posizione segnalata dall'auto.",
+        "es": "Basado en la última posición informada del coche.",
+        "sv": "Baseras på bilens senast rapporterade position.",
+        "no": "Basert på bilens sist rapporterte posisjon.",
+        "da": "Baseret på bilens senest rapporterede position.",
+        "pl": "Na podstawie ostatniej zgłoszonej pozycji samochodu.",
+        "ru": "На основе последнего сообщённого положения автомобиля.",
+        "ko": "차량이 마지막으로 보고한 위치를 기준으로 합니다."
       }
     },
     {
@@ -483,7 +859,15 @@
         "en": "Charging started",
         "nl": "Laden begonnen",
         "de": "Laden gestartet",
-        "fr": "Charge démarrée"
+        "fr": "Charge démarrée",
+        "it": "Ricarica avviata",
+        "es": "Carga iniciada",
+        "sv": "Laddning startade",
+        "no": "Lading startet",
+        "da": "Opladning startede",
+        "pl": "Ładowanie rozpoczęte",
+        "ru": "Зарядка началась",
+        "ko": "충전 시작됨"
       }
     },
     {
@@ -493,7 +877,15 @@
         "en": "Charging stopped",
         "nl": "Laden gestopt",
         "de": "Laden gestoppt",
-        "fr": "Charge arrêtée"
+        "fr": "Charge arrêtée",
+        "it": "Ricarica fermata",
+        "es": "Carga detenida",
+        "sv": "Laddning stoppades",
+        "no": "Lading stoppet",
+        "da": "Opladning stoppede",
+        "pl": "Ładowanie zatrzymane",
+        "ru": "Зарядка остановлена",
+        "ko": "충전 중지됨"
       }
     },
     {
@@ -502,7 +894,15 @@
         "en": "Pre-heat started",
         "nl": "Voorverwarmen begonnen",
         "de": "Vorklimatisierung gestartet",
-        "fr": "Préclimatisation démarrée"
+        "fr": "Préclimatisation démarrée",
+        "it": "Preclimatizzazione avviata",
+        "es": "Preclimatización iniciada",
+        "sv": "Förvärmning startade",
+        "no": "Forvarming startet",
+        "da": "Forvarmning startede",
+        "pl": "Klimatyzacja postojowa uruchomiona",
+        "ru": "Предпрогрев запущен",
+        "ko": "사전 공조 시작됨"
       }
     },
     {
@@ -511,7 +911,15 @@
         "en": "Pre-heat stopped",
         "nl": "Voorverwarmen gestopt",
         "de": "Vorklimatisierung gestoppt",
-        "fr": "Préclimatisation arrêtée"
+        "fr": "Préclimatisation arrêtée",
+        "it": "Preclimatizzazione fermata",
+        "es": "Preclimatización detenida",
+        "sv": "Förvärmning stoppades",
+        "no": "Forvarming stoppet",
+        "da": "Forvarmning stoppede",
+        "pl": "Klimatyzacja postojowa zatrzymana",
+        "ru": "Предпрогрев остановлен",
+        "ko": "사전 공조 중지됨"
       }
     },
     {
@@ -520,13 +928,29 @@
         "en": "The car was locked",
         "nl": "De auto is op slot gegaan",
         "de": "Das Auto wurde verriegelt",
-        "fr": "La voiture a été verrouillée"
+        "fr": "La voiture a été verrouillée",
+        "it": "L'auto è stata bloccata",
+        "es": "El coche se bloqueó",
+        "sv": "Bilen låstes",
+        "no": "Bilen ble låst",
+        "da": "Bilen blev låst",
+        "pl": "Samochód został zablokowany",
+        "ru": "Автомобиль заблокирован",
+        "ko": "차량이 잠김"
       },
       "hint": {
         "en": "From the car's last status report, so it shows after the car has reported (it is not woken up).",
         "nl": "Uit de laatste statusmelding van de auto, dus zichtbaar nadat de auto zich gemeld heeft (de auto wordt niet gewekt).",
         "de": "Aus der letzten Statusmeldung des Autos, wird also angezeigt, nachdem das Auto gemeldet hat (es wird nicht geweckt).",
-        "fr": "D'après le dernier rapport d'état de la voiture, donc affiché après que la voiture a envoyé son rapport (elle n'est pas réveillée)."
+        "fr": "D'après le dernier rapport d'état de la voiture, donc affiché après que la voiture a envoyé son rapport (elle n'est pas réveillée).",
+        "it": "Dall'ultimo rapporto di stato dell'auto, quindi appare dopo che l'auto ha inviato il rapporto (non viene svegliata).",
+        "es": "Del último informe de estado del coche, así que aparece después de que el coche haya informado (no se despierta).",
+        "sv": "Från bilens senaste statusrapport, så den visas efter att bilen har rapporterat (den väcks inte).",
+        "no": "Fra bilens siste statusrapport, så den vises etter at bilen har rapportert (den vekkes ikke).",
+        "da": "Fra bilens seneste statusrapport, så den vises, efter at bilen har rapporteret (den vækkes ikke).",
+        "pl": "Z ostatniego raportu stanu samochodu, więc pojawia się po tym, jak samochód wysłał raport (nie jest budzony).",
+        "ru": "Из последнего отчёта о состоянии автомобиля, поэтому появляется после того, как автомобиль отправил отчёт (он не будится).",
+        "ko": "차량의 마지막 상태 보고에서 가져오므로, 차량이 보고한 후에 표시됩니다(차량을 깨우지 않음)."
       }
     },
     {
@@ -535,13 +959,29 @@
         "en": "The car was unlocked",
         "nl": "De auto is van het slot gegaan",
         "de": "Das Auto wurde entriegelt",
-        "fr": "La voiture a été déverrouillée"
+        "fr": "La voiture a été déverrouillée",
+        "it": "L'auto è stata sbloccata",
+        "es": "El coche se desbloqueó",
+        "sv": "Bilen låstes upp",
+        "no": "Bilen ble låst opp",
+        "da": "Bilen blev låst op",
+        "pl": "Samochód został odblokowany",
+        "ru": "Автомобиль разблокирован",
+        "ko": "차량 잠금이 해제됨"
       },
       "hint": {
         "en": "From the car's last status report, so it shows after the car has reported (it is not woken up).",
         "nl": "Uit de laatste statusmelding van de auto, dus zichtbaar nadat de auto zich gemeld heeft (de auto wordt niet gewekt).",
         "de": "Aus der letzten Statusmeldung des Autos, wird also angezeigt, nachdem das Auto gemeldet hat (es wird nicht geweckt).",
-        "fr": "D'après le dernier rapport d'état de la voiture, donc affiché après que la voiture a envoyé son rapport (elle n'est pas réveillée)."
+        "fr": "D'après le dernier rapport d'état de la voiture, donc affiché après que la voiture a envoyé son rapport (elle n'est pas réveillée).",
+        "it": "Dall'ultimo rapporto di stato dell'auto, quindi appare dopo che l'auto ha inviato il rapporto (non viene svegliata).",
+        "es": "Del último informe de estado del coche, así que aparece después de que el coche haya informado (no se despierta).",
+        "sv": "Från bilens senaste statusrapport, så den visas efter att bilen har rapporterat (den väcks inte).",
+        "no": "Fra bilens siste statusrapport, så den vises etter at bilen har rapportert (den vekkes ikke).",
+        "da": "Fra bilens seneste statusrapport, så den vises, efter at bilen har rapporteret (den vækkes ikke).",
+        "pl": "Z ostatniego raportu stanu samochodu, więc pojawia się po tym, jak samochód wysłał raport (nie jest budzony).",
+        "ru": "Из последнего отчёта о состоянии автомобиля, поэтому появляется после того, как автомобиль отправил отчёт (он не будится).",
+        "ko": "차량의 마지막 상태 보고에서 가져오므로, 차량이 보고한 후에 표시됩니다(차량을 깨우지 않음)."
       }
     },
     {
@@ -550,7 +990,15 @@
         "en": "Open doors / windows changed",
         "nl": "Open portieren / ramen zijn veranderd",
         "de": "Offene Türen / Fenster geändert",
-        "fr": "Portes / vitres ouvertes modifiées"
+        "fr": "Portes / vitres ouvertes modifiées",
+        "it": "Porte / finestrini aperti cambiati",
+        "es": "Puertas / ventanillas abiertas cambiaron",
+        "sv": "Öppna dörrar / fönster ändrades",
+        "no": "Åpne dører / vinduer endret",
+        "da": "Åbne døre / vinduer ændret",
+        "pl": "Otwarte drzwi / szyby zmieniły się",
+        "ru": "Открытые двери / окна изменились",
+        "ko": "열린 문 / 창문이 바뀜"
       },
       "tokens": [
         {
@@ -560,7 +1008,15 @@
             "en": "Open doors / windows",
             "nl": "Open portieren / ramen",
             "de": "Offene Türen / Fenster",
-            "fr": "Portes / vitres ouvertes"
+            "fr": "Portes / vitres ouvertes",
+            "it": "Porte / finestrini aperti",
+            "es": "Puertas / ventanillas abiertas",
+            "sv": "Öppna dörrar / fönster",
+            "no": "Åpne dører / vinduer",
+            "da": "Åbne døre / vinduer",
+            "pl": "Otwarte drzwi / szyby",
+            "ru": "Открытые двери / окна",
+            "ko": "열린 문 / 창문"
           },
           "example": "driver window"
         }
@@ -573,13 +1029,29 @@
         "en": "The fuel level changed",
         "nl": "Het brandstofniveau is veranderd",
         "de": "Der Kraftstoffstand hat sich geändert",
-        "fr": "Le niveau de carburant a changé"
+        "fr": "Le niveau de carburant a changé",
+        "it": "Il livello di carburante è cambiato",
+        "es": "El nivel de combustible cambió",
+        "sv": "Bränslenivån ändrades",
+        "no": "Drivstoffnivået endret seg",
+        "da": "Brændstofniveauet ændrede sig",
+        "pl": "Poziom paliwa się zmienił",
+        "ru": "Уровень топлива изменился",
+        "ko": "연료량이 바뀜"
       },
       "hint": {
         "en": "Cars with a fuel tank (hybrid / petrol). From the car's last report, at every read.",
         "nl": "Auto's met een brandstoftank (hybride / benzine). Uit de laatste melding van de auto, bij elke uitlezing.",
         "de": "Autos mit Kraftstofftank (Hybrid / Benzin). Aus der letzten Meldung des Autos, bei jedem Auslesen.",
-        "fr": "Voitures avec réservoir de carburant (hybride / essence). D'après le dernier rapport de la voiture, à chaque lecture."
+        "fr": "Voitures avec réservoir de carburant (hybride / essence). D'après le dernier rapport de la voiture, à chaque lecture.",
+        "it": "Auto con serbatoio (ibride / benzina). Dall'ultimo rapporto dell'auto, a ogni lettura.",
+        "es": "Coches con depósito de combustible (híbridos / gasolina). Del último informe del coche, en cada lectura.",
+        "sv": "Bilar med bränsletank (hybrid / bensin). Från bilens senaste rapport, vid varje avläsning.",
+        "no": "Biler med drivstofftank (hybrid / bensin). Fra bilens siste rapport, ved hver avlesning.",
+        "da": "Biler med brændstoftank (hybrid / benzin). Fra bilens seneste rapport, ved hver aflæsning.",
+        "pl": "Samochody ze zbiornikiem paliwa (hybrydowe / benzynowe). Z ostatniego raportu samochodu, przy każdym odczycie.",
+        "ru": "Автомобили с топливным баком (гибрид / бензин). Из последнего отчёта автомобиля, при каждом чтении.",
+        "ko": "연료 탱크가 있는 차량(하이브리드 / 가솔린). 매 읽기 시 차량의 마지막 보고에서 가져옵니다."
       },
       "tokens": [
         {
@@ -589,7 +1061,15 @@
             "en": "Fuel %",
             "nl": "Brandstof %",
             "de": "Kraftstoff %",
-            "fr": "Carburant %"
+            "fr": "Carburant %",
+            "it": "Carburante %",
+            "es": "Combustible %",
+            "sv": "Bränsle %",
+            "no": "Drivstoff %",
+            "da": "Brændstof %",
+            "pl": "Paliwo %",
+            "ru": "Топливо %",
+            "ko": "연료 %"
           },
           "example": 45
         }
@@ -602,19 +1082,43 @@
         "en": "The fuel level dropped below",
         "nl": "Het brandstofniveau is gezakt onder",
         "de": "Der Kraftstoffstand fiel unter",
-        "fr": "Le niveau de carburant est passé sous"
+        "fr": "Le niveau de carburant est passé sous",
+        "it": "Il livello di carburante è sceso sotto",
+        "es": "El nivel de combustible bajó de",
+        "sv": "Bränslenivån sjönk under",
+        "no": "Drivstoffnivået falt under",
+        "da": "Brændstofniveauet faldt under",
+        "pl": "Poziom paliwa spadł poniżej",
+        "ru": "Уровень топлива упал ниже",
+        "ko": "연료량이 다음 아래로 떨어짐"
       },
       "titleFormatted": {
         "en": "The fuel level dropped below [[level]] %",
         "nl": "Het brandstofniveau is gezakt onder [[level]] %",
         "de": "Der Kraftstoffstand ist unter [[level]] % gefallen",
-        "fr": "Le niveau de carburant est passé sous [[level]] %"
+        "fr": "Le niveau de carburant est passé sous [[level]] %",
+        "it": "Il livello di carburante è sceso sotto [[level]] %",
+        "es": "El nivel de combustible bajó de [[level]] %",
+        "sv": "Bränslenivån sjönk under [[level]] %",
+        "no": "Drivstoffnivået falt under [[level]] %",
+        "da": "Brændstofniveauet faldt under [[level]] %",
+        "pl": "Poziom paliwa spadł poniżej [[level]] %",
+        "ru": "Уровень топлива упал ниже [[level]] %",
+        "ko": "연료량이 [[level]] % 아래로 떨어짐"
       },
       "hint": {
         "en": "Runs once when the fuel level goes from at or above this level to below it. Cars with a fuel tank (hybrid / petrol).",
         "nl": "Eén keer als het brandstofniveau van op of boven dit niveau naar eronder gaat. Auto's met een brandstoftank (hybride / benzine).",
         "de": "Startet einmal, wenn der Kraftstoffstand von diesem Stand oder darüber darunter fällt. Autos mit Kraftstofftank (Hybrid / Benzin).",
-        "fr": "Se déclenche une fois lorsque le niveau de carburant passe de ce niveau ou plus à moins. Voitures avec réservoir de carburant (hybride / essence)."
+        "fr": "Se déclenche une fois lorsque le niveau de carburant passe de ce niveau ou plus à moins. Voitures avec réservoir de carburant (hybride / essence).",
+        "it": "Si avvia una volta quando il livello di carburante passa da questo livello o sopra a sotto. Auto con serbatoio (ibride / benzina).",
+        "es": "Se ejecuta una vez cuando el nivel de combustible pasa de este nivel o más a menos. Coches con depósito de combustible (híbridos / gasolina).",
+        "sv": "Körs en gång när bränslenivån går från denna nivå eller högre till under. Bilar med bränsletank (hybrid / bensin).",
+        "no": "Kjører én gang når drivstoffnivået går fra dette nivået eller høyere til under. Biler med drivstofftank (hybrid / bensin).",
+        "da": "Kører én gang, når brændstofniveauet går fra dette niveau eller derover til under. Biler med brændstoftank (hybrid / benzin).",
+        "pl": "Uruchamia się raz, gdy poziom paliwa spadnie z tego poziomu lub wyższego poniżej niego. Samochody ze zbiornikiem paliwa (hybrydowe / benzynowe).",
+        "ru": "Срабатывает один раз, когда уровень топлива опускается с этого уровня или выше до более низкого. Автомобили с топливным баком (гибрид / бензин).",
+        "ko": "연료량이 이 수준 이상에서 그 아래로 내려가면 한 번 실행됩니다. 연료 탱크가 있는 차량(하이브리드 / 가솔린)."
       },
       "args": [
         {
@@ -627,13 +1131,29 @@
             "en": "20",
             "nl": "20",
             "de": "20",
-            "fr": "20"
+            "fr": "20",
+            "it": "20",
+            "es": "20",
+            "sv": "20",
+            "no": "20",
+            "da": "20",
+            "pl": "20",
+            "ru": "20",
+            "ko": "20"
           },
           "title": {
             "en": "Level",
             "nl": "Niveau",
             "de": "Stand",
-            "fr": "Niveau"
+            "fr": "Niveau",
+            "it": "Livello",
+            "es": "Nivel",
+            "sv": "Nivå",
+            "no": "Nivå",
+            "da": "Niveau",
+            "pl": "Poziom",
+            "ru": "Уровень",
+            "ko": "수준"
           }
         }
       ],
@@ -645,7 +1165,15 @@
             "en": "Fuel %",
             "nl": "Brandstof %",
             "de": "Kraftstoff %",
-            "fr": "Carburant %"
+            "fr": "Carburant %",
+            "it": "Carburante %",
+            "es": "Combustible %",
+            "sv": "Bränsle %",
+            "no": "Drivstoff %",
+            "da": "Brændstof %",
+            "pl": "Paliwo %",
+            "ru": "Топливо %",
+            "ko": "연료 %"
           },
           "example": 18
         }
@@ -658,13 +1186,29 @@
         "en": "The range on fuel changed",
         "nl": "De actieradius op brandstof is veranderd",
         "de": "Die Reichweite mit Kraftstoff hat sich geändert",
-        "fr": "L'autonomie en carburant a changé"
+        "fr": "L'autonomie en carburant a changé",
+        "it": "L'autonomia a carburante è cambiata",
+        "es": "La autonomía con combustible cambió",
+        "sv": "Räckvidden på bränsle ändrades",
+        "no": "Rekkevidden på drivstoff endret seg",
+        "da": "Rækkevidden på brændstof ændrede sig",
+        "pl": "Zasięg na paliwie się zmienił",
+        "ru": "Запас хода на топливе изменился",
+        "ko": "연료 주행 가능 거리가 바뀜"
       },
       "hint": {
         "en": "Cars with a fuel tank (hybrid / petrol). From the car's last report, at every read.",
         "nl": "Auto's met een brandstoftank (hybride / benzine). Uit de laatste melding van de auto, bij elke uitlezing.",
         "de": "Autos mit Kraftstofftank (Hybrid / Benzin). Aus der letzten Meldung des Autos, bei jedem Auslesen.",
-        "fr": "Voitures avec réservoir de carburant (hybride / essence). D'après le dernier rapport de la voiture, à chaque lecture."
+        "fr": "Voitures avec réservoir de carburant (hybride / essence). D'après le dernier rapport de la voiture, à chaque lecture.",
+        "it": "Auto con serbatoio (ibride / benzina). Dall'ultimo rapporto dell'auto, a ogni lettura.",
+        "es": "Coches con depósito de combustible (híbridos / gasolina). Del último informe del coche, en cada lectura.",
+        "sv": "Bilar med bränsletank (hybrid / bensin). Från bilens senaste rapport, vid varje avläsning.",
+        "no": "Biler med drivstofftank (hybrid / bensin). Fra bilens siste rapport, ved hver avlesning.",
+        "da": "Biler med brændstoftank (hybrid / benzin). Fra bilens seneste rapport, ved hver aflæsning.",
+        "pl": "Samochody ze zbiornikiem paliwa (hybrydowe / benzynowe). Z ostatniego raportu samochodu, przy każdym odczycie.",
+        "ru": "Автомобили с топливным баком (гибрид / бензин). Из последнего отчёта автомобиля, при каждом чтении.",
+        "ko": "연료 탱크가 있는 차량(하이브리드 / 가솔린). 매 읽기 시 차량의 마지막 보고에서 가져옵니다."
       },
       "tokens": [
         {
@@ -674,7 +1218,15 @@
             "en": "Range on fuel km",
             "nl": "Actieradius op brandstof km",
             "de": "Reichweite mit Kraftstoff km",
-            "fr": "Autonomie en carburant km"
+            "fr": "Autonomie en carburant km",
+            "it": "Autonomia a carburante km",
+            "es": "Autonomía con combustible km",
+            "sv": "Räckvidd på bränsle km",
+            "no": "Rekkevidde på drivstoff km",
+            "da": "Rækkevidde på brændstof km",
+            "pl": "Zasięg na paliwie km",
+            "ru": "Запас хода на топливе км",
+            "ko": "연료 주행 가능 거리 km"
           },
           "example": 380
         }
@@ -687,13 +1239,29 @@
         "en": "The number of warning lights changed",
         "nl": "Het aantal waarschuwingslampjes is veranderd",
         "de": "Die Anzahl der Warnleuchten hat sich geändert",
-        "fr": "Le nombre de voyants d'alerte a changé"
+        "fr": "Le nombre de voyants d'alerte a changé",
+        "it": "Il numero di spie di avviso è cambiato",
+        "es": "El número de testigos de aviso cambió",
+        "sv": "Antalet varningslampor ändrades",
+        "no": "Antall varsellamper endret seg",
+        "da": "Antallet af advarselslamper ændrede sig",
+        "pl": "Liczba kontrolek ostrzegawczych się zmieniła",
+        "ru": "Количество предупреждающих индикаторов изменилось",
+        "ko": "경고등 개수가 바뀜"
       },
       "hint": {
         "en": "How many warning lights the car reports (0 = none). Cars with a fuel tank (hybrid / petrol).",
         "nl": "Hoeveel waarschuwingslampjes de auto meldt (0 = geen). Auto's met een brandstoftank (hybride / benzine).",
         "de": "Wie viele Warnleuchten das Auto meldet (0 = keine). Autos mit Kraftstofftank (Hybrid / Benzin).",
-        "fr": "Nombre de voyants d'alerte signalés par la voiture (0 = aucun). Voitures avec réservoir de carburant (hybride / essence)."
+        "fr": "Nombre de voyants d'alerte signalés par la voiture (0 = aucun). Voitures avec réservoir de carburant (hybride / essence).",
+        "it": "Quante spie di avviso segnala l'auto (0 = nessuna). Auto con serbatoio (ibride / benzina).",
+        "es": "Cuántos testigos de aviso informa el coche (0 = ninguno). Coches con depósito de combustible (híbridos / gasolina).",
+        "sv": "Hur många varningslampor bilen rapporterar (0 = inga). Bilar med bränsletank (hybrid / bensin).",
+        "no": "Hvor mange varsellamper bilen rapporterer (0 = ingen). Biler med drivstofftank (hybrid / bensin).",
+        "da": "Hvor mange advarselslamper bilen rapporterer (0 = ingen). Biler med brændstoftank (hybrid / benzin).",
+        "pl": "Ile kontrolek ostrzegawczych zgłasza samochód (0 = żadnej). Samochody ze zbiornikiem paliwa (hybrydowe / benzynowe).",
+        "ru": "Сколько предупреждающих индикаторов сообщает автомобиль (0 = ни одного). Автомобили с топливным баком (гибрид / бензин).",
+        "ko": "차량이 보고하는 경고등 개수(0 = 없음). 연료 탱크가 있는 차량(하이브리드 / 가솔린)."
       },
       "tokens": [
         {
@@ -703,7 +1271,15 @@
             "en": "Warning lights",
             "nl": "Waarschuwingslampjes",
             "de": "Warnleuchten",
-            "fr": "Voyants d'alerte"
+            "fr": "Voyants d'alerte",
+            "it": "Spie di avviso",
+            "es": "Testigos de aviso",
+            "sv": "Varningslampor",
+            "no": "Varsellamper",
+            "da": "Advarselslamper",
+            "pl": "Kontrolki ostrzegawcze",
+            "ru": "Предупреждающие индикаторы",
+            "ko": "경고등"
           },
           "example": 1
         }
@@ -715,13 +1291,29 @@
         "en": "A trip ended",
         "nl": "Een rit is afgelopen",
         "de": "Eine Fahrt wurde beendet",
-        "fr": "Un trajet est terminé"
+        "fr": "Un trajet est terminé",
+        "it": "Un viaggio è terminato",
+        "es": "Un viaje ha terminado",
+        "sv": "En resa avslutades",
+        "no": "En tur ble avsluttet",
+        "da": "En tur sluttede",
+        "pl": "Podróż zakończona",
+        "ru": "Поездка завершена",
+        "ko": "주행이 끝남"
       },
       "hint": {
         "en": "Only when 'Trips in Flows' is on in the device settings. Runs once for each new trip Toyota has, shortly after the car has driven (it can take one or two reads). No route or position.",
         "nl": "Alleen als 'Ritten in Flows' aan staat in de apparaatinstellingen. Eén keer voor elke nieuwe rit bij Toyota, kort nadat de auto gereden heeft (dat kan één of twee uitlezingen duren). Zonder route of positie.",
         "de": "Nur wenn 'Fahrten in Flows' in den Geräteeinstellungen eingeschaltet ist. Startet einmal für jede neue Fahrt, die Toyota hat, kurz nachdem das Auto gefahren ist (es kann ein oder zwei Auslesungen dauern). Keine Route oder Position.",
-        "fr": "Seulement si « Trajets dans les Flows » est activé dans les paramètres de l'appareil. Se déclenche une fois pour chaque nouveau trajet connu de Toyota, peu après que la voiture a roulé (cela peut prendre une ou deux lectures). Ni itinéraire ni position."
+        "fr": "Seulement si « Trajets dans les Flows » est activé dans les paramètres de l'appareil. Se déclenche une fois pour chaque nouveau trajet connu de Toyota, peu après que la voiture a roulé (cela peut prendre une ou deux lectures). Ni itinéraire ni position.",
+        "it": "Solo se 'Viaggi nei Flow' è attivo nelle impostazioni del dispositivo. Si avvia una volta per ogni nuovo viaggio di Toyota, poco dopo che l'auto ha guidato (può richiedere una o due letture). Nessun percorso o posizione.",
+        "es": "Solo si 'Viajes en Flows' está activado en los ajustes del dispositivo. Se ejecuta una vez por cada viaje nuevo de Toyota, poco después de que el coche haya circulado (puede tardar una o dos lecturas). Sin ruta ni posición.",
+        "sv": "Bara när 'Resor i flöden' är på i enhetsinställningarna. Körs en gång för varje ny resa hos Toyota, strax efter att bilen har körts (det kan ta en eller två avläsningar). Ingen rutt eller position.",
+        "no": "Bare når 'Turer i flyter' er på i enhetsinnstillingene. Kjører én gang for hver nye tur hos Toyota, kort tid etter at bilen har kjørt (det kan ta en eller to avlesninger). Ingen rute eller posisjon.",
+        "da": "Kun når 'Ture i flows' er slået til i enhedsindstillingerne. Kører én gang for hver ny tur hos Toyota, kort efter at bilen har kørt (det kan tage en eller to aflæsninger). Ingen rute eller position.",
+        "pl": "Tylko gdy 'Podróże we Flow' jest włączone w ustawieniach urządzenia. Uruchamia się raz dla każdej nowej podróży w Toyocie, krótko po jeździe (może to zająć jeden lub dwa odczyty). Bez trasy ani pozycji.",
+        "ru": "Только если 'Поездки во Flow' включено в настройках устройства. Срабатывает один раз для каждой новой поездки в Toyota, вскоре после езды (это может занять одно или два чтения). Без маршрута и положения.",
+        "ko": "기기 설정에서 'Flow의 주행 기록'이 켜져 있을 때만. 차량이 주행한 직후 Toyota에 새 주행이 생길 때마다 한 번 실행됩니다(읽기가 한두 번 걸릴 수 있음). 경로나 위치는 없습니다."
       },
       "tokens": [
         {
@@ -731,7 +1323,15 @@
             "en": "Distance (km)",
             "nl": "Afstand (km)",
             "de": "Strecke (km)",
-            "fr": "Distance (km)"
+            "fr": "Distance (km)",
+            "it": "Distanza (km)",
+            "es": "Distancia (km)",
+            "sv": "Sträcka (km)",
+            "no": "Distanse (km)",
+            "da": "Afstand (km)",
+            "pl": "Dystans (km)",
+            "ru": "Расстояние (км)",
+            "ko": "거리 (km)"
           },
           "example": 15.2
         },
@@ -742,7 +1342,15 @@
             "en": "Duration (min)",
             "nl": "Duur (min)",
             "de": "Dauer (min)",
-            "fr": "Durée (min)"
+            "fr": "Durée (min)",
+            "it": "Durata (min)",
+            "es": "Duración (min)",
+            "sv": "Tid (min)",
+            "no": "Varighet (min)",
+            "da": "Varighed (min)",
+            "pl": "Czas trwania (min)",
+            "ru": "Длительность (мин)",
+            "ko": "시간(분)"
           },
           "example": 14
         },
@@ -753,7 +1361,15 @@
             "en": "Average speed (km/h)",
             "nl": "Gemiddelde snelheid (km/u)",
             "de": "Durchschnittsgeschwindigkeit (km/h)",
-            "fr": "Vitesse moyenne (km/h)"
+            "fr": "Vitesse moyenne (km/h)",
+            "it": "Velocità media (km/h)",
+            "es": "Velocidad media (km/h)",
+            "sv": "Medelhastighet (km/h)",
+            "no": "Gjennomsnittsfart (km/t)",
+            "da": "Gennemsnitsfart (km/t)",
+            "pl": "Średnia prędkość (km/h)",
+            "ru": "Средняя скорость (км/ч)",
+            "ko": "평균 속도 (km/h)"
           },
           "example": 65
         },
@@ -764,7 +1380,15 @@
             "en": "Top speed (km/h, 0 = not sent)",
             "nl": "Topsnelheid (km/u, 0 = niet doorgegeven)",
             "de": "Höchstgeschwindigkeit (km/h, 0 = nicht gesendet)",
-            "fr": "Vitesse maximale (km/h, 0 = non envoyée)"
+            "fr": "Vitesse maximale (km/h, 0 = non envoyée)",
+            "it": "Velocità massima (km/h, 0 = non inviata)",
+            "es": "Velocidad máxima (km/h, 0 = no enviada)",
+            "sv": "Topphastighet (km/h, 0 = skickades inte)",
+            "no": "Toppfart (km/t, 0 = ikke sendt)",
+            "da": "Topfart (km/t, 0 = ikke sendt)",
+            "pl": "Prędkość maksymalna (km/h, 0 = nie wysłano)",
+            "ru": "Максимальная скорость (км/ч, 0 = не отправлено)",
+            "ko": "최고 속도 (km/h, 0 = 전송 안 됨)"
           },
           "example": 110
         },
@@ -775,7 +1399,15 @@
             "en": "Fuel use (l/100 km, hybrids)",
             "nl": "Brandstofverbruik (l/100 km, hybrides)",
             "de": "Kraftstoffverbrauch (l/100 km, Hybride)",
-            "fr": "Consommation de carburant (l/100 km, hybrides)"
+            "fr": "Consommation de carburant (l/100 km, hybrides)",
+            "it": "Consumo di carburante (l/100 km, ibride)",
+            "es": "Consumo de combustible (l/100 km, híbridos)",
+            "sv": "Bränsleförbrukning (l/100 km, hybrider)",
+            "no": "Drivstofforbruk (l/100 km, hybrider)",
+            "da": "Brændstofforbrug (l/100 km, hybrider)",
+            "pl": "Zużycie paliwa (l/100 km, hybrydy)",
+            "ru": "Расход топлива (л/100 км, гибриды)",
+            "ko": "연료 소비 (l/100 km, 하이브리드)"
           },
           "example": 4.8
         },
@@ -786,7 +1418,15 @@
             "en": "Share on electricity (%)",
             "nl": "Aandeel elektrisch (%)",
             "de": "Elektrischer Anteil (%)",
-            "fr": "Part en électrique (%)"
+            "fr": "Part en électrique (%)",
+            "it": "Quota elettrica (%)",
+            "es": "Parte eléctrica (%)",
+            "sv": "Andel el (%)",
+            "no": "Andel strøm (%)",
+            "da": "Andel el (%)",
+            "pl": "Udział jazdy elektrycznej (%)",
+            "ru": "Доля на электричестве (%)",
+            "ko": "전기 주행 비율 (%)"
           },
           "example": 87
         },
@@ -797,7 +1437,15 @@
             "en": "Driving score",
             "nl": "Rijscore",
             "de": "Fahrbewertung",
-            "fr": "Score de conduite"
+            "fr": "Score de conduite",
+            "it": "Punteggio di guida",
+            "es": "Puntuación de conducción",
+            "sv": "Körpoäng",
+            "no": "Kjørepoeng",
+            "da": "Kørescore",
+            "pl": "Ocena jazdy",
+            "ru": "Оценка вождения",
+            "ko": "운전 점수"
           },
           "example": 65
         },
@@ -808,7 +1456,15 @@
             "en": "Started (HH:MM)",
             "nl": "Begonnen (UU:MM)",
             "de": "Gestartet (HH:MM)",
-            "fr": "Démarré (HH:MM)"
+            "fr": "Démarré (HH:MM)",
+            "it": "Iniziato (HH:MM)",
+            "es": "Iniciado (HH:MM)",
+            "sv": "Startad (HH:MM)",
+            "no": "Startet (TT:MM)",
+            "da": "Startede (TT:MM)",
+            "pl": "Rozpoczęto (GG:MM)",
+            "ru": "Начато (ЧЧ:ММ)",
+            "ko": "시작 시각 (HH:MM)"
           },
           "example": "08:05"
         },
@@ -819,7 +1475,15 @@
             "en": "Ended (HH:MM)",
             "nl": "Geëindigd (UU:MM)",
             "de": "Beendet (HH:MM)",
-            "fr": "Terminé (HH:MM)"
+            "fr": "Terminé (HH:MM)",
+            "it": "Terminato (HH:MM)",
+            "es": "Terminado (HH:MM)",
+            "sv": "Avslutad (HH:MM)",
+            "no": "Avsluttet (TT:MM)",
+            "da": "Sluttede (TT:MM)",
+            "pl": "Zakończono (GG:MM)",
+            "ru": "Завершено (ЧЧ:ММ)",
+            "ko": "종료 시각 (HH:MM)"
           },
           "example": "08:19"
         }
@@ -833,7 +1497,15 @@
         "en": "The car !{{is|is not}} at home",
         "nl": "De auto !{{is|is niet}} thuis",
         "de": "Das Auto !{{ist|ist nicht}} zu Hause",
-        "fr": "La voiture !{{est|n'est pas}} à la maison"
+        "fr": "La voiture !{{est|n'est pas}} à la maison",
+        "it": "L'auto !{{è|non è}} a casa",
+        "es": "El coche !{{está|no está}} en casa",
+        "sv": "Bilen !{{är|är inte}} hemma",
+        "no": "Bilen !{{er|er ikke}} hjemme",
+        "da": "Bilen !{{er|er ikke}} hjemme",
+        "pl": "Samochód !{{jest|nie jest}} w domu",
+        "ru": "Автомобиль !{{дома|не дома}}",
+        "ko": "차량이 !{{집에 있음|집에 없음}}"
       }
     },
     {
@@ -843,7 +1515,15 @@
         "en": "The car !{{is|is not}} charging",
         "nl": "De auto !{{is|is niet}} aan het laden",
         "de": "Das Auto !{{lädt|lädt nicht}}",
-        "fr": "La voiture !{{est|n'est pas}} en charge"
+        "fr": "La voiture !{{est|n'est pas}} en charge",
+        "it": "L'auto !{{è|non è}} in carica",
+        "es": "El coche !{{está|no está}} cargando",
+        "sv": "Bilen !{{laddar|laddar inte}}",
+        "no": "Bilen !{{lader|lader ikke}}",
+        "da": "Bilen !{{oplader|oplader ikke}}",
+        "pl": "Samochód !{{ładuje się|nie ładuje się}}",
+        "ru": "Автомобиль !{{заряжается|не заряжается}}",
+        "ko": "차량이 !{{충전 중임|충전 중이 아님}}"
       }
     },
     {
@@ -852,7 +1532,15 @@
         "en": "Pre-heat !{{is|is not}} running",
         "nl": "Voorverwarmen !{{staat|staat niet}} aan",
         "de": "Vorklimatisierung !{{läuft|läuft nicht}}",
-        "fr": "La préclimatisation !{{est|n'est pas}} en cours"
+        "fr": "La préclimatisation !{{est|n'est pas}} en cours",
+        "it": "La preclimatizzazione !{{è|non è}} attiva",
+        "es": "La preclimatización !{{está|no está}} activa",
+        "sv": "Förvärmningen !{{är|är inte}} igång",
+        "no": "Forvarmingen !{{er|er ikke}} i gang",
+        "da": "Forvarmningen !{{er|er ikke}} i gang",
+        "pl": "Klimatyzacja postojowa !{{działa|nie działa}}",
+        "ru": "Предпрогрев !{{работает|не работает}}",
+        "ko": "사전 공조가 !{{작동 중임|작동 중이 아님}}"
       }
     },
     {
@@ -861,13 +1549,29 @@
         "en": "The car !{{is|is not}} locked",
         "nl": "De auto !{{is|is niet}} op slot",
         "de": "Das Auto !{{ist|ist nicht}} verriegelt",
-        "fr": "La voiture !{{est|n'est pas}} verrouillée"
+        "fr": "La voiture !{{est|n'est pas}} verrouillée",
+        "it": "L'auto !{{è|non è}} bloccata",
+        "es": "El coche !{{está|no está}} bloqueado",
+        "sv": "Bilen !{{är|är inte}} låst",
+        "no": "Bilen !{{er|er ikke}} låst",
+        "da": "Bilen !{{er|er ikke}} låst",
+        "pl": "Samochód !{{jest|nie jest}} zablokowany",
+        "ru": "Автомобиль !{{заблокирован|не заблокирован}}",
+        "ko": "차량이 !{{잠김|잠기지 않음}}"
       },
       "hint": {
         "en": "From the car's last status report. A car that does not report its locks counts as not locked.",
         "nl": "Uit de laatste statusmelding van de auto. Een auto die zijn sloten niet meldt, telt als niet op slot.",
         "de": "Aus der letzten Statusmeldung des Autos. Ein Auto, das seine Schlösser nicht meldet, zählt als nicht verriegelt.",
-        "fr": "D'après le dernier rapport d'état de la voiture. Une voiture qui ne signale pas ses serrures compte comme non verrouillée."
+        "fr": "D'après le dernier rapport d'état de la voiture. Une voiture qui ne signale pas ses serrures compte comme non verrouillée.",
+        "it": "Dall'ultimo rapporto di stato dell'auto. Un'auto che non segnala le sue serrature conta come non bloccata.",
+        "es": "Del último informe de estado del coche. Un coche que no informa de sus cierres cuenta como no bloqueado.",
+        "sv": "Från bilens senaste statusrapport. En bil som inte rapporterar sina lås räknas som inte låst.",
+        "no": "Fra bilens siste statusrapport. En bil som ikke rapporterer låsene sine, teller som ikke låst.",
+        "da": "Fra bilens seneste statusrapport. En bil, der ikke rapporterer sine låse, tæller som ikke låst.",
+        "pl": "Z ostatniego raportu stanu samochodu. Samochód, który nie zgłasza swoich zamków, jest traktowany jako niezablokowany.",
+        "ru": "Из последнего отчёта о состоянии автомобиля. Автомобиль, который не сообщает о своих замках, считается незаблокированным.",
+        "ko": "차량의 마지막 상태 보고에서 가져옵니다. 잠금 상태를 보고하지 않는 차량은 잠기지 않은 것으로 간주합니다."
       }
     },
     {
@@ -876,19 +1580,43 @@
         "en": "The car's data !{{is|is not}} older than",
         "nl": "De gegevens van de auto !{{zijn|zijn niet}} ouder dan",
         "de": "Die Daten des Autos !{{sind|sind nicht}} älter als",
-        "fr": "Les données de la voiture !{{sont|ne sont pas}} plus anciennes que"
+        "fr": "Les données de la voiture !{{sont|ne sont pas}} plus anciennes que",
+        "it": "I dati dell'auto !{{sono|non sono}} più vecchi di",
+        "es": "Los datos del coche !{{son|no son}} más antiguos de",
+        "sv": "Bilens data !{{är|är inte}} äldre än",
+        "no": "Bilens data !{{er|er ikke}} eldre enn",
+        "da": "Bilens data !{{er|er ikke}} ældre end",
+        "pl": "Dane samochodu !{{są|nie są}} starsze niż",
+        "ru": "Данные автомобиля !{{старше|не старше}}",
+        "ko": "차량 데이터가 다음보다 !{{오래됨|오래되지 않음}}"
       },
       "titleFormatted": {
         "en": "The car's data !{{is|is not}} older than [[minutes]] minutes",
         "nl": "De gegevens van de auto !{{zijn|zijn niet}} ouder dan [[minutes]] minuten",
         "de": "Die Daten des Autos !{{sind|sind nicht}} älter als [[minutes]] Minuten",
-        "fr": "Les données de la voiture !{{sont|ne sont pas}} plus anciennes que [[minutes]] minutes"
+        "fr": "Les données de la voiture !{{sont|ne sont pas}} plus anciennes que [[minutes]] minutes",
+        "it": "I dati dell'auto !{{sono|non sono}} più vecchi di [[minutes]] minuti",
+        "es": "Los datos del coche !{{son|no son}} más antiguos de [[minutes]] minutos",
+        "sv": "Bilens data !{{är|är inte}} äldre än [[minutes]] minuter",
+        "no": "Bilens data !{{er|er ikke}} eldre enn [[minutes]] minutter",
+        "da": "Bilens data !{{er|er ikke}} ældre end [[minutes]] minutter",
+        "pl": "Dane samochodu !{{są|nie są}} starsze niż [[minutes]] min",
+        "ru": "Данные автомобиля !{{старше|не старше}} [[minutes]] мин",
+        "ko": "차량 데이터가 [[minutes]]분보다 !{{오래됨|오래되지 않음}}"
       },
       "hint": {
         "en": "Counts from 'Car last reported': when the car itself last sent its values to the Toyota cloud. Use it to skip a decision on old values, for example before starting to charge. No values yet counts as older.",
         "nl": "Telt vanaf 'Laatste melding van de auto': wanneer de auto zelf zijn waarden het laatst naar de Toyota-cloud stuurde. Handig om geen beslissing op oude waarden te nemen, bijvoorbeeld voor het starten met laden. Nog geen waarden telt als ouder.",
         "de": "Zählt ab 'Letzte Meldung des Autos': wann das Auto selbst zuletzt seine Werte an die Toyota-Cloud gesendet hat. Damit kannst du eine Entscheidung auf Basis alter Werte überspringen, zum Beispiel vor dem Start des Ladens. Noch keine Werte zählt als älter.",
-        "fr": "Compte à partir de « Dernier rapport de la voiture » : quand la voiture elle-même a envoyé ses valeurs au cloud Toyota pour la dernière fois. Utilisez-le pour éviter une décision basée sur d'anciennes valeurs, par exemple avant de démarrer la charge. Pas encore de valeurs compte comme plus ancien."
+        "fr": "Compte à partir de « Dernier rapport de la voiture » : quand la voiture elle-même a envoyé ses valeurs au cloud Toyota pour la dernière fois. Utilisez-le pour éviter une décision basée sur d'anciennes valeurs, par exemple avant de démarrer la charge. Pas encore de valeurs compte comme plus ancien.",
+        "it": "Conta da 'Ultimo rapporto dell'auto': quando l'auto stessa ha inviato per l'ultima volta i suoi valori al cloud Toyota. Usalo per evitare una decisione basata su valori vecchi, per esempio prima di avviare la ricarica. Nessun valore ancora conta come più vecchio.",
+        "es": "Cuenta desde 'Último informe del coche': cuándo el propio coche envió por última vez sus valores a la nube de Toyota. Úsalo para evitar una decisión basada en valores antiguos, por ejemplo antes de iniciar la carga. Sin valores todavía cuenta como más antiguo.",
+        "sv": "Räknas från 'Bilen rapporterade senast': när bilen själv senast skickade sina värden till Toyota-molnet. Använd det för att hoppa över ett beslut baserat på gamla värden, till exempel innan laddning startas. Inga värden än räknas som äldre.",
+        "no": "Telles fra 'Bilen rapporterte sist': når bilen selv sist sendte verdiene sine til Toyota-skyen. Bruk det for å hoppe over en beslutning basert på gamle verdier, for eksempel før lading startes. Ingen verdier ennå teller som eldre.",
+        "da": "Tæller fra 'Bilen rapporterede sidst': hvornår bilen selv sidst sendte sine værdier til Toyota-skyen. Brug det til at springe en beslutning baseret på gamle værdier over, for eksempel før opladning startes. Ingen værdier endnu tæller som ældre.",
+        "pl": "Liczone od 'Ostatni raport samochodu': kiedy samochód sam ostatnio wysłał swoje wartości do chmury Toyoty. Użyj tego, aby pominąć decyzję opartą na starych wartościach, na przykład przed rozpoczęciem ładowania. Brak wartości liczy się jako starsze.",
+        "ru": "Считается от 'Последний отчёт автомобиля': когда автомобиль сам последний раз отправил свои значения в облако Toyota. Используйте это, чтобы пропустить решение на основе старых значений, например перед началом зарядки. Отсутствие значений считается более старым.",
+        "ko": "'차량 마지막 보고'부터 계산합니다. 즉 차량 자체가 Toyota 클라우드에 값을 마지막으로 보낸 시점입니다. 충전을 시작하기 전처럼, 오래된 값에 기반한 결정을 건너뛰는 데 사용하세요. 아직 값이 없으면 더 오래된 것으로 간주합니다."
       },
       "args": [
         {
@@ -901,13 +1629,29 @@
             "en": "30",
             "nl": "30",
             "de": "30",
-            "fr": "30"
+            "fr": "30",
+            "it": "30",
+            "es": "30",
+            "sv": "30",
+            "no": "30",
+            "da": "30",
+            "pl": "30",
+            "ru": "30",
+            "ko": "30"
           },
           "title": {
             "en": "Minutes",
             "nl": "Minuten",
             "de": "Minuten",
-            "fr": "Minutes"
+            "fr": "Minutes",
+            "it": "Minuti",
+            "es": "Minutos",
+            "sv": "Minuter",
+            "no": "Minutter",
+            "da": "Minutter",
+            "pl": "Minuty",
+            "ru": "Минуты",
+            "ko": "분"
           }
         }
       ]
@@ -919,19 +1663,43 @@
         "en": "The battery !{{is|is not}} below",
         "nl": "De batterij !{{is|is niet}} lager dan",
         "de": "Der Akku !{{ist|ist nicht}} unter",
-        "fr": "La batterie !{{est|n'est pas}} en dessous de"
+        "fr": "La batterie !{{est|n'est pas}} en dessous de",
+        "it": "La batteria !{{è|non è}} sotto",
+        "es": "La batería !{{está|no está}} por debajo de",
+        "sv": "Batteriet !{{är|är inte}} under",
+        "no": "Batteriet !{{er|er ikke}} under",
+        "da": "Batteriet !{{er|er ikke}} under",
+        "pl": "Bateria !{{jest|nie jest}} poniżej",
+        "ru": "Заряд !{{ниже|не ниже}}",
+        "ko": "배터리가 다음 값 !{{미만임|미만이 아님}}"
       },
       "titleFormatted": {
         "en": "The battery !{{is|is not}} below [[percent]] %",
         "nl": "De batterij !{{is|is niet}} lager dan [[percent]] %",
         "de": "Der Akku !{{ist|ist nicht}} unter [[percent]] %",
-        "fr": "La batterie !{{est|n'est pas}} en dessous de [[percent]] %"
+        "fr": "La batterie !{{est|n'est pas}} en dessous de [[percent]] %",
+        "it": "La batteria !{{è|non è}} sotto [[percent]] %",
+        "es": "La batería !{{está|no está}} por debajo de [[percent]] %",
+        "sv": "Batteriet !{{är|är inte}} under [[percent]] %",
+        "no": "Batteriet !{{er|er ikke}} under [[percent]] %",
+        "da": "Batteriet !{{er|er ikke}} under [[percent]] %",
+        "pl": "Bateria !{{jest|nie jest}} poniżej [[percent]] %",
+        "ru": "Заряд !{{ниже|не ниже}} [[percent]] %",
+        "ko": "배터리가 [[percent]] % !{{미만임|미만이 아님}}"
       },
       "hint": {
         "en": "Uses the value from the car's last report, so it never wakes the car. Add 'The car's data is not older than' to be sure the value is recent. When there is no value yet, the Flow stops with a message.",
         "nl": "Gebruikt de waarde uit de laatste melding van de auto, dus de auto wordt nooit gewekt. Voeg 'De gegevens van de auto zijn niet ouder dan' toe om zeker te zijn van een recente waarde. Is er nog geen waarde, dan stopt de Flow met een melding.",
         "de": "Verwendet den Wert aus der letzten Meldung des Autos, weckt das Auto also nie. Füge 'Die Daten des Autos sind nicht älter als' hinzu, um sicherzugehen, dass der Wert aktuell ist. Gibt es noch keinen Wert, stoppt der Flow mit einer Meldung.",
-        "fr": "Utilise la valeur du dernier rapport de la voiture, donc ne réveille jamais la voiture. Ajoutez « Les données de la voiture ne sont pas plus anciennes que » pour être sûr que la valeur est récente. S'il n'y a pas encore de valeur, le Flow s'arrête avec un message."
+        "fr": "Utilise la valeur du dernier rapport de la voiture, donc ne réveille jamais la voiture. Ajoutez « Les données de la voiture ne sont pas plus anciennes que » pour être sûr que la valeur est récente. S'il n'y a pas encore de valeur, le Flow s'arrête avec un message.",
+        "it": "Usa il valore dell'ultimo rapporto dell'auto, quindi non sveglia mai l'auto. Aggiungi 'I dati dell'auto non sono più vecchi di' per essere sicuro che il valore sia recente. Se non c'è ancora un valore, il Flow si ferma con un messaggio.",
+        "es": "Usa el valor del último informe del coche, así que nunca despierta el coche. Añade 'Los datos del coche no son más antiguos de' para asegurarte de que el valor es reciente. Si aún no hay valor, el Flow se detiene con un mensaje.",
+        "sv": "Använder värdet från bilens senaste rapport, så den väcker aldrig bilen. Lägg till 'Bilens data är inte äldre än' för att vara säker på att värdet är färskt. Finns det inget värde än stoppar flödet med ett meddelande.",
+        "no": "Bruker verdien fra bilens siste rapport, så den vekker aldri bilen. Legg til 'Bilens data er ikke eldre enn' for å være sikker på at verdien er fersk. Hvis det ikke finnes noen verdi ennå, stopper flyten med en melding.",
+        "da": "Bruger værdien fra bilens seneste rapport, så den vækker aldrig bilen. Tilføj 'Bilens data er ikke ældre end' for at være sikker på, at værdien er frisk. Hvis der ikke er nogen værdi endnu, stopper flowet med en besked.",
+        "pl": "Używa wartości z ostatniego raportu samochodu, więc nigdy go nie budzi. Dodaj 'Dane samochodu nie są starsze niż', aby mieć pewność, że wartość jest aktualna. Jeśli nie ma jeszcze wartości, Flow zatrzymuje się z komunikatem.",
+        "ru": "Использует значение из последнего отчёта автомобиля, поэтому никогда его не будит. Добавьте 'Данные автомобиля не старше', чтобы быть уверенным, что значение свежее. Если значения ещё нет, Flow останавливается с сообщением.",
+        "ko": "차량의 마지막 보고 값을 사용하므로 차량을 절대 깨우지 않습니다. 값이 최신인지 확인하려면 '차량 데이터가 다음보다 오래되지 않음'을 추가하세요. 아직 값이 없으면 Flow가 메시지와 함께 중지됩니다."
       },
       "args": [
         {
@@ -944,13 +1712,29 @@
             "en": "20",
             "nl": "20",
             "de": "20",
-            "fr": "20"
+            "fr": "20",
+            "it": "20",
+            "es": "20",
+            "sv": "20",
+            "no": "20",
+            "da": "20",
+            "pl": "20",
+            "ru": "20",
+            "ko": "20"
           },
           "title": {
             "en": "Battery %",
             "nl": "Batterij %",
             "de": "Akku %",
-            "fr": "Batterie %"
+            "fr": "Batterie %",
+            "it": "Batteria %",
+            "es": "Batería %",
+            "sv": "Batteri %",
+            "no": "Batteri %",
+            "da": "Batteri %",
+            "pl": "Bateria %",
+            "ru": "Заряд %",
+            "ko": "배터리 %"
           }
         }
       ]
@@ -962,19 +1746,43 @@
         "en": "The range !{{is|is not}} below",
         "nl": "De actieradius !{{is|is niet}} lager dan",
         "de": "Die Reichweite !{{ist|ist nicht}} unter",
-        "fr": "L'autonomie !{{est|n'est pas}} en dessous de"
+        "fr": "L'autonomie !{{est|n'est pas}} en dessous de",
+        "it": "L'autonomia !{{è|non è}} sotto",
+        "es": "La autonomía !{{está|no está}} por debajo de",
+        "sv": "Räckvidden !{{är|är inte}} under",
+        "no": "Rekkevidden !{{er|er ikke}} under",
+        "da": "Rækkevidden !{{er|er ikke}} under",
+        "pl": "Zasięg !{{jest|nie jest}} poniżej",
+        "ru": "Запас хода !{{ниже|не ниже}}",
+        "ko": "주행 가능 거리가 다음 값 !{{미만임|미만이 아님}}"
       },
       "titleFormatted": {
         "en": "The range !{{is|is not}} below [[km]] km",
         "nl": "De actieradius !{{is|is niet}} lager dan [[km]] km",
         "de": "Die Reichweite !{{ist|ist nicht}} unter [[km]] km",
-        "fr": "L'autonomie !{{est|n'est pas}} en dessous de [[km]] km"
+        "fr": "L'autonomie !{{est|n'est pas}} en dessous de [[km]] km",
+        "it": "L'autonomia !{{è|non è}} sotto [[km]] km",
+        "es": "La autonomía !{{está|no está}} por debajo de [[km]] km",
+        "sv": "Räckvidden !{{är|är inte}} under [[km]] km",
+        "no": "Rekkevidden !{{er|er ikke}} under [[km]] km",
+        "da": "Rækkevidden !{{er|er ikke}} under [[km]] km",
+        "pl": "Zasięg !{{jest|nie jest}} poniżej [[km]] km",
+        "ru": "Запас хода !{{ниже|не ниже}} [[km]] км",
+        "ko": "주행 가능 거리가 [[km]] km !{{미만임|미만이 아님}}"
       },
       "hint": {
         "en": "Uses the value from the car's last report, so it never wakes the car. Add 'The car's data is not older than' to be sure the value is recent. When there is no value yet, the Flow stops with a message.",
         "nl": "Gebruikt de waarde uit de laatste melding van de auto, dus de auto wordt nooit gewekt. Voeg 'De gegevens van de auto zijn niet ouder dan' toe om zeker te zijn van een recente waarde. Is er nog geen waarde, dan stopt de Flow met een melding.",
         "de": "Verwendet den Wert aus der letzten Meldung des Autos, weckt das Auto also nie. Füge 'Die Daten des Autos sind nicht älter als' hinzu, um sicherzugehen, dass der Wert aktuell ist. Gibt es noch keinen Wert, stoppt der Flow mit einer Meldung.",
-        "fr": "Utilise la valeur du dernier rapport de la voiture, donc ne réveille jamais la voiture. Ajoutez « Les données de la voiture ne sont pas plus anciennes que » pour être sûr que la valeur est récente. S'il n'y a pas encore de valeur, le Flow s'arrête avec un message."
+        "fr": "Utilise la valeur du dernier rapport de la voiture, donc ne réveille jamais la voiture. Ajoutez « Les données de la voiture ne sont pas plus anciennes que » pour être sûr que la valeur est récente. S'il n'y a pas encore de valeur, le Flow s'arrête avec un message.",
+        "it": "Usa il valore dell'ultimo rapporto dell'auto, quindi non sveglia mai l'auto. Aggiungi 'I dati dell'auto non sono più vecchi di' per essere sicuro che il valore sia recente. Se non c'è ancora un valore, il Flow si ferma con un messaggio.",
+        "es": "Usa el valor del último informe del coche, así que nunca despierta el coche. Añade 'Los datos del coche no son más antiguos de' para asegurarte de que el valor es reciente. Si aún no hay valor, el Flow se detiene con un mensaje.",
+        "sv": "Använder värdet från bilens senaste rapport, så den väcker aldrig bilen. Lägg till 'Bilens data är inte äldre än' för att vara säker på att värdet är färskt. Finns det inget värde än stoppar flödet med ett meddelande.",
+        "no": "Bruker verdien fra bilens siste rapport, så den vekker aldri bilen. Legg til 'Bilens data er ikke eldre enn' for å være sikker på at verdien er fersk. Hvis det ikke finnes noen verdi ennå, stopper flyten med en melding.",
+        "da": "Bruger værdien fra bilens seneste rapport, så den vækker aldrig bilen. Tilføj 'Bilens data er ikke ældre end' for at være sikker på, at værdien er frisk. Hvis der ikke er nogen værdi endnu, stopper flowet med en besked.",
+        "pl": "Używa wartości z ostatniego raportu samochodu, więc nigdy go nie budzi. Dodaj 'Dane samochodu nie są starsze niż', aby mieć pewność, że wartość jest aktualna. Jeśli nie ma jeszcze wartości, Flow zatrzymuje się z komunikatem.",
+        "ru": "Использует значение из последнего отчёта автомобиля, поэтому никогда его не будит. Добавьте 'Данные автомобиля не старше', чтобы быть уверенным, что значение свежее. Если значения ещё нет, Flow останавливается с сообщением.",
+        "ko": "차량의 마지막 보고 값을 사용하므로 차량을 절대 깨우지 않습니다. 값이 최신인지 확인하려면 '차량 데이터가 다음보다 오래되지 않음'을 추가하세요. 아직 값이 없으면 Flow가 메시지와 함께 중지됩니다."
       },
       "args": [
         {
@@ -987,13 +1795,29 @@
             "en": "100",
             "nl": "100",
             "de": "100",
-            "fr": "100"
+            "fr": "100",
+            "it": "100",
+            "es": "100",
+            "sv": "100",
+            "no": "100",
+            "da": "100",
+            "pl": "100",
+            "ru": "100",
+            "ko": "100"
           },
           "title": {
             "en": "Range km",
             "nl": "Actieradius km",
             "de": "Reichweite km",
-            "fr": "Autonomie km"
+            "fr": "Autonomie km",
+            "it": "Autonomia km",
+            "es": "Autonomía km",
+            "sv": "Räckvidd km",
+            "no": "Rekkevidde km",
+            "da": "Rækkevidde km",
+            "pl": "Zasięg km",
+            "ru": "Запас хода км",
+            "ko": "주행 가능 거리 km"
           }
         }
       ]
@@ -1005,19 +1829,43 @@
         "en": "The fuel level !{{is|is not}} below",
         "nl": "Het brandstofniveau !{{is|is niet}} lager dan",
         "de": "Der Kraftstoffstand !{{ist|ist nicht}} unter",
-        "fr": "Le niveau de carburant !{{est|n'est pas}} en dessous de"
+        "fr": "Le niveau de carburant !{{est|n'est pas}} en dessous de",
+        "it": "Il livello di carburante !{{è|non è}} sotto",
+        "es": "El nivel de combustible !{{está|no está}} por debajo de",
+        "sv": "Bränslenivån !{{är|är inte}} under",
+        "no": "Drivstoffnivået !{{er|er ikke}} under",
+        "da": "Brændstofniveauet !{{er|er ikke}} under",
+        "pl": "Poziom paliwa !{{jest|nie jest}} poniżej",
+        "ru": "Уровень топлива !{{ниже|не ниже}}",
+        "ko": "연료량이 다음 값 !{{미만임|미만이 아님}}"
       },
       "titleFormatted": {
         "en": "The fuel level !{{is|is not}} below [[percent]] %",
         "nl": "Het brandstofniveau !{{is|is niet}} lager dan [[percent]] %",
         "de": "Der Kraftstoffstand !{{ist|ist nicht}} unter [[percent]] %",
-        "fr": "Le niveau de carburant !{{est|n'est pas}} en dessous de [[percent]] %"
+        "fr": "Le niveau de carburant !{{est|n'est pas}} en dessous de [[percent]] %",
+        "it": "Il livello di carburante !{{è|non è}} sotto [[percent]] %",
+        "es": "El nivel de combustible !{{está|no está}} por debajo de [[percent]] %",
+        "sv": "Bränslenivån !{{är|är inte}} under [[percent]] %",
+        "no": "Drivstoffnivået !{{er|er ikke}} under [[percent]] %",
+        "da": "Brændstofniveauet !{{er|er ikke}} under [[percent]] %",
+        "pl": "Poziom paliwa !{{jest|nie jest}} poniżej [[percent]] %",
+        "ru": "Уровень топлива !{{ниже|не ниже}} [[percent]] %",
+        "ko": "연료량이 [[percent]] % !{{미만임|미만이 아님}}"
       },
       "hint": {
         "en": "Uses the value from the car's last report, so it never wakes the car. Add 'The car's data is not older than' to be sure the value is recent. When there is no value yet, the Flow stops with a message.",
         "nl": "Gebruikt de waarde uit de laatste melding van de auto, dus de auto wordt nooit gewekt. Voeg 'De gegevens van de auto zijn niet ouder dan' toe om zeker te zijn van een recente waarde. Is er nog geen waarde, dan stopt de Flow met een melding.",
         "de": "Verwendet den Wert aus der letzten Meldung des Autos, weckt das Auto also nie. Füge 'Die Daten des Autos sind nicht älter als' hinzu, um sicherzugehen, dass der Wert aktuell ist. Gibt es noch keinen Wert, stoppt der Flow mit einer Meldung.",
-        "fr": "Utilise la valeur du dernier rapport de la voiture, donc ne réveille jamais la voiture. Ajoutez « Les données de la voiture ne sont pas plus anciennes que » pour être sûr que la valeur est récente. S'il n'y a pas encore de valeur, le Flow s'arrête avec un message."
+        "fr": "Utilise la valeur du dernier rapport de la voiture, donc ne réveille jamais la voiture. Ajoutez « Les données de la voiture ne sont pas plus anciennes que » pour être sûr que la valeur est récente. S'il n'y a pas encore de valeur, le Flow s'arrête avec un message.",
+        "it": "Usa il valore dell'ultimo rapporto dell'auto, quindi non sveglia mai l'auto. Aggiungi 'I dati dell'auto non sono più vecchi di' per essere sicuro che il valore sia recente. Se non c'è ancora un valore, il Flow si ferma con un messaggio.",
+        "es": "Usa el valor del último informe del coche, así que nunca despierta el coche. Añade 'Los datos del coche no son más antiguos de' para asegurarte de que el valor es reciente. Si aún no hay valor, el Flow se detiene con un mensaje.",
+        "sv": "Använder värdet från bilens senaste rapport, så den väcker aldrig bilen. Lägg till 'Bilens data är inte äldre än' för att vara säker på att värdet är färskt. Finns det inget värde än stoppar flödet med ett meddelande.",
+        "no": "Bruker verdien fra bilens siste rapport, så den vekker aldri bilen. Legg til 'Bilens data er ikke eldre enn' for å være sikker på at verdien er fersk. Hvis det ikke finnes noen verdi ennå, stopper flyten med en melding.",
+        "da": "Bruger værdien fra bilens seneste rapport, så den vækker aldrig bilen. Tilføj 'Bilens data er ikke ældre end' for at være sikker på, at værdien er frisk. Hvis der ikke er nogen værdi endnu, stopper flowet med en besked.",
+        "pl": "Używa wartości z ostatniego raportu samochodu, więc nigdy go nie budzi. Dodaj 'Dane samochodu nie są starsze niż', aby mieć pewność, że wartość jest aktualna. Jeśli nie ma jeszcze wartości, Flow zatrzymuje się z komunikatem.",
+        "ru": "Использует значение из последнего отчёта автомобиля, поэтому никогда его не будит. Добавьте 'Данные автомобиля не старше', чтобы быть уверенным, что значение свежее. Если значения ещё нет, Flow останавливается с сообщением.",
+        "ko": "차량의 마지막 보고 값을 사용하므로 차량을 절대 깨우지 않습니다. 값이 최신인지 확인하려면 '차량 데이터가 다음보다 오래되지 않음'을 추가하세요. 아직 값이 없으면 Flow가 메시지와 함께 중지됩니다."
       },
       "args": [
         {
@@ -1030,13 +1878,29 @@
             "en": "20",
             "nl": "20",
             "de": "20",
-            "fr": "20"
+            "fr": "20",
+            "it": "20",
+            "es": "20",
+            "sv": "20",
+            "no": "20",
+            "da": "20",
+            "pl": "20",
+            "ru": "20",
+            "ko": "20"
           },
           "title": {
             "en": "Fuel %",
             "nl": "Brandstof %",
             "de": "Kraftstoff %",
-            "fr": "Carburant %"
+            "fr": "Carburant %",
+            "it": "Carburante %",
+            "es": "Combustible %",
+            "sv": "Bränsle %",
+            "no": "Drivstoff %",
+            "da": "Brændstof %",
+            "pl": "Paliwo %",
+            "ru": "Топливо %",
+            "ko": "연료 %"
           }
         }
       ]
@@ -1048,19 +1912,43 @@
         "en": "The range on fuel !{{is|is not}} below",
         "nl": "De actieradius op brandstof !{{is|is niet}} lager dan",
         "de": "Die Reichweite mit Kraftstoff !{{ist|ist nicht}} unter",
-        "fr": "L'autonomie en carburant !{{est|n'est pas}} en dessous de"
+        "fr": "L'autonomie en carburant !{{est|n'est pas}} en dessous de",
+        "it": "L'autonomia a carburante !{{è|non è}} sotto",
+        "es": "La autonomía con combustible !{{está|no está}} por debajo de",
+        "sv": "Räckvidden på bränsle !{{är|är inte}} under",
+        "no": "Rekkevidden på drivstoff !{{er|er ikke}} under",
+        "da": "Rækkevidden på brændstof !{{er|er ikke}} under",
+        "pl": "Zasięg na paliwie !{{jest|nie jest}} poniżej",
+        "ru": "Запас хода на топливе !{{ниже|не ниже}}",
+        "ko": "연료 주행 가능 거리가 다음 값 !{{미만임|미만이 아님}}"
       },
       "titleFormatted": {
         "en": "The range on fuel !{{is|is not}} below [[km]] km",
         "nl": "De actieradius op brandstof !{{is|is niet}} lager dan [[km]] km",
         "de": "Die Reichweite mit Kraftstoff !{{ist|ist nicht}} unter [[km]] km",
-        "fr": "L'autonomie en carburant !{{est|n'est pas}} en dessous de [[km]] km"
+        "fr": "L'autonomie en carburant !{{est|n'est pas}} en dessous de [[km]] km",
+        "it": "L'autonomia a carburante !{{è|non è}} sotto [[km]] km",
+        "es": "La autonomía con combustible !{{está|no está}} por debajo de [[km]] km",
+        "sv": "Räckvidden på bränsle !{{är|är inte}} under [[km]] km",
+        "no": "Rekkevidden på drivstoff !{{er|er ikke}} under [[km]] km",
+        "da": "Rækkevidden på brændstof !{{er|er ikke}} under [[km]] km",
+        "pl": "Zasięg na paliwie !{{jest|nie jest}} poniżej [[km]] km",
+        "ru": "Запас хода на топливе !{{ниже|не ниже}} [[km]] км",
+        "ko": "연료 주행 가능 거리가 [[km]] km !{{미만임|미만이 아님}}"
       },
       "hint": {
         "en": "Uses the value from the car's last report, so it never wakes the car. Add 'The car's data is not older than' to be sure the value is recent. When there is no value yet, the Flow stops with a message.",
         "nl": "Gebruikt de waarde uit de laatste melding van de auto, dus de auto wordt nooit gewekt. Voeg 'De gegevens van de auto zijn niet ouder dan' toe om zeker te zijn van een recente waarde. Is er nog geen waarde, dan stopt de Flow met een melding.",
         "de": "Verwendet den Wert aus der letzten Meldung des Autos, weckt das Auto also nie. Füge 'Die Daten des Autos sind nicht älter als' hinzu, um sicherzugehen, dass der Wert aktuell ist. Gibt es noch keinen Wert, stoppt der Flow mit einer Meldung.",
-        "fr": "Utilise la valeur du dernier rapport de la voiture, donc ne réveille jamais la voiture. Ajoutez « Les données de la voiture ne sont pas plus anciennes que » pour être sûr que la valeur est récente. S'il n'y a pas encore de valeur, le Flow s'arrête avec un message."
+        "fr": "Utilise la valeur du dernier rapport de la voiture, donc ne réveille jamais la voiture. Ajoutez « Les données de la voiture ne sont pas plus anciennes que » pour être sûr que la valeur est récente. S'il n'y a pas encore de valeur, le Flow s'arrête avec un message.",
+        "it": "Usa il valore dell'ultimo rapporto dell'auto, quindi non sveglia mai l'auto. Aggiungi 'I dati dell'auto non sono più vecchi di' per essere sicuro che il valore sia recente. Se non c'è ancora un valore, il Flow si ferma con un messaggio.",
+        "es": "Usa el valor del último informe del coche, así que nunca despierta el coche. Añade 'Los datos del coche no son más antiguos de' para asegurarte de que el valor es reciente. Si aún no hay valor, el Flow se detiene con un mensaje.",
+        "sv": "Använder värdet från bilens senaste rapport, så den väcker aldrig bilen. Lägg till 'Bilens data är inte äldre än' för att vara säker på att värdet är färskt. Finns det inget värde än stoppar flödet med ett meddelande.",
+        "no": "Bruker verdien fra bilens siste rapport, så den vekker aldri bilen. Legg til 'Bilens data er ikke eldre enn' for å være sikker på at verdien er fersk. Hvis det ikke finnes noen verdi ennå, stopper flyten med en melding.",
+        "da": "Bruger værdien fra bilens seneste rapport, så den vækker aldrig bilen. Tilføj 'Bilens data er ikke ældre end' for at være sikker på, at værdien er frisk. Hvis der ikke er nogen værdi endnu, stopper flowet med en besked.",
+        "pl": "Używa wartości z ostatniego raportu samochodu, więc nigdy go nie budzi. Dodaj 'Dane samochodu nie są starsze niż', aby mieć pewność, że wartość jest aktualna. Jeśli nie ma jeszcze wartości, Flow zatrzymuje się z komunikatem.",
+        "ru": "Использует значение из последнего отчёта автомобиля, поэтому никогда его не будит. Добавьте 'Данные автомобиля не старше', чтобы быть уверенным, что значение свежее. Если значения ещё нет, Flow останавливается с сообщением.",
+        "ko": "차량의 마지막 보고 값을 사용하므로 차량을 절대 깨우지 않습니다. 값이 최신인지 확인하려면 '차량 데이터가 다음보다 오래되지 않음'을 추가하세요. 아직 값이 없으면 Flow가 메시지와 함께 중지됩니다."
       },
       "args": [
         {
@@ -1073,13 +1961,29 @@
             "en": "100",
             "nl": "100",
             "de": "100",
-            "fr": "100"
+            "fr": "100",
+            "it": "100",
+            "es": "100",
+            "sv": "100",
+            "no": "100",
+            "da": "100",
+            "pl": "100",
+            "ru": "100",
+            "ko": "100"
           },
           "title": {
             "en": "Range on fuel km",
             "nl": "Actieradius op brandstof km",
             "de": "Reichweite mit Kraftstoff km",
-            "fr": "Autonomie en carburant km"
+            "fr": "Autonomie en carburant km",
+            "it": "Autonomia a carburante km",
+            "es": "Autonomía con combustible km",
+            "sv": "Räckvidd på bränsle km",
+            "no": "Rekkevidde på drivstoff km",
+            "da": "Rækkevidde på brændstof km",
+            "pl": "Zasięg na paliwie km",
+            "ru": "Запас хода на топливе км",
+            "ko": "연료 주행 가능 거리 km"
           }
         }
       ]
@@ -1092,19 +1996,43 @@
         "en": "Start pre-heat",
         "nl": "Voorverwarmen starten",
         "de": "Vorklimatisierung starten",
-        "fr": "Démarrer la préclimatisation"
+        "fr": "Démarrer la préclimatisation",
+        "it": "Avvia preclimatizzazione",
+        "es": "Iniciar preclimatización",
+        "sv": "Starta förvärmning",
+        "no": "Start forvarming",
+        "da": "Start forvarmning",
+        "pl": "Uruchom klimatyzację postojową",
+        "ru": "Запустить предпрогрев",
+        "ko": "사전 공조 시작"
       },
       "titleFormatted": {
         "en": "Start pre-heat at [[temperature]] °C",
         "nl": "Voorverwarmen starten op [[temperature]] °C",
         "de": "Vorklimatisierung mit [[temperature]] °C starten",
-        "fr": "Démarrer la préclimatisation à [[temperature]] °C"
+        "fr": "Démarrer la préclimatisation à [[temperature]] °C",
+        "it": "Avvia preclimatizzazione a [[temperature]] °C",
+        "es": "Iniciar preclimatización a [[temperature]] °C",
+        "sv": "Starta förvärmning på [[temperature]] °C",
+        "no": "Start forvarming på [[temperature]] °C",
+        "da": "Start forvarmning ved [[temperature]] °C",
+        "pl": "Uruchom klimatyzację postojową na [[temperature]] °C",
+        "ru": "Запустить предпрогрев до [[temperature]] °C",
+        "ko": "[[temperature]] °C로 사전 공조 시작"
       },
       "hint": {
         "en": "Starts the car's cabin pre-heat at this temperature; how long it runs and which seat / steering / window heaters are used follow the car's own settings (MyToyota app). Sends a command to the car, which wakes it up (12 V battery): the device settings set the minutes between starts, a daily maximum and the lowest battery % (unless the car is charging). The car can still refuse, for example when a door is unlocked or open.",
         "nl": "Start het voorverwarmen van het interieur op deze temperatuur; hoe lang en welke stoel-, stuur- en ruitverwarming volgen de eigen instellingen van de auto (MyToyota-app). Stuurt een opdracht naar de auto, die daarvan wakker wordt (12V-accu): de apparaatinstellingen bepalen de minuten tussen starts, een maximum per dag en het laagste batterijpercentage (behalve als de auto laadt). De auto kan nog weigeren, bijvoorbeeld als een portier niet op slot of open is.",
         "de": "Startet die Vorklimatisierung des Innenraums mit dieser Temperatur; wie lange sie läuft und welche Sitz- / Lenkrad- / Scheibenheizungen verwendet werden, richtet sich nach den eigenen Einstellungen des Autos (MyToyota-App). Sendet einen Befehl an das Auto, der es weckt (12-V-Batterie): die Geräteeinstellungen legen die Minuten zwischen Starts, ein Tagesmaximum und den niedrigsten Akkustand in % fest (außer das Auto lädt). Das Auto kann trotzdem ablehnen, zum Beispiel wenn eine Tür entriegelt oder offen ist.",
-        "fr": "Démarre la préclimatisation de l'habitacle à cette température ; sa durée et les chauffages de siège / volant / vitre utilisés suivent les réglages propres de la voiture (app MyToyota). Envoie une commande à la voiture, ce qui la réveille (batterie 12 V) : les paramètres de l'appareil fixent les minutes entre les démarrages, un maximum quotidien et le niveau de batterie minimal en % (sauf si la voiture charge). La voiture peut quand même refuser, par exemple si une porte est déverrouillée ou ouverte."
+        "fr": "Démarre la préclimatisation de l'habitacle à cette température ; sa durée et les chauffages de siège / volant / vitre utilisés suivent les réglages propres de la voiture (app MyToyota). Envoie une commande à la voiture, ce qui la réveille (batterie 12 V) : les paramètres de l'appareil fixent les minutes entre les démarrages, un maximum quotidien et le niveau de batterie minimal en % (sauf si la voiture charge). La voiture peut quand même refuser, par exemple si une porte est déverrouillée ou ouverte.",
+        "it": "Avvia la preclimatizzazione dell'abitacolo a questa temperatura; durata e riscaldamenti di sedili / volante / vetri seguono le impostazioni dell'auto stessa (app MyToyota). Invia un comando all'auto, che la sveglia (batteria da 12 V): le impostazioni del dispositivo fissano i minuti tra gli avvii, un massimo giornaliero e la batteria minima in % (a meno che l'auto non sia in carica). L'auto può comunque rifiutare, per esempio se una porta è sbloccata o aperta.",
+        "es": "Inicia la preclimatización del habitáculo a esta temperatura; cuánto dura y qué calefacciones de asientos / volante / lunas se usan siguen los ajustes del propio coche (app MyToyota). Envía un comando al coche, lo que lo despierta (batería de 12 V): los ajustes del dispositivo fijan los minutos entre inicios, un máximo diario y la batería mínima en % (salvo que el coche esté cargando). El coche puede rechazarlo igualmente, por ejemplo si una puerta está desbloqueada o abierta.",
+        "sv": "Startar förvärmning av kupén till denna temperatur; hur länge den pågår och vilka säte- / ratt- / rutvärmare som används följer bilens egna inställningar (MyToyota-appen). Skickar ett kommando till bilen, vilket väcker den (12 V-batteri): enhetsinställningarna anger minuter mellan starter, ett dagligt maximum och lägsta batteri i % (om inte bilen laddar). Bilen kan ändå vägra, till exempel när en dörr är olåst eller öppen.",
+        "no": "Starter forvarming av kupeen til denne temperaturen; hvor lenge den varer og hvilke sete- / ratt- / rutevarmere som brukes, følger bilens egne innstillinger (MyToyota-appen). Sender en kommando til bilen, som vekker den (12 V-batteri): enhetsinnstillingene angir minutter mellom starter, et daglig maksimum og laveste batteri i % (med mindre bilen lader). Bilen kan likevel avvise, for eksempel når en dør er ulåst eller åpen.",
+        "da": "Starter forvarmning af kabinen til denne temperatur; hvor længe den kører, og hvilke sæde- / rat- / rudevarmere der bruges, følger bilens egne indstillinger (MyToyota-appen). Sender en kommando til bilen, som vækker den (12 V-batteri): enhedsindstillingerne fastsætter minutter mellem starter, et dagligt maksimum og laveste batteri i % (medmindre bilen oplader). Bilen kan alligevel afvise, for eksempel når en dør er ulåst eller åben.",
+        "pl": "Uruchamia klimatyzację postojową kabiny do tej temperatury; czas działania i używane ogrzewanie foteli / kierownicy / szyb zależą od ustawień samego samochodu (aplikacja MyToyota). Wysyła polecenie do samochodu, co go budzi (akumulator 12 V): ustawienia urządzenia określają minuty między uruchomieniami, dzienne maksimum i minimalny poziom baterii w % (chyba że samochód się ładuje). Samochód może mimo to odmówić, na przykład gdy drzwi są odblokowane lub otwarte.",
+        "ru": "Запускает предпрогрев салона до этой температуры; продолжительность и используемый обогрев сидений / руля / стёкол определяются собственными настройками автомобиля (приложение MyToyota). Отправляет команду автомобилю, что будит его (12-вольтовый аккумулятор): настройки устройства задают минуты между запусками, дневной максимум и минимальный заряд в % (если автомобиль не заряжается). Автомобиль всё равно может отказать, например, если дверь разблокирована или открыта.",
+        "ko": "이 온도로 실내 사전 공조를 시작합니다. 작동 시간과 사용되는 시트 / 핸들 / 유리 히터는 차량 자체 설정(MyToyota 앱)을 따릅니다. 차량에 명령을 보내므로 차량을 깨웁니다(12V 배터리). 기기 설정에서 시작 사이 간격(분), 하루 최대 횟수, 최소 배터리 %를 정합니다(차량이 충전 중일 때 제외). 예를 들어 문이 잠기지 않았거나 열려 있으면 차량이 그래도 거부할 수 있습니다."
       },
       "args": [
         {
@@ -1117,13 +2045,29 @@
             "en": "21",
             "nl": "21",
             "de": "21",
-            "fr": "21"
+            "fr": "21",
+            "it": "21",
+            "es": "21",
+            "sv": "21",
+            "no": "21",
+            "da": "21",
+            "pl": "21",
+            "ru": "21",
+            "ko": "21"
           },
           "title": {
             "en": "Temperature °C",
             "nl": "Temperatuur °C",
             "de": "Temperatur °C",
-            "fr": "Température °C"
+            "fr": "Température °C",
+            "it": "Temperatura °C",
+            "es": "Temperatura °C",
+            "sv": "Temperatur °C",
+            "no": "Temperatur °C",
+            "da": "Temperatur °C",
+            "pl": "Temperatura °C",
+            "ru": "Температура °C",
+            "ko": "온도 °C"
           }
         }
       ]
@@ -1134,13 +2078,29 @@
         "en": "Stop pre-heat",
         "nl": "Voorverwarmen stoppen",
         "de": "Vorklimatisierung stoppen",
-        "fr": "Arrêter la préclimatisation"
+        "fr": "Arrêter la préclimatisation",
+        "it": "Ferma preclimatizzazione",
+        "es": "Detener preclimatización",
+        "sv": "Stoppa förvärmning",
+        "no": "Stopp forvarming",
+        "da": "Stop forvarmning",
+        "pl": "Zatrzymaj klimatyzację postojową",
+        "ru": "Остановить предпрогрев",
+        "ko": "사전 공조 중지"
       },
       "hint": {
         "en": "Sends a stop command to the car (this wakes it up). Only while pre-heat is running (or shortly after a start from this app); the lock / off limits in the device settings apply (default 20 seconds apart, 20 a day).",
         "nl": "Stuurt een stopopdracht naar de auto (die wordt daarvan wakker). Alleen als voorverwarmen aan staat (of kort na een start vanuit deze app); de limieten voor vergrendelen / uitzetten in de apparaatinstellingen gelden (standaard 20 seconden ertussen, 20 per dag).",
         "de": "Sendet einen Stoppbefehl an das Auto (dies weckt es). Nur solange die Vorklimatisierung läuft (oder kurz nach einem Start durch diese App); es gelten die Verriegel- / Aus-Grenzen in den Geräteeinstellungen (standardmäßig 20 Sekunden Abstand, 20 pro Tag).",
-        "fr": "Envoie une commande d'arrêt à la voiture (cela la réveille). Seulement pendant que la préclimatisation est en cours (ou peu après un démarrage par cette app) ; les limites de verrouillage / arrêt des paramètres de l'appareil s'appliquent (20 secondes d'écart et 20 par jour par défaut)."
+        "fr": "Envoie une commande d'arrêt à la voiture (cela la réveille). Seulement pendant que la préclimatisation est en cours (ou peu après un démarrage par cette app) ; les limites de verrouillage / arrêt des paramètres de l'appareil s'appliquent (20 secondes d'écart et 20 par jour par défaut).",
+        "it": "Invia un comando di arresto all'auto (questo la sveglia). Solo mentre la preclimatizzazione è attiva (o poco dopo un avvio da questa app); si applicano i limiti di blocco / spegnimento delle impostazioni del dispositivo (20 secondi di distanza e 20 al giorno per impostazione predefinita).",
+        "es": "Envía un comando de parada al coche (esto lo despierta). Solo mientras la preclimatización está activa (o poco después de un inicio desde esta app); se aplican los límites de bloqueo / apagado de los ajustes del dispositivo (20 segundos de separación y 20 al día por defecto).",
+        "sv": "Skickar ett stoppkommando till bilen (detta väcker den). Bara medan förvärmningen är igång (eller strax efter en start från den här appen); lås- / av-gränserna i enhetsinställningarna gäller (20 sekunders mellanrum och 20 per dag som standard).",
+        "no": "Sender en stoppkommando til bilen (dette vekker den). Bare mens forvarmingen er i gang (eller kort tid etter en start fra denne appen); lås- / av-grensene i enhetsinnstillingene gjelder (20 sekunders mellomrom og 20 per dag som standard).",
+        "da": "Sender en stopkommando til bilen (dette vækker den). Kun mens forvarmningen er i gang (eller kort efter en start fra denne app); låse- / sluk-grænserne i enhedsindstillingerne gælder (20 sekunders mellemrum og 20 pr. dag som standard).",
+        "pl": "Wysyła do samochodu polecenie zatrzymania (to go budzi). Tylko gdy klimatyzacja postojowa działa (lub krótko po uruchomieniu przez tę aplikację); obowiązują limity blokowania / wyłączania z ustawień urządzenia (domyślnie 20 sekund odstępu i 20 dziennie).",
+        "ru": "Отправляет автомобилю команду остановки (это будит его). Только пока предпрогрев работает (или вскоре после запуска из этого приложения); действуют лимиты блокировки / выключения из настроек устройства (по умолчанию 20 секунд между командами и 20 в день).",
+        "ko": "차량에 중지 명령을 보냅니다(차량을 깨움). 사전 공조가 작동 중일 때만(또는 이 앱에서 시작한 직후); 기기 설정의 잠금 / 끄기 한도가 적용됩니다(기본값 20초 간격, 하루 20회)."
       }
     },
     {
@@ -1149,13 +2109,29 @@
         "en": "Lock the car",
         "nl": "Auto vergrendelen",
         "de": "Auto verriegeln",
-        "fr": "Verrouiller la voiture"
+        "fr": "Verrouiller la voiture",
+        "it": "Blocca l'auto",
+        "es": "Bloquear el coche",
+        "sv": "Lås bilen",
+        "no": "Lås bilen",
+        "da": "Lås bilen",
+        "pl": "Zablokuj samochód",
+        "ru": "Заблокировать автомобиль",
+        "ko": "차량 잠그기"
       },
       "hint": {
         "en": "Locks the doors. The card waits until the car reports it (device setting, default 60 s) and fails if it does not. Each command wakes the car (12 V battery). Locking has its own limits in the device settings (lock / off commands per day and seconds between them), so the normal command limits never block it.",
         "nl": "Vergrendelt de portieren. De kaart wacht tot de auto het meldt (apparaatinstelling, standaard 60 s) en mislukt als dat niet gebeurt. Elke opdracht maakt de auto wakker (12V-accu). Vergrendelen heeft eigen limieten in de apparaatinstellingen (vergrendel- / uit-opdrachten per dag en seconden ertussen), dus de gewone opdrachtlimieten houden het nooit tegen.",
         "de": "Verriegelt die Türen. Die Karte wartet, bis das Auto es meldet (Geräteeinstellung, standardmäßig 60 s), und schlägt sonst fehl. Jeder Befehl weckt das Auto (12-V-Batterie). Das Verriegeln hat eigene Grenzen in den Geräteeinstellungen (Verriegel- / Aus-Befehle pro Tag und Sekunden dazwischen), daher blockieren die normalen Befehlsgrenzen es nie.",
-        "fr": "Verrouille les portes. La carte attend que la voiture le signale (paramètre de l'appareil, 60 s par défaut) et échoue sinon. Chaque commande réveille la voiture (batterie 12 V). Le verrouillage a ses propres limites dans les paramètres de l'appareil (commandes de verrouillage / arrêt par jour et secondes entre elles), donc les limites de commandes normales ne le bloquent jamais."
+        "fr": "Verrouille les portes. La carte attend que la voiture le signale (paramètre de l'appareil, 60 s par défaut) et échoue sinon. Chaque commande réveille la voiture (batterie 12 V). Le verrouillage a ses propres limites dans les paramètres de l'appareil (commandes de verrouillage / arrêt par jour et secondes entre elles), donc les limites de commandes normales ne le bloquent jamais.",
+        "it": "Blocca le porte. La scheda attende finché l'auto non lo segnala (impostazione del dispositivo, 60 s predefinito), altrimenti fallisce. Ogni comando sveglia l'auto (batteria da 12 V). Il blocco ha limiti propri nelle impostazioni del dispositivo (comandi di blocco / spegnimento al giorno e secondi tra di essi), quindi i limiti normali dei comandi non lo bloccano mai.",
+        "es": "Bloquea las puertas. La tarjeta espera hasta que el coche lo informe (ajuste del dispositivo, 60 s por defecto) y si no, falla. Cada comando despierta el coche (batería de 12 V). El bloqueo tiene sus propios límites en los ajustes del dispositivo (comandos de bloqueo / apagado por día y segundos entre ellos), así que los límites normales de comandos nunca lo bloquean.",
+        "sv": "Låser dörrarna. Kortet väntar tills bilen rapporterar det (enhetsinställning, 60 s som standard) och misslyckas annars. Varje kommando väcker bilen (12 V-batteri). Låsning har egna gränser i enhetsinställningarna (lås- / av-kommandon per dag och sekunder mellan dem), så de vanliga kommandogränserna blockerar den aldrig.",
+        "no": "Låser dørene. Kortet venter til bilen rapporterer det (enhetsinnstilling, 60 s som standard), og mislykkes ellers. Hver kommando vekker bilen (12 V-batteri). Låsing har egne grenser i enhetsinnstillingene (lås- / av-kommandoer per dag og sekunder mellom dem), så de vanlige kommandogrensene blokkerer den aldri.",
+        "da": "Låser dørene. Kortet venter, indtil bilen rapporterer det (enhedsindstilling, 60 s som standard), og fejler ellers. Hver kommando vækker bilen (12 V-batteri). Låsning har egne grænser i enhedsindstillingerne (låse- / sluk-kommandoer pr. dag og sekunder imellem), så de normale kommandogrænser blokerer den aldrig.",
+        "pl": "Blokuje drzwi. Karta czeka, aż samochód to zgłosi (ustawienie urządzenia, domyślnie 60 s), w przeciwnym razie kończy się błędem. Każde polecenie budzi samochód (akumulator 12 V). Blokowanie ma własne limity w ustawieniach urządzenia (polecenia blokowania / wyłączania dziennie i sekundy między nimi), więc zwykłe limity poleceń nigdy go nie blokują.",
+        "ru": "Блокирует двери. Карта ждёт, пока автомобиль сообщит об этом (настройка устройства, по умолчанию 60 с), иначе завершается ошибкой. Каждая команда будит автомобиль (12-вольтовый аккумулятор). У блокировки свои лимиты в настройках устройства (команды блокировки / выключения в день и секунды между ними), поэтому обычные лимиты команд её никогда не блокируют.",
+        "ko": "문을 잠급니다. 카드는 차량이 보고할 때까지 기다리며(기기 설정, 기본값 60초) 그렇지 않으면 실패합니다. 모든 명령은 차량을 깨웁니다(12V 배터리). 잠금은 기기 설정에 별도 한도(하루 잠금 / 끄기 명령 수와 그 사이의 초)가 있어 일반 명령 한도에 막히지 않습니다."
       }
     },
     {
@@ -1164,13 +2140,29 @@
         "en": "Unlock the car",
         "nl": "Auto ontgrendelen",
         "de": "Auto entriegeln",
-        "fr": "Déverrouiller la voiture"
+        "fr": "Déverrouiller la voiture",
+        "it": "Sblocca l'auto",
+        "es": "Desbloquear el coche",
+        "sv": "Lås upp bilen",
+        "no": "Lås opp bilen",
+        "da": "Lås bilen op",
+        "pl": "Odblokuj samochód",
+        "ru": "Разблокировать автомобиль",
+        "ko": "차량 잠금 해제"
       },
       "hint": {
         "en": "Unlocks the doors. Only works when 'Allow unlock and opening' is switched on in the device settings (off by default). The card waits until the car reports it (device setting, default 60 s) and fails if it does not. Each command wakes the car (12 V battery) and counts toward the limits in the device settings.",
         "nl": "Ontgrendelt de portieren. Werkt alleen als 'Ontgrendelen en openen toestaan' aan staat in de apparaatinstellingen (standaard uit). De kaart wacht tot de auto het meldt (apparaatinstelling, standaard 60 s) en mislukt als dat niet gebeurt. Elke opdracht maakt de auto wakker (12V-accu) en telt mee voor de limieten in de apparaatinstellingen.",
         "de": "Entriegelt die Türen. Funktioniert nur, wenn 'Entriegeln und Öffnen erlauben' in den Geräteeinstellungen eingeschaltet ist (standardmäßig aus). Die Karte wartet, bis das Auto es meldet (Geräteeinstellung, standardmäßig 60 s), und schlägt sonst fehl. Jeder Befehl weckt das Auto (12-V-Batterie) und zählt zu den Grenzen in den Geräteeinstellungen.",
-        "fr": "Déverrouille les portes. Ne fonctionne que si « Autoriser le déverrouillage et l'ouverture » est activé dans les paramètres de l'appareil (désactivé par défaut). La carte attend que la voiture le signale (paramètre de l'appareil, 60 s par défaut) et échoue sinon. Chaque commande réveille la voiture (batterie 12 V) et compte dans les limites des paramètres de l'appareil."
+        "fr": "Déverrouille les portes. Ne fonctionne que si « Autoriser le déverrouillage et l'ouverture » est activé dans les paramètres de l'appareil (désactivé par défaut). La carte attend que la voiture le signale (paramètre de l'appareil, 60 s par défaut) et échoue sinon. Chaque commande réveille la voiture (batterie 12 V) et compte dans les limites des paramètres de l'appareil.",
+        "it": "Sblocca le porte. Funziona solo se 'Consenti sblocco e apertura' è attivo nelle impostazioni del dispositivo (disattivato per impostazione predefinita). La scheda attende finché l'auto non lo segnala (impostazione del dispositivo, 60 s predefinito), altrimenti fallisce. Ogni comando sveglia l'auto (batteria da 12 V) e conta nei limiti delle impostazioni del dispositivo.",
+        "es": "Desbloquea las puertas. Solo funciona si 'Permitir desbloqueo y apertura' está activado en los ajustes del dispositivo (desactivado por defecto). La tarjeta espera hasta que el coche lo informe (ajuste del dispositivo, 60 s por defecto) y si no, falla. Cada comando despierta el coche (batería de 12 V) y cuenta en los límites de los ajustes del dispositivo.",
+        "sv": "Låser upp dörrarna. Fungerar bara när 'Tillåt upplåsning och öppning' är på i enhetsinställningarna (av som standard). Kortet väntar tills bilen rapporterar det (enhetsinställning, 60 s som standard) och misslyckas annars. Varje kommando väcker bilen (12 V-batteri) och räknas mot gränserna i enhetsinställningarna.",
+        "no": "Låser opp dørene. Virker bare når 'Tillat opplåsing og åpning' er på i enhetsinnstillingene (av som standard). Kortet venter til bilen rapporterer det (enhetsinnstilling, 60 s som standard), og mislykkes ellers. Hver kommando vekker bilen (12 V-batteri) og teller mot grensene i enhetsinnstillingene.",
+        "da": "Låser dørene op. Virker kun, når 'Tillad oplåsning og åbning' er slået til i enhedsindstillingerne (slået fra som standard). Kortet venter, indtil bilen rapporterer det (enhedsindstilling, 60 s som standard), og fejler ellers. Hver kommando vækker bilen (12 V-batteri) og tæller med i grænserne i enhedsindstillingerne.",
+        "pl": "Odblokowuje drzwi. Działa tylko, gdy 'Zezwalaj na odblokowanie i otwieranie' jest włączone w ustawieniach urządzenia (domyślnie wyłączone). Karta czeka, aż samochód to zgłosi (ustawienie urządzenia, domyślnie 60 s), w przeciwnym razie kończy się błędem. Każde polecenie budzi samochód (akumulator 12 V) i liczy się do limitów w ustawieniach urządzenia.",
+        "ru": "Разблокирует двери. Работает только при включённой настройке 'Разрешить разблокировку и открытие' в настройках устройства (по умолчанию выключена). Карта ждёт, пока автомобиль сообщит об этом (настройка устройства, по умолчанию 60 с), иначе завершается ошибкой. Каждая команда будит автомобиль (12-вольтовый аккумулятор) и учитывается в лимитах настроек устройства.",
+        "ko": "문의 잠금을 해제합니다. 기기 설정에서 '잠금 해제 및 열기 허용'이 켜져 있을 때만 작동합니다(기본값 꺼짐). 카드는 차량이 보고할 때까지 기다리며(기기 설정, 기본값 60초) 그렇지 않으면 실패합니다. 모든 명령은 차량을 깨우며(12V 배터리) 기기 설정의 한도에 포함됩니다."
       }
     },
     {
@@ -1179,19 +2171,43 @@
         "en": "Send a command to the car",
         "nl": "Een opdracht naar de auto sturen",
         "de": "Einen Befehl an das Auto senden",
-        "fr": "Envoyer une commande à la voiture"
+        "fr": "Envoyer une commande à la voiture",
+        "it": "Invia un comando all'auto",
+        "es": "Enviar un comando al coche",
+        "sv": "Skicka ett kommando till bilen",
+        "no": "Send en kommando til bilen",
+        "da": "Send en kommando til bilen",
+        "pl": "Wyślij polecenie do samochodu",
+        "ru": "Отправить команду автомобилю",
+        "ko": "차량에 명령 보내기"
       },
       "titleFormatted": {
         "en": "Send [[command]] to the car",
         "nl": "[[command]] naar de auto sturen",
         "de": "[[command]] an das Auto senden",
-        "fr": "Envoyer [[command]] à la voiture"
+        "fr": "Envoyer [[command]] à la voiture",
+        "it": "Invia [[command]] all'auto",
+        "es": "Enviar [[command]] al coche",
+        "sv": "Skicka [[command]] till bilen",
+        "no": "Send [[command]] til bilen",
+        "da": "Send [[command]] til bilen",
+        "pl": "Wyślij [[command]] do samochodu",
+        "ru": "Отправить [[command]] автомобилю",
+        "ko": "차량에 [[command]] 보내기"
       },
       "hint": {
         "en": "Sends one remote command. Not every car supports every command; Toyota's reason is shown when the car refuses (for example windows and 'find' are refused for many European cars). Lights, horn and buzzer are not reported back by the car, so the card ends as 'accepted'. Hazard lights go off by themselves after about a minute (the car does this; Toyota has no 'hazard lights off'). Headlights switched on here are switched off after the time in the device settings (default 5 minutes). Each command wakes the car (12 V battery) and counts toward the limits in the device settings.",
         "nl": "Stuurt één opdracht op afstand. Niet elke auto kan elke opdracht; weigert de auto, dan zie je de reden van Toyota (ramen en 'zoeken' worden bijvoorbeeld bij veel Europese auto's geweigerd). Lichten, claxon en zoemer meldt de auto niet terug, dus de kaart eindigt als 'geaccepteerd'. Alarmlichten gaan na ongeveer een minuut vanzelf uit (dat doet de auto; Toyota heeft geen 'alarmlichten uit'). Koplampen die je hier aanzet, gaan uit na de tijd in de apparaatinstellingen (standaard 5 minuten). Elke opdracht maakt de auto wakker (12V-accu) en telt mee voor de limieten in de apparaatinstellingen.",
         "de": "Sendet einen Fernbefehl. Nicht jedes Auto unterstützt jeden Befehl; lehnt das Auto ab, wird Toyotas Grund angezeigt (zum Beispiel werden Fenster und 'Finden' bei vielen europäischen Autos abgelehnt). Licht, Hupe und Summer werden vom Auto nicht zurückgemeldet, daher endet die Karte mit 'angenommen'. Die Warnblinker gehen nach etwa einer Minute von selbst aus (das macht das Auto; Toyota hat kein 'Warnblinker aus'). Hier eingeschaltete Scheinwerfer werden nach der Zeit in den Geräteeinstellungen ausgeschaltet (standardmäßig 5 Minuten). Jeder Befehl weckt das Auto (12-V-Batterie) und zählt zu den Grenzen in den Geräteeinstellungen.",
-        "fr": "Envoie une commande à distance. Toutes les voitures ne prennent pas en charge toutes les commandes ; la raison de Toyota s'affiche quand la voiture refuse (par exemple les vitres et « trouver » sont refusés pour de nombreuses voitures européennes). Les feux, le klaxon et l'alarme sonore ne sont pas confirmés par la voiture, la carte se termine donc par « accepté ». Les feux de détresse s'éteignent d'eux-mêmes après environ une minute (c'est la voiture qui le fait ; Toyota n'a pas de « feux de détresse éteints »). Les phares allumés ici sont éteints après le délai des paramètres de l'appareil (5 minutes par défaut). Chaque commande réveille la voiture (batterie 12 V) et compte dans les limites des paramètres de l'appareil."
+        "fr": "Envoie une commande à distance. Toutes les voitures ne prennent pas en charge toutes les commandes ; la raison de Toyota s'affiche quand la voiture refuse (par exemple les vitres et « trouver » sont refusés pour de nombreuses voitures européennes). Les feux, le klaxon et l'alarme sonore ne sont pas confirmés par la voiture, la carte se termine donc par « accepté ». Les feux de détresse s'éteignent d'eux-mêmes après environ une minute (c'est la voiture qui le fait ; Toyota n'a pas de « feux de détresse éteints »). Les phares allumés ici sont éteints après le délai des paramètres de l'appareil (5 minutes par défaut). Chaque commande réveille la voiture (batterie 12 V) et compte dans les limites des paramètres de l'appareil.",
+        "it": "Invia un comando a distanza. Non tutte le auto supportano ogni comando; quando l'auto rifiuta viene mostrato il motivo di Toyota (per esempio finestrini e 'trova' sono rifiutati per molte auto europee). Luci, clacson e cicalino non vengono confermati dall'auto, quindi la scheda termina con 'accettato'. Le luci di emergenza si spengono da sole dopo circa un minuto (lo fa l'auto; Toyota non ha 'luci di emergenza spente'). I fari accesi qui vengono spenti dopo il tempo delle impostazioni del dispositivo (5 minuti predefinito). Ogni comando sveglia l'auto (batteria da 12 V) e conta nei limiti delle impostazioni del dispositivo.",
+        "es": "Envía un comando remoto. No todos los coches admiten todos los comandos; cuando el coche lo rechaza se muestra el motivo de Toyota (por ejemplo, ventanillas y 'encontrar' se rechazan en muchos coches europeos). Luces, claxon y zumbador no los confirma el coche, así que la tarjeta termina con 'aceptado'. Las luces de emergencia se apagan solas tras un minuto aprox. (lo hace el coche; Toyota no tiene 'luces de emergencia apagadas'). Los faros encendidos aquí se apagan tras el tiempo de los ajustes del dispositivo (5 minutos por defecto). Cada comando despierta el coche (batería de 12 V) y cuenta en los límites de los ajustes del dispositivo.",
+        "sv": "Skickar ett fjärrkommando. Alla bilar stöder inte alla kommandon; när bilen vägrar visas Toyotas orsak (till exempel avvisas fönster och 'hitta' för många europeiska bilar). Lampor, signalhorn och summer bekräftas inte av bilen, så kortet slutar med 'accepterat'. Varningsblinkers slocknar själva efter ungefär en minut (bilen gör det; Toyota har inget 'varningsblinkers av'). Strålkastare som tänts här släcks efter tiden i enhetsinställningarna (5 minuter som standard). Varje kommando väcker bilen (12 V-batteri) och räknas mot gränserna i enhetsinställningarna.",
+        "no": "Sender én fjernkommando. Ikke alle biler støtter alle kommandoer; når bilen avviser, vises Toyotas årsak (for eksempel avvises vinduer og 'finn' for mange europeiske biler). Lys, horn og summer bekreftes ikke av bilen, så kortet slutter med 'akseptert'. Nødblinken slukker av seg selv etter omtrent ett minutt (bilen gjør det; Toyota har ikke 'nødblink av'). Frontlys som slås på her, slås av etter tiden i enhetsinnstillingene (5 minutter som standard). Hver kommando vekker bilen (12 V-batteri) og teller mot grensene i enhetsinnstillingene.",
+        "da": "Sender én fjernkommando. Ikke alle biler understøtter alle kommandoer; når bilen afviser, vises Toyotas årsag (for eksempel afvises vinduer og 'find' for mange europæiske biler). Lys, horn og summer bekræftes ikke af bilen, så kortet slutter med 'accepteret'. Havariblinket slukker selv efter ca. et minut (det gør bilen; Toyota har ikke 'havariblink fra'). Forlygter tændt her slukkes efter tiden i enhedsindstillingerne (5 minutter som standard). Hver kommando vækker bilen (12 V-batteri) og tæller med i grænserne i enhedsindstillingerne.",
+        "pl": "Wysyła jedno zdalne polecenie. Nie każdy samochód obsługuje każde polecenie; gdy samochód odmawia, pokazywany jest powód podany przez Toyotę (na przykład szyby i 'znajdź' są odrzucane w wielu europejskich samochodach). Światła, klakson i brzęczyk nie są potwierdzane przez samochód, więc karta kończy się 'zaakceptowano'. Światła awaryjne gasną same po około minucie (robi to samochód; Toyota nie ma polecenia 'wyłącz światła awaryjne'). Reflektory włączone tutaj są wyłączane po czasie z ustawień urządzenia (domyślnie 5 minut). Każde polecenie budzi samochód (akumulator 12 V) i liczy się do limitów w ustawieniach urządzenia.",
+        "ru": "Отправляет одну дистанционную команду. Не каждый автомобиль поддерживает каждую команду; при отказе автомобиля показывается причина от Toyota (например, окна и 'найти' отклоняются для многих европейских автомобилей). Свет, сигнал и зуммер автомобиль не подтверждает, поэтому карта завершается с 'принято'. Аварийная сигнализация гаснет сама примерно через минуту (это делает автомобиль; у Toyota нет 'выключить аварийную сигнализацию'). Фары, включённые здесь, выключаются через время из настроек устройства (по умолчанию 5 минут). Каждая команда будит автомобиль (12-вольтовый аккумулятор) и учитывается в лимитах настроек устройства.",
+        "ko": "원격 명령을 하나 보냅니다. 모든 차량이 모든 명령을 지원하지는 않으며, 차량이 거부하면 Toyota의 이유가 표시됩니다(예: 많은 유럽 차량에서 창문과 '찾기'가 거부됨). 라이트, 경적, 부저는 차량이 확인하지 않으므로 카드는 '수락됨'으로 끝납니다. 비상등은 약 1분 후 스스로 꺼집니다(차량이 끔; Toyota에는 '비상등 끄기'가 없음). 여기서 켠 전조등은 기기 설정의 시간(기본값 5분) 후에 꺼집니다. 모든 명령은 차량을 깨우며(12V 배터리) 기기 설정의 한도에 포함됩니다."
       },
       "args": [
         {
@@ -1201,7 +2217,15 @@
             "en": "Command",
             "nl": "Opdracht",
             "de": "Befehl",
-            "fr": "Commande"
+            "fr": "Commande",
+            "it": "Comando",
+            "es": "Comando",
+            "sv": "Kommando",
+            "no": "Kommando",
+            "da": "Kommando",
+            "pl": "Polecenie",
+            "ru": "Команда",
+            "ko": "명령"
           },
           "values": [
             {
@@ -1210,7 +2234,15 @@
                 "en": "Hazard lights on - the car switches them off itself",
                 "nl": "Alarmlichten aan - de auto zet ze zelf weer uit",
                 "de": "Warnblinker an - das Auto schaltet sie selbst aus",
-                "fr": "Feux de détresse allumés - la voiture les éteint elle-même"
+                "fr": "Feux de détresse allumés - la voiture les éteint elle-même",
+                "it": "Luci di emergenza accese - l'auto le spegne da sola",
+                "es": "Luces de emergencia encendidas - el coche las apaga solo",
+                "sv": "Varningsblinkers på - bilen stänger av dem själv",
+                "no": "Nødblink på - bilen slår det av selv",
+                "da": "Havariblink til - bilen slukker det selv",
+                "pl": "Światła awaryjne włączone - samochód sam je wyłącza",
+                "ru": "Аварийная сигнализация вкл. - автомобиль выключает её сам",
+                "ko": "비상등 켜기 - 차량이 스스로 끔"
               }
             },
             {
@@ -1219,7 +2251,15 @@
                 "en": "Headlights on",
                 "nl": "Koplampen aan",
                 "de": "Scheinwerfer an",
-                "fr": "Phares allumés"
+                "fr": "Phares allumés",
+                "it": "Fari accesi",
+                "es": "Faros encendidos",
+                "sv": "Strålkastare på",
+                "no": "Frontlys på",
+                "da": "Forlygter til",
+                "pl": "Reflektory włączone",
+                "ru": "Фары вкл.",
+                "ko": "전조등 켜기"
               }
             },
             {
@@ -1228,7 +2268,15 @@
                 "en": "Headlights off",
                 "nl": "Koplampen uit",
                 "de": "Scheinwerfer aus",
-                "fr": "Phares éteints"
+                "fr": "Phares éteints",
+                "it": "Fari spenti",
+                "es": "Faros apagados",
+                "sv": "Strålkastare av",
+                "no": "Frontlys av",
+                "da": "Forlygter fra",
+                "pl": "Reflektory wyłączone",
+                "ru": "Фары выкл.",
+                "ko": "전조등 끄기"
               }
             },
             {
@@ -1237,7 +2285,15 @@
                 "en": "Sound the horn",
                 "nl": "Claxonneren",
                 "de": "Hupen",
-                "fr": "Klaxonner"
+                "fr": "Klaxonner",
+                "it": "Suona il clacson",
+                "es": "Tocar el claxon",
+                "sv": "Tuta",
+                "no": "Tut med hornet",
+                "da": "Dyt med hornet",
+                "pl": "Użyj klaksonu",
+                "ru": "Подать звуковой сигнал",
+                "ko": "경적 울리기"
               }
             },
             {
@@ -1246,7 +2302,15 @@
                 "en": "Warning buzzer",
                 "nl": "Waarschuwingszoemer",
                 "de": "Warnsummer",
-                "fr": "Alarme sonore"
+                "fr": "Alarme sonore",
+                "it": "Cicalino di avviso",
+                "es": "Zumbador de aviso",
+                "sv": "Varningssummer",
+                "no": "Varselsummer",
+                "da": "Advarselssummer",
+                "pl": "Brzęczyk ostrzegawczy",
+                "ru": "Предупреждающий зуммер",
+                "ko": "경고 부저"
               }
             },
             {
@@ -1255,7 +2319,15 @@
                 "en": "Find the car (lights / horn)",
                 "nl": "Auto zoeken (lichten / claxon)",
                 "de": "Auto finden (Licht / Hupe)",
-                "fr": "Trouver la voiture (feux / klaxon)"
+                "fr": "Trouver la voiture (feux / klaxon)",
+                "it": "Trova l'auto (luci / clacson)",
+                "es": "Encontrar el coche (luces / claxon)",
+                "sv": "Hitta bilen (lampor / signalhorn)",
+                "no": "Finn bilen (lys / horn)",
+                "da": "Find bilen (lys / horn)",
+                "pl": "Znajdź samochód (światła / klakson)",
+                "ru": "Найти автомобиль (фары / сигнал)",
+                "ko": "차량 찾기(라이트 / 경적)"
               }
             },
             {
@@ -1264,7 +2336,15 @@
                 "en": "Lock the tailgate",
                 "nl": "Achterklep vergrendelen",
                 "de": "Heckklappe verriegeln",
-                "fr": "Verrouiller le hayon"
+                "fr": "Verrouiller le hayon",
+                "it": "Blocca il portellone",
+                "es": "Bloquear el portón trasero",
+                "sv": "Lås bakluckan",
+                "no": "Lås bakluken",
+                "da": "Lås bagklappen",
+                "pl": "Zablokuj klapę bagażnika",
+                "ru": "Заблокировать багажник",
+                "ko": "트렁크 잠그기"
               }
             },
             {
@@ -1273,7 +2353,15 @@
                 "en": "Unlock the tailgate (needs the unlock setting)",
                 "nl": "Achterklep ontgrendelen (vraagt de ontgrendel-instelling)",
                 "de": "Heckklappe entriegeln (benötigt die Entriegeln-Einstellung)",
-                "fr": "Déverrouiller le hayon (nécessite le paramètre de déverrouillage)"
+                "fr": "Déverrouiller le hayon (nécessite le paramètre de déverrouillage)",
+                "it": "Sblocca il portellone (richiede l'impostazione di sblocco)",
+                "es": "Desbloquear el portón trasero (requiere el ajuste de desbloqueo)",
+                "sv": "Lås upp bakluckan (kräver upplåsningsinställningen)",
+                "no": "Lås opp bakluken (krever opplåsingsinnstillingen)",
+                "da": "Lås bagklappen op (kræver oplåsningsindstillingen)",
+                "pl": "Odblokuj klapę bagażnika (wymaga ustawienia odblokowania)",
+                "ru": "Разблокировать багажник (нужна настройка разблокировки)",
+                "ko": "트렁크 잠금 해제(잠금 해제 설정 필요)"
               }
             },
             {
@@ -1282,7 +2370,15 @@
                 "en": "Ventilation on",
                 "nl": "Ventilatie aan",
                 "de": "Lüftung an",
-                "fr": "Ventilation allumée"
+                "fr": "Ventilation allumée",
+                "it": "Ventilazione accesa",
+                "es": "Ventilación encendida",
+                "sv": "Ventilation på",
+                "no": "Ventilasjon på",
+                "da": "Ventilation til",
+                "pl": "Wentylacja włączona",
+                "ru": "Вентиляция вкл.",
+                "ko": "환기 켜기"
               }
             },
             {
@@ -1291,7 +2387,15 @@
                 "en": "Climate: apply saved settings (ac-settings-on)",
                 "nl": "Klimaat: opgeslagen instellingen toepassen (ac-settings-on)",
                 "de": "Klima: gespeicherte Einstellungen anwenden (ac-settings-on)",
-                "fr": "Climatisation : appliquer les réglages enregistrés (ac-settings-on)"
+                "fr": "Climatisation : appliquer les réglages enregistrés (ac-settings-on)",
+                "it": "Clima: applica le impostazioni salvate (ac-settings-on)",
+                "es": "Clima: aplicar ajustes guardados (ac-settings-on)",
+                "sv": "Klimat: använd sparade inställningar (ac-settings-on)",
+                "no": "Klima: bruk lagrede innstillinger (ac-settings-on)",
+                "da": "Klima: anvend gemte indstillinger (ac-settings-on)",
+                "pl": "Klimatyzacja: zastosuj zapisane ustawienia (ac-settings-on)",
+                "ru": "Климат: применить сохранённые настройки (ac-settings-on)",
+                "ko": "공조: 저장된 설정 적용 (ac-settings-on)"
               }
             },
             {
@@ -1300,7 +2404,15 @@
                 "en": "Start the engine - hybrid / petrol (needs the engine setting)",
                 "nl": "Motor starten - hybride / benzine (vraagt de motor-instelling)",
                 "de": "Motor starten - Hybrid / Benzin (benötigt die Motoreinstellung)",
-                "fr": "Démarrer le moteur - hybride / essence (nécessite le paramètre moteur)"
+                "fr": "Démarrer le moteur - hybride / essence (nécessite le paramètre moteur)",
+                "it": "Avvia il motore - ibride / benzina (richiede l'impostazione del motore)",
+                "es": "Arrancar el motor - híbrido / gasolina (requiere el ajuste del motor)",
+                "sv": "Starta motorn - hybrid / bensin (kräver motorinställningen)",
+                "no": "Start motoren - hybrid / bensin (krever motorinnstillingen)",
+                "da": "Start motoren - hybrid / benzin (kræver motorindstillingen)",
+                "pl": "Uruchom silnik - hybryda / benzyna (wymaga ustawienia silnika)",
+                "ru": "Запустить двигатель - гибрид / бензин (нужна настройка двигателя)",
+                "ko": "엔진 시동 - 하이브리드 / 가솔린(엔진 설정 필요)"
               }
             },
             {
@@ -1309,7 +2421,15 @@
                 "en": "Stop the engine",
                 "nl": "Motor stoppen",
                 "de": "Motor stoppen",
-                "fr": "Arrêter le moteur"
+                "fr": "Arrêter le moteur",
+                "it": "Ferma il motore",
+                "es": "Parar el motor",
+                "sv": "Stäng av motorn",
+                "no": "Stopp motoren",
+                "da": "Stop motoren",
+                "pl": "Zatrzymaj silnik",
+                "ru": "Заглушить двигатель",
+                "ko": "엔진 끄기"
               }
             },
             {
@@ -1318,7 +2438,15 @@
                 "en": "Close the windows",
                 "nl": "Ramen sluiten",
                 "de": "Fenster schließen",
-                "fr": "Fermer les vitres"
+                "fr": "Fermer les vitres",
+                "it": "Chiudi i finestrini",
+                "es": "Cerrar las ventanillas",
+                "sv": "Stäng fönstren",
+                "no": "Lukk vinduene",
+                "da": "Luk vinduerne",
+                "pl": "Zamknij szyby",
+                "ru": "Закрыть окна",
+                "ko": "창문 닫기"
               }
             },
             {
@@ -1327,7 +2455,15 @@
                 "en": "Windows: power-window-on (needs the unlock setting)",
                 "nl": "Ramen: power-window-on (vraagt de ontgrendel-instelling)",
                 "de": "Fenster: power-window-on (benötigt die Entriegeln-Einstellung)",
-                "fr": "Vitres : power-window-on (nécessite le paramètre de déverrouillage)"
+                "fr": "Vitres : power-window-on (nécessite le paramètre de déverrouillage)",
+                "it": "Finestrini: power-window-on (richiede l'impostazione di sblocco)",
+                "es": "Ventanillas: power-window-on (requiere el ajuste de desbloqueo)",
+                "sv": "Fönster: power-window-on (kräver upplåsningsinställningen)",
+                "no": "Vinduer: power-window-on (krever opplåsingsinnstillingen)",
+                "da": "Vinduer: power-window-on (kræver oplåsningsindstillingen)",
+                "pl": "Szyby: power-window-on (wymaga ustawienia odblokowania)",
+                "ru": "Окна: power-window-on (нужна настройка разблокировки)",
+                "ko": "창문: power-window-on (잠금 해제 설정 필요)"
               }
             },
             {
@@ -1336,7 +2472,15 @@
                 "en": "Windows: power-window-off (needs the unlock setting)",
                 "nl": "Ramen: power-window-off (vraagt de ontgrendel-instelling)",
                 "de": "Fenster: power-window-off (benötigt die Entriegeln-Einstellung)",
-                "fr": "Vitres : power-window-off (nécessite le paramètre de déverrouillage)"
+                "fr": "Vitres : power-window-off (nécessite le paramètre de déverrouillage)",
+                "it": "Finestrini: power-window-off (richiede l'impostazione di sblocco)",
+                "es": "Ventanillas: power-window-off (requiere el ajuste de desbloqueo)",
+                "sv": "Fönster: power-window-off (kräver upplåsningsinställningen)",
+                "no": "Vinduer: power-window-off (krever opplåsingsinnstillingen)",
+                "da": "Vinduer: power-window-off (kræver oplåsningsindstillingen)",
+                "pl": "Szyby: power-window-off (wymaga ustawienia odblokowania)",
+                "ru": "Окна: power-window-off (нужна настройка разблокировки)",
+                "ko": "창문: power-window-off (잠금 해제 설정 필요)"
               }
             }
           ]
@@ -1350,13 +2494,29 @@
         "en": "Charge the car now",
         "nl": "De auto nu laden",
         "de": "Auto jetzt laden",
-        "fr": "Charger la voiture maintenant"
+        "fr": "Charger la voiture maintenant",
+        "it": "Ricarica l'auto ora",
+        "es": "Cargar el coche ahora",
+        "sv": "Ladda bilen nu",
+        "no": "Lad bilen nå",
+        "da": "Oplad bilen nu",
+        "pl": "Ładuj samochód teraz",
+        "ru": "Зарядить автомобиль сейчас",
+        "ko": "지금 차량 충전"
       },
       "hint": {
         "en": "Tells the car to start charging now, ignoring its own charge timer. The cable must be plugged in and the charger must offer power. Only works when 'Allow charging commands' is on in the device settings (off by default). Waits until the car reports charging. Each command wakes the car (12 V battery) and counts toward the limits in the device settings.",
         "nl": "Laat de auto nu beginnen met laden, los van zijn eigen laadtimer. De kabel moet erin zitten en de laadpaal moet stroom leveren. Werkt alleen als 'Laadopdrachten toestaan' aan staat in de apparaatinstellingen (standaard uit). Wacht tot de auto meldt dat hij laadt. Elke opdracht maakt de auto wakker (12V-accu) en telt mee voor de limieten in de apparaatinstellingen.",
         "de": "Weist das Auto an, jetzt zu laden und dabei seinen eigenen Ladetimer zu ignorieren. Das Kabel muss eingesteckt sein und die Ladestation muss Strom liefern. Funktioniert nur, wenn 'Ladebefehle erlauben' in den Geräteeinstellungen eingeschaltet ist (standardmäßig aus). Wartet, bis das Auto das Laden meldet. Jeder Befehl weckt das Auto (12-V-Batterie) und zählt zu den Grenzen in den Geräteeinstellungen.",
-        "fr": "Demande à la voiture de commencer à charger maintenant, en ignorant sa propre minuterie de charge. Le câble doit être branché et la borne doit fournir du courant. Ne fonctionne que si « Autoriser les commandes de charge » est activé dans les paramètres de l'appareil (désactivé par défaut). Attend que la voiture signale la charge. Chaque commande réveille la voiture (batterie 12 V) et compte dans les limites des paramètres de l'appareil."
+        "fr": "Demande à la voiture de commencer à charger maintenant, en ignorant sa propre minuterie de charge. Le câble doit être branché et la borne doit fournir du courant. Ne fonctionne que si « Autoriser les commandes de charge » est activé dans les paramètres de l'appareil (désactivé par défaut). Attend que la voiture signale la charge. Chaque commande réveille la voiture (batterie 12 V) et compte dans les limites des paramètres de l'appareil.",
+        "it": "Dice all'auto di iniziare a caricare ora, ignorando il proprio timer di ricarica. Il cavo deve essere collegato e la stazione di ricarica deve fornire corrente. Funziona solo se 'Consenti comandi di ricarica' è attivo nelle impostazioni del dispositivo (disattivato per impostazione predefinita). Attende finché l'auto non segnala la ricarica. Ogni comando sveglia l'auto (batteria da 12 V) e conta nei limiti delle impostazioni del dispositivo.",
+        "es": "Indica al coche que empiece a cargar ahora, ignorando su propio temporizador de carga. El cable debe estar enchufado y el cargador debe suministrar corriente. Solo funciona si 'Permitir comandos de carga' está activado en los ajustes del dispositivo (desactivado por defecto). Espera hasta que el coche informe de la carga. Cada comando despierta el coche (batería de 12 V) y cuenta en los límites de los ajustes del dispositivo.",
+        "sv": "Säger åt bilen att börja ladda nu och ignorera sin egen laddtimer. Kabeln måste vara ansluten och laddstationen måste leverera ström. Fungerar bara när 'Tillåt laddkommandon' är på i enhetsinställningarna (av som standard). Väntar tills bilen rapporterar laddning. Varje kommando väcker bilen (12 V-batteri) och räknas mot gränserna i enhetsinställningarna.",
+        "no": "Ber bilen begynne å lade nå og se bort fra sin egen ladetimer. Kabelen må være koblet til og ladestasjonen må levere strøm. Virker bare når 'Tillat ladekommandoer' er på i enhetsinnstillingene (av som standard). Venter til bilen rapporterer lading. Hver kommando vekker bilen (12 V-batteri) og teller mot grensene i enhetsinnstillingene.",
+        "da": "Beder bilen begynde at oplade nu og se bort fra sin egen opladningstimer. Kablet skal være tilsluttet, og ladestationen skal levere strøm. Virker kun, når 'Tillad opladningskommandoer' er slået til i enhedsindstillingerne (slået fra som standard). Venter, indtil bilen rapporterer opladning. Hver kommando vækker bilen (12 V-batteri) og tæller med i grænserne i enhedsindstillingerne.",
+        "pl": "Każe samochodowi zacząć ładowanie teraz, ignorując jego własny harmonogram ładowania. Kabel musi być podłączony, a ładowarka musi dostarczać prąd. Działa tylko, gdy 'Zezwalaj na polecenia ładowania' jest włączone w ustawieniach urządzenia (domyślnie wyłączone). Czeka, aż samochód zgłosi ładowanie. Każde polecenie budzi samochód (akumulator 12 V) i liczy się do limitów w ustawieniach urządzenia.",
+        "ru": "Велит автомобилю начать зарядку сейчас, игнорируя собственный таймер зарядки. Кабель должен быть подключён, а зарядная станция должна подавать ток. Работает только при включённой настройке 'Разрешить команды зарядки' в настройках устройства (по умолчанию выключена). Ждёт, пока автомобиль сообщит о зарядке. Каждая команда будит автомобиль (12-вольтовый аккумулятор) и учитывается в лимитах настроек устройства.",
+        "ko": "차량 자체의 충전 타이머를 무시하고 지금 충전을 시작하도록 합니다. 케이블이 연결되어 있고 충전기가 전력을 공급해야 합니다. 기기 설정에서 '충전 명령 허용'이 켜져 있을 때만 작동합니다(기본값 꺼짐). 차량이 충전을 보고할 때까지 기다립니다. 모든 명령은 차량을 깨우며(12V 배터리) 기기 설정의 한도에 포함됩니다."
       }
     },
     {
@@ -1366,19 +2526,43 @@
         "en": "Set the car's next charge",
         "nl": "De volgende laadbeurt van de auto instellen",
         "de": "Nächstes Laden des Autos einstellen",
-        "fr": "Régler la prochaine charge de la voiture"
+        "fr": "Régler la prochaine charge de la voiture",
+        "it": "Imposta la prossima ricarica dell'auto",
+        "es": "Fijar la próxima carga del coche",
+        "sv": "Ställ in bilens nästa laddning",
+        "no": "Still inn bilens neste lading",
+        "da": "Indstil bilens næste opladning",
+        "pl": "Ustaw następne ładowanie samochodu",
+        "ru": "Задать следующую зарядку автомобиля",
+        "ko": "차량의 다음 충전 설정"
       },
       "titleFormatted": {
         "en": "Set the car's next charge: [[day]] from [[start]], [[type]] until [[end]]",
         "nl": "Volgende laadbeurt van de auto instellen: [[day]] vanaf [[start]], [[type]] tot [[end]]",
         "de": "Nächstes Laden des Autos einstellen: [[day]] ab [[start]], [[type]] bis [[end]]",
-        "fr": "Régler la prochaine charge de la voiture : [[day]] à partir de [[start]], [[type]] jusqu'à [[end]]"
+        "fr": "Régler la prochaine charge de la voiture : [[day]] à partir de [[start]], [[type]] jusqu'à [[end]]",
+        "it": "Imposta la prossima ricarica dell'auto: [[day]] dalle [[start]], [[type]] fino alle [[end]]",
+        "es": "Fijar la próxima carga del coche: [[day]] desde [[start]], [[type]] hasta [[end]]",
+        "sv": "Ställ in bilens nästa laddning: [[day]] från [[start]], [[type]] till [[end]]",
+        "no": "Still inn bilens neste lading: [[day]] fra [[start]], [[type]] til [[end]]",
+        "da": "Indstil bilens næste opladning: [[day]] fra [[start]], [[type]] til [[end]]",
+        "pl": "Ustaw następne ładowanie samochodu: [[day]] od [[start]], [[type]] do [[end]]",
+        "ru": "Задать следующую зарядку автомобиля: [[day]] с [[start]], [[type]] до [[end]]",
+        "ko": "차량의 다음 충전 설정: [[day]] [[start]]부터, [[type]] [[end]]까지"
       },
       "hint": {
         "en": "Sets the car's own next charge time (as in the MyToyota app). Warning: the car then refuses power outside that time, also from a smart charger, and this app cannot delete a car timer - change or delete it in the MyToyota app. Only works when 'Allow charging commands' is on. The car does not confirm it; check the MyToyota app. Each command wakes the car (12 V battery) and counts toward the limits in the device settings.",
         "nl": "Stelt de eigen volgende laadtijd van de auto in (zoals in de MyToyota-app). Let op: de auto weigert dan stroom buiten die tijd, ook van een slimme laadpaal, en deze app kan een laadtimer van de auto niet verwijderen - wijzig of verwijder hem in de MyToyota-app. Werkt alleen als 'Laadopdrachten toestaan' aan staat. De auto bevestigt het niet; kijk in de MyToyota-app. Elke opdracht maakt de auto wakker (12V-accu) en telt mee voor de limieten in de apparaatinstellingen.",
         "de": "Stellt die eigene nächste Ladezeit des Autos ein (wie in der MyToyota-App). Warnung: das Auto verweigert dann Strom außerhalb dieser Zeit, auch von einer intelligenten Wallbox, und diese App kann einen Timer im Auto nicht löschen - ändere oder lösche ihn in der MyToyota-App. Funktioniert nur, wenn 'Ladebefehle erlauben' eingeschaltet ist. Das Auto bestätigt es nicht; prüfe es in der MyToyota-App. Jeder Befehl weckt das Auto (12-V-Batterie) und zählt zu den Grenzen in den Geräteeinstellungen.",
-        "fr": "Règle la prochaine heure de charge propre à la voiture (comme dans l'app MyToyota). Attention : la voiture refuse alors le courant en dehors de cette plage, même d'une borne intelligente, et cette app ne peut pas supprimer une minuterie de la voiture - modifiez-la ou supprimez-la dans l'app MyToyota. Ne fonctionne que si « Autoriser les commandes de charge » est activé. La voiture ne le confirme pas ; vérifiez dans l'app MyToyota. Chaque commande réveille la voiture (batterie 12 V) et compte dans les limites des paramètres de l'appareil."
+        "fr": "Règle la prochaine heure de charge propre à la voiture (comme dans l'app MyToyota). Attention : la voiture refuse alors le courant en dehors de cette plage, même d'une borne intelligente, et cette app ne peut pas supprimer une minuterie de la voiture - modifiez-la ou supprimez-la dans l'app MyToyota. Ne fonctionne que si « Autoriser les commandes de charge » est activé. La voiture ne le confirme pas ; vérifiez dans l'app MyToyota. Chaque commande réveille la voiture (batterie 12 V) et compte dans les limites des paramètres de l'appareil.",
+        "it": "Imposta il prossimo orario di ricarica dell'auto stessa (come nell'app MyToyota). Attenzione: l'auto rifiuta poi la corrente fuori da questo orario, anche da un wallbox intelligente, e questa app non può eliminare un timer nell'auto - modificalo o eliminalo nell'app MyToyota. Funziona solo se 'Consenti comandi di ricarica' è attivo. L'auto non lo conferma; controlla nell'app MyToyota. Ogni comando sveglia l'auto (batteria da 12 V) e conta nei limiti delle impostazioni del dispositivo.",
+        "es": "Fija la próxima hora de carga del propio coche (como en la app MyToyota). Atención: el coche rechaza entonces la corriente fuera de este horario, incluso de un cargador inteligente, y esta app no puede borrar un temporizador del coche - cámbialo o bórralo en la app MyToyota. Solo funciona si 'Permitir comandos de carga' está activado. El coche no lo confirma; compruébalo en la app MyToyota. Cada comando despierta el coche (batería de 12 V) y cuenta en los límites de los ajustes del dispositivo.",
+        "sv": "Ställer in bilens egen nästa laddtid (som i MyToyota-appen). Varning: bilen vägrar då ström utanför denna tid, även från en smart laddbox, och den här appen kan inte ta bort en timer i bilen - ändra eller ta bort den i MyToyota-appen. Fungerar bara när 'Tillåt laddkommandon' är på. Bilen bekräftar det inte; kontrollera i MyToyota-appen. Varje kommando väcker bilen (12 V-batteri) och räknas mot gränserna i enhetsinställningarna.",
+        "no": "Stiller inn bilens egen neste ladetid (som i MyToyota-appen). Advarsel: bilen avviser da strøm utenfor denne tiden, også fra en smart ladeboks, og denne appen kan ikke slette en timer i bilen - endre eller slett den i MyToyota-appen. Virker bare når 'Tillat ladekommandoer' er på. Bilen bekrefter det ikke; sjekk i MyToyota-appen. Hver kommando vekker bilen (12 V-batteri) og teller mot grensene i enhetsinnstillingene.",
+        "da": "Indstiller bilens egen næste opladningstid (som i MyToyota-appen). Advarsel: bilen afviser så strøm uden for dette tidsrum, også fra en smart ladeboks, og denne app kan ikke slette en timer i bilen - ændr eller slet den i MyToyota-appen. Virker kun, når 'Tillad opladningskommandoer' er slået til. Bilen bekræfter det ikke; tjek i MyToyota-appen. Hver kommando vækker bilen (12 V-batteri) og tæller med i grænserne i enhedsindstillingerne.",
+        "pl": "Ustawia własną następną godzinę ładowania samochodu (jak w aplikacji MyToyota). Uwaga: samochód odmawia wtedy prądu poza tym czasem, nawet z inteligentnej ładowarki, a ta aplikacja nie może usunąć harmonogramu w samochodzie - zmień go lub usuń w aplikacji MyToyota. Działa tylko, gdy 'Zezwalaj na polecenia ładowania' jest włączone. Samochód tego nie potwierdza; sprawdź w aplikacji MyToyota. Każde polecenie budzi samochód (akumulator 12 V) i liczy się do limitów w ustawieniach urządzenia.",
+        "ru": "Задаёт собственное следующее время зарядки автомобиля (как в приложении MyToyota). Внимание: автомобиль тогда отказывается от тока вне этого времени, даже от умной зарядной станции, а это приложение не может удалить таймер в автомобиле - измените или удалите его в приложении MyToyota. Работает только при включённой настройке 'Разрешить команды зарядки'. Автомобиль это не подтверждает; проверьте в приложении MyToyota. Каждая команда будит автомобиль (12-вольтовый аккумулятор) и учитывается в лимитах настроек устройства.",
+        "ko": "차량 자체의 다음 충전 시간을 설정합니다(MyToyota 앱과 같음). 주의: 그러면 차량은 이 시간 외에는 스마트 충전기에서도 전력을 거부하며, 이 앱은 차량의 타이머를 삭제할 수 없습니다 - MyToyota 앱에서 변경하거나 삭제하세요. '충전 명령 허용'이 켜져 있을 때만 작동합니다. 차량은 이를 확인하지 않으니 MyToyota 앱에서 확인하세요. 모든 명령은 차량을 깨우며(12V 배터리) 기기 설정의 한도에 포함됩니다."
       },
       "args": [
         {
@@ -1388,7 +2572,15 @@
             "en": "Day",
             "nl": "Dag",
             "de": "Tag",
-            "fr": "Jour"
+            "fr": "Jour",
+            "it": "Giorno",
+            "es": "Día",
+            "sv": "Dag",
+            "no": "Dag",
+            "da": "Dag",
+            "pl": "Dzień",
+            "ru": "День",
+            "ko": "요일"
           },
           "values": [
             {
@@ -1397,7 +2589,15 @@
                 "en": "Monday",
                 "nl": "maandag",
                 "de": "Montag",
-                "fr": "Lundi"
+                "fr": "Lundi",
+                "it": "Lunedì",
+                "es": "Lunes",
+                "sv": "Måndag",
+                "no": "Mandag",
+                "da": "Mandag",
+                "pl": "Poniedziałek",
+                "ru": "Понедельник",
+                "ko": "월요일"
               }
             },
             {
@@ -1406,7 +2606,15 @@
                 "en": "Tuesday",
                 "nl": "dinsdag",
                 "de": "Dienstag",
-                "fr": "Mardi"
+                "fr": "Mardi",
+                "it": "Martedì",
+                "es": "Martes",
+                "sv": "Tisdag",
+                "no": "Tirsdag",
+                "da": "Tirsdag",
+                "pl": "Wtorek",
+                "ru": "Вторник",
+                "ko": "화요일"
               }
             },
             {
@@ -1415,7 +2623,15 @@
                 "en": "Wednesday",
                 "nl": "woensdag",
                 "de": "Mittwoch",
-                "fr": "Mercredi"
+                "fr": "Mercredi",
+                "it": "Mercoledì",
+                "es": "Miércoles",
+                "sv": "Onsdag",
+                "no": "Onsdag",
+                "da": "Onsdag",
+                "pl": "Środa",
+                "ru": "Среда",
+                "ko": "수요일"
               }
             },
             {
@@ -1424,7 +2640,15 @@
                 "en": "Thursday",
                 "nl": "donderdag",
                 "de": "Donnerstag",
-                "fr": "Jeudi"
+                "fr": "Jeudi",
+                "it": "Giovedì",
+                "es": "Jueves",
+                "sv": "Torsdag",
+                "no": "Torsdag",
+                "da": "Torsdag",
+                "pl": "Czwartek",
+                "ru": "Четверг",
+                "ko": "목요일"
               }
             },
             {
@@ -1433,7 +2657,15 @@
                 "en": "Friday",
                 "nl": "vrijdag",
                 "de": "Freitag",
-                "fr": "Vendredi"
+                "fr": "Vendredi",
+                "it": "Venerdì",
+                "es": "Viernes",
+                "sv": "Fredag",
+                "no": "Fredag",
+                "da": "Fredag",
+                "pl": "Piątek",
+                "ru": "Пятница",
+                "ko": "금요일"
               }
             },
             {
@@ -1442,7 +2674,15 @@
                 "en": "Saturday",
                 "nl": "zaterdag",
                 "de": "Samstag",
-                "fr": "Samedi"
+                "fr": "Samedi",
+                "it": "Sabato",
+                "es": "Sábado",
+                "sv": "Lördag",
+                "no": "Lørdag",
+                "da": "Lørdag",
+                "pl": "Sobota",
+                "ru": "Суббота",
+                "ko": "토요일"
               }
             },
             {
@@ -1451,7 +2691,15 @@
                 "en": "Sunday",
                 "nl": "zondag",
                 "de": "Sonntag",
-                "fr": "Dimanche"
+                "fr": "Dimanche",
+                "it": "Domenica",
+                "es": "Domingo",
+                "sv": "Söndag",
+                "no": "Søndag",
+                "da": "Søndag",
+                "pl": "Niedziela",
+                "ru": "Воскресенье",
+                "ko": "일요일"
               }
             }
           ]
@@ -1463,7 +2711,15 @@
             "en": "Start",
             "nl": "Begin",
             "de": "Start",
-            "fr": "Début"
+            "fr": "Début",
+            "it": "Inizio",
+            "es": "Inicio",
+            "sv": "Start",
+            "no": "Start",
+            "da": "Start",
+            "pl": "Początek",
+            "ru": "Начало",
+            "ko": "시작"
           }
         },
         {
@@ -1473,7 +2729,15 @@
             "en": "End",
             "nl": "Einde",
             "de": "Ende",
-            "fr": "Fin"
+            "fr": "Fin",
+            "it": "Fine",
+            "es": "Fin",
+            "sv": "Slut",
+            "no": "Slutt",
+            "da": "Slut",
+            "pl": "Koniec",
+            "ru": "Конец",
+            "ko": "종료"
           },
           "values": [
             {
@@ -1482,7 +2746,15 @@
                 "en": "no end (charge until full)",
                 "nl": "zonder einde (laden tot vol)",
                 "de": "kein Ende (laden bis voll)",
-                "fr": "pas de fin (charger jusqu'au plein)"
+                "fr": "pas de fin (charger jusqu'au plein)",
+                "it": "nessuna fine (carica fino al pieno)",
+                "es": "sin fin (cargar hasta lleno)",
+                "sv": "inget slut (ladda tills full)",
+                "no": "ingen slutt (lad til full)",
+                "da": "ingen slutning (oplad til fuld)",
+                "pl": "bez końca (ładuj do pełna)",
+                "ru": "без окончания (заряжать до полного)",
+                "ko": "종료 없음(완충까지 충전)"
               }
             },
             {
@@ -1491,7 +2763,15 @@
                 "en": "with end time",
                 "nl": "met eindtijd",
                 "de": "mit Endzeit",
-                "fr": "avec heure de fin"
+                "fr": "avec heure de fin",
+                "it": "con ora di fine",
+                "es": "con hora de fin",
+                "sv": "med sluttid",
+                "no": "med sluttid",
+                "da": "med sluttid",
+                "pl": "z godziną końca",
+                "ru": "со временем окончания",
+                "ko": "종료 시간 있음"
               }
             }
           ]
@@ -1503,7 +2783,15 @@
             "en": "End time (used only 'with end time')",
             "nl": "Eindtijd (alleen bij 'met eindtijd')",
             "de": "Endzeit (nur bei 'mit Endzeit' verwendet)",
-            "fr": "Heure de fin (utilisée seulement « avec heure de fin »)"
+            "fr": "Heure de fin (utilisée seulement « avec heure de fin »)",
+            "it": "Ora di fine (usata solo 'con ora di fine')",
+            "es": "Hora de fin (solo se usa 'con hora de fin')",
+            "sv": "Sluttid (används bara 'med sluttid')",
+            "no": "Sluttid (brukes bare 'med sluttid')",
+            "da": "Sluttid (bruges kun 'med sluttid')",
+            "pl": "Godzina końca (używana tylko 'z godziną końca')",
+            "ru": "Время окончания (используется только 'со временем окончания')",
+            "ko": "종료 시간('종료 시간 있음'에서만 사용)"
           }
         }
       ]
@@ -1514,13 +2802,29 @@
         "en": "Get fresh data from the car (wakes it)",
         "nl": "Verse gegevens van de auto vragen (maakt hem wakker)",
         "de": "Neue Daten vom Auto holen (weckt es)",
-        "fr": "Obtenir des données récentes de la voiture (la réveille)"
+        "fr": "Obtenir des données récentes de la voiture (la réveille)",
+        "it": "Ottieni dati aggiornati dall'auto (la sveglia)",
+        "es": "Obtener datos nuevos del coche (lo despierta)",
+        "sv": "Hämta färska data från bilen (väcker den)",
+        "no": "Hent ferske data fra bilen (vekker den)",
+        "da": "Hent friske data fra bilen (vækker den)",
+        "pl": "Pobierz świeże dane z samochodu (budzi go)",
+        "ru": "Получить свежие данные от автомобиля (будит его)",
+        "ko": "차량에서 최신 데이터 가져오기(차량을 깨움)"
       },
       "hint": {
         "en": "Asks the car to send a new report now. The app reads again after 30 seconds; the car can take several minutes to answer, and the next normal read then picks it up. This WAKES THE CAR and costs its 12 V battery. The car may answer with only its battery %, and the range then stays empty, also in the MyToyota app, until its next full report (in the test about 15 minutes later). Only works when 'Allow waking the car for fresh data' is on (off by default) and counts toward the command limits in the device settings. Never use it in a loop.",
         "nl": "Vraagt de auto om nu een nieuwe melding te sturen. De app leest na 30 seconden opnieuw; de auto kan er enkele minuten over doen, en de volgende gewone uitlezing pakt het dan op. Dit MAAKT DE AUTO WAKKER en kost stroom uit de 12V-accu. De auto kan alleen met zijn batterijpercentage antwoorden; de actieradius blijft dan leeg, ook in de MyToyota-app, tot de volgende volledige melding (in de test zo'n 15 minuten later). Werkt alleen als 'Auto wekken voor verse gegevens toestaan' aan staat (standaard uit) en telt mee voor de opdrachtlimieten in de apparaatinstellingen. Gebruik het nooit in een lus.",
         "de": "Bittet das Auto, jetzt eine neue Meldung zu senden. Die App liest nach 30 Sekunden erneut aus; das Auto kann mehrere Minuten für die Antwort brauchen, und das nächste normale Auslesen übernimmt sie dann. Dies WECKT DAS AUTO und belastet seine 12-V-Batterie. Das Auto antwortet eventuell nur mit dem Akkustand in %, und die Reichweite bleibt dann leer, auch in der MyToyota-App, bis zur nächsten vollständigen Meldung (im Test etwa 15 Minuten später). Funktioniert nur, wenn 'Wecken des Autos für neue Daten erlauben' eingeschaltet ist (standardmäßig aus), und zählt zu den Befehlsgrenzen in den Geräteeinstellungen. Nie in einer Schleife verwenden.",
-        "fr": "Demande à la voiture d'envoyer un nouveau rapport maintenant. L'app relit après 30 secondes ; la voiture peut mettre plusieurs minutes à répondre, et la lecture normale suivante le récupère alors. Cela RÉVEILLE LA VOITURE et sollicite sa batterie 12 V. La voiture peut ne répondre qu'avec le niveau de batterie en %, et l'autonomie reste alors vide, aussi dans l'app MyToyota, jusqu'à son prochain rapport complet (dans le test environ 15 minutes plus tard). Ne fonctionne que si « Autoriser le réveil de la voiture pour des données récentes » est activé (désactivé par défaut) et compte dans les limites de commandes des paramètres de l'appareil. Ne jamais l'utiliser en boucle."
+        "fr": "Demande à la voiture d'envoyer un nouveau rapport maintenant. L'app relit après 30 secondes ; la voiture peut mettre plusieurs minutes à répondre, et la lecture normale suivante le récupère alors. Cela RÉVEILLE LA VOITURE et sollicite sa batterie 12 V. La voiture peut ne répondre qu'avec le niveau de batterie en %, et l'autonomie reste alors vide, aussi dans l'app MyToyota, jusqu'à son prochain rapport complet (dans le test environ 15 minutes plus tard). Ne fonctionne que si « Autoriser le réveil de la voiture pour des données récentes » est activé (désactivé par défaut) et compte dans les limites de commandes des paramètres de l'appareil. Ne jamais l'utiliser en boucle.",
+        "it": "Chiede all'auto di inviare ora un nuovo rapporto. L'app legge di nuovo dopo 30 secondi; l'auto può impiegare alcuni minuti a rispondere, e la lettura normale successiva lo raccoglie. Questo SVEGLIA L'AUTO e affatica la sua batteria da 12 V. L'auto potrebbe rispondere solo con la batteria in %, e l'autonomia resta vuota, anche nell'app MyToyota, fino al prossimo rapporto completo (nel test circa 15 minuti dopo). Funziona solo se 'Consenti di svegliare l'auto per dati aggiornati' è attivo (disattivato per impostazione predefinita) e conta nei limiti dei comandi delle impostazioni del dispositivo. Non usarlo mai in un ciclo.",
+        "es": "Pide al coche que envíe ahora un informe nuevo. La app vuelve a leer tras 30 segundos; el coche puede tardar varios minutos en responder, y la siguiente lectura normal lo recoge. Esto DESPIERTA EL COCHE y exige a su batería de 12 V. El coche puede responder solo con la batería en %, y la autonomía queda vacía, también en la app MyToyota, hasta su siguiente informe completo (en la prueba unos 15 minutos después). Solo funciona si 'Permitir despertar el coche para datos nuevos' está activado (desactivado por defecto) y cuenta en los límites de comandos de los ajustes del dispositivo. No lo uses nunca en un bucle.",
+        "sv": "Ber bilen skicka en ny rapport nu. Appen läser igen efter 30 sekunder; bilen kan behöva flera minuter för att svara, och nästa vanliga avläsning tar då upp den. Detta VÄCKER BILEN och belastar dess 12 V-batteri. Bilen kan svara med bara batteriets %, och räckvidden förblir då tom, även i MyToyota-appen, till nästa fullständiga rapport (i testet cirka 15 minuter senare). Fungerar bara när 'Tillåt att väcka bilen för färska data' är på (av som standard) och räknas mot kommandogränserna i enhetsinställningarna. Använd det aldrig i en loop.",
+        "no": "Ber bilen sende en ny rapport nå. Appen leser igjen etter 30 sekunder; bilen kan bruke flere minutter på å svare, og neste vanlige avlesning fanger den da opp. Dette VEKKER BILEN og belaster 12 V-batteriet. Bilen kan svare med bare batteriets %, og rekkevidden forblir da tom, også i MyToyota-appen, til neste fullstendige rapport (i testen omtrent 15 minutter senere). Virker bare når 'Tillat å vekke bilen for ferske data' er på (av som standard) og teller mot kommandogrensene i enhetsinnstillingene. Bruk det aldri i en løkke.",
+        "da": "Beder bilen sende en ny rapport nu. Appen læser igen efter 30 sekunder; bilen kan bruge flere minutter på at svare, og den næste normale aflæsning opfanger den så. Dette VÆKKER BILEN og belaster dens 12 V-batteri. Bilen svarer måske kun med batteriets %, og rækkevidden forbliver så tom, også i MyToyota-appen, indtil næste fulde rapport (i testen ca. 15 minutter senere). Virker kun, når 'Tillad at vække bilen for friske data' er slået til (slået fra som standard), og tæller med i kommandogrænserne i enhedsindstillingerne. Brug det aldrig i en løkke.",
+        "pl": "Prosi samochód o wysłanie nowego raportu teraz. Aplikacja odczytuje ponownie po 30 sekundach; samochód może potrzebować kilku minut na odpowiedź, a następny zwykły odczyt ją przechwyci. To BUDZI SAMOCHÓD i obciąża jego akumulator 12 V. Samochód może odpowiedzieć tylko poziomem baterii w %, a zasięg pozostaje wtedy pusty, także w aplikacji MyToyota, do następnego pełnego raportu (w teście około 15 minut później). Działa tylko, gdy 'Zezwalaj na budzenie samochodu po świeże dane' jest włączone (domyślnie wyłączone), i liczy się do limitów poleceń w ustawieniach urządzenia. Nigdy nie używaj tego w pętli.",
+        "ru": "Просит автомобиль отправить новый отчёт сейчас. Приложение читает снова через 30 секунд; автомобилю может понадобиться несколько минут на ответ, и следующее обычное чтение его подхватит. Это БУДИТ АВТОМОБИЛЬ и нагружает его 12-вольтовый аккумулятор. Автомобиль может ответить только уровнем заряда в %, и запас хода тогда остаётся пустым, также в приложении MyToyota, до следующего полного отчёта (в тесте примерно через 15 минут). Работает только при включённой настройке 'Разрешить будить автомобиль для свежих данных' (по умолчанию выключена) и учитывается в лимитах команд в настройках устройства. Никогда не используйте это в цикле.",
+        "ko": "차량에 지금 새 보고를 보내도록 요청합니다. 앱은 30초 후에 다시 읽습니다. 차량이 응답하는 데 몇 분이 걸릴 수 있으며, 다음 일반 읽기에서 반영됩니다. 이 작업은 차량을 깨우며 12V 배터리에 부담을 줍니다. 차량이 배터리 %만 응답할 수 있으며, 그러면 주행 가능 거리는 다음 전체 보고까지(테스트에서는 약 15분 후) MyToyota 앱에서도 비어 있습니다. '최신 데이터를 위해 차량 깨우기 허용'이 켜져 있을 때만 작동하며(기본값 꺼짐) 기기 설정의 명령 한도에 포함됩니다. 절대 반복 실행하지 마세요."
       }
     },
     {
@@ -1529,13 +2833,29 @@
         "en": "Read the car now",
         "nl": "De auto nu uitlezen",
         "de": "Auto jetzt auslesen",
-        "fr": "Lire la voiture maintenant"
+        "fr": "Lire la voiture maintenant",
+        "it": "Leggi l'auto ora",
+        "es": "Leer el coche ahora",
+        "sv": "Läs bilen nu",
+        "no": "Les bilen nå",
+        "da": "Læs bilen nu",
+        "pl": "Odczytaj samochód teraz",
+        "ru": "Прочитать автомобиль сейчас",
+        "ko": "지금 차량 읽기"
       },
       "hint": {
         "en": "Asks the Toyota cloud for the car's last report right away. Read only: the car is not woken up and nothing in the car changes.",
         "nl": "Vraagt de Toyota-cloud meteen om de laatste melding van de auto. Alleen uitlezen: de auto wordt niet gewekt en er verandert niets in de auto.",
         "de": "Fragt die Toyota-Cloud sofort nach der letzten Meldung des Autos. Nur lesen: das Auto wird nicht geweckt und im Auto ändert sich nichts.",
-        "fr": "Demande immédiatement au cloud Toyota le dernier rapport de la voiture. Lecture seule : la voiture n'est pas réveillée et rien ne change dans la voiture."
+        "fr": "Demande immédiatement au cloud Toyota le dernier rapport de la voiture. Lecture seule : la voiture n'est pas réveillée et rien ne change dans la voiture.",
+        "it": "Chiede subito al cloud Toyota l'ultimo rapporto dell'auto. Solo lettura: l'auto non viene svegliata e nell'auto non cambia nulla.",
+        "es": "Pide al instante a la nube de Toyota el último informe del coche. Solo lectura: el coche no se despierta y no cambia nada en el coche.",
+        "sv": "Frågar Toyota-molnet direkt efter bilens senaste rapport. Endast läsning: bilen väcks inte och inget ändras i bilen.",
+        "no": "Spør Toyota-skyen med en gang om bilens siste rapport. Bare lesing: bilen vekkes ikke og ingenting endres i bilen.",
+        "da": "Spørger straks Toyota-skyen om bilens seneste rapport. Kun læsning: bilen vækkes ikke, og intet ændres i bilen.",
+        "pl": "Od razu pyta chmurę Toyoty o ostatni raport samochodu. Tylko odczyt: samochód nie jest budzony i nic się w nim nie zmienia.",
+        "ru": "Сразу запрашивает у облака Toyota последний отчёт автомобиля. Только чтение: автомобиль не будится и в нём ничего не меняется.",
+        "ko": "Toyota 클라우드에 차량의 마지막 보고를 즉시 요청합니다. 읽기 전용: 차량을 깨우지 않으며 차량에서는 아무것도 바뀌지 않습니다."
       }
     },
     {
@@ -1544,19 +2864,43 @@
         "en": "Read the car every",
         "nl": "De auto uitlezen elke",
         "de": "Auto auslesen alle",
-        "fr": "Lire la voiture toutes les"
+        "fr": "Lire la voiture toutes les",
+        "it": "Leggi l'auto ogni",
+        "es": "Leer el coche cada",
+        "sv": "Läs bilen var",
+        "no": "Les bilen hvert",
+        "da": "Læs bilen hver",
+        "pl": "Odczytuj samochód co",
+        "ru": "Читать автомобиль каждые",
+        "ko": "차량 읽기 간격"
       },
       "titleFormatted": {
         "en": "Read the car every [[minutes]] minutes",
         "nl": "De auto elke [[minutes]] minuten uitlezen",
         "de": "Auto alle [[minutes]] Minuten auslesen",
-        "fr": "Lire la voiture toutes les [[minutes]] minutes"
+        "fr": "Lire la voiture toutes les [[minutes]] minutes",
+        "it": "Leggi l'auto ogni [[minutes]] minuti",
+        "es": "Leer el coche cada [[minutes]] minutos",
+        "sv": "Läs bilen var [[minutes]]:e minut",
+        "no": "Les bilen hvert [[minutes]]. minutt",
+        "da": "Læs bilen hvert [[minutes]]. minut",
+        "pl": "Odczytuj samochód co [[minutes]] min",
+        "ru": "Читать автомобиль каждые [[minutes]] мин",
+        "ko": "[[minutes]]분마다 차량 읽기"
       },
       "hint": {
         "en": "Changes the device setting 'Read every' (15-240 minutes), for example less often at night. Reading never wakes the car.",
         "nl": "Wijzigt de apparaatinstelling 'Uitlezen elke' (15-240 minuten), bijvoorbeeld minder vaak 's nachts. Uitlezen maakt de auto nooit wakker.",
         "de": "Ändert die Geräteeinstellung 'Auslesen alle' (15-240 Minuten), zum Beispiel nachts seltener. Das Auslesen weckt das Auto nie.",
-        "fr": "Modifie le paramètre de l'appareil « Lire toutes les » (15-240 minutes), par exemple moins souvent la nuit. La lecture ne réveille jamais la voiture."
+        "fr": "Modifie le paramètre de l'appareil « Lire toutes les » (15-240 minutes), par exemple moins souvent la nuit. La lecture ne réveille jamais la voiture.",
+        "it": "Cambia l'impostazione del dispositivo 'Leggi ogni' (15-240 minuti), per esempio meno spesso di notte. La lettura non sveglia mai l'auto.",
+        "es": "Cambia el ajuste del dispositivo 'Leer cada' (15-240 minutos), por ejemplo con menos frecuencia de noche. La lectura nunca despierta el coche.",
+        "sv": "Ändrar enhetsinställningen 'Läs var' (15-240 minuter), till exempel mer sällan på natten. Avläsning väcker aldrig bilen.",
+        "no": "Endrer enhetsinnstillingen 'Les hvert' (15-240 minutter), for eksempel sjeldnere om natten. Avlesning vekker aldri bilen.",
+        "da": "Ændrer enhedsindstillingen 'Læs hver' (15-240 minutter), for eksempel sjældnere om natten. Aflæsning vækker aldrig bilen.",
+        "pl": "Zmienia ustawienie urządzenia 'Odczyt co' (15-240 minut), na przykład rzadziej w nocy. Odczyt nigdy nie budzi samochodu.",
+        "ru": "Изменяет настройку устройства 'Читать каждые' (15-240 минут), например реже ночью. Чтение никогда не будит автомобиль.",
+        "ko": "기기 설정 '읽기 간격'(15-240분)을 변경합니다. 예를 들어 밤에는 덜 자주 읽게 할 수 있습니다. 읽기는 차량을 절대 깨우지 않습니다."
       },
       "args": [
         {
@@ -1569,13 +2913,29 @@
             "en": "15",
             "nl": "15",
             "de": "15",
-            "fr": "15"
+            "fr": "15",
+            "it": "15",
+            "es": "15",
+            "sv": "15",
+            "no": "15",
+            "da": "15",
+            "pl": "15",
+            "ru": "15",
+            "ko": "15"
           },
           "title": {
             "en": "Minutes",
             "nl": "Minuten",
             "de": "Minuten",
-            "fr": "Minutes"
+            "fr": "Minutes",
+            "it": "Minuti",
+            "es": "Minutos",
+            "sv": "Minuter",
+            "no": "Minutter",
+            "da": "Minutter",
+            "pl": "Minuty",
+            "ru": "Минуты",
+            "ko": "분"
           }
         }
       ]
@@ -1586,19 +2946,43 @@
         "en": "Check the locks every",
         "nl": "De sloten controleren elke",
         "de": "Schlösser prüfen alle",
-        "fr": "Vérifier les serrures toutes les"
+        "fr": "Vérifier les serrures toutes les",
+        "it": "Controlla le serrature ogni",
+        "es": "Comprobar los cierres cada",
+        "sv": "Kontrollera låsen var",
+        "no": "Sjekk låsene hvert",
+        "da": "Tjek låsene hver",
+        "pl": "Sprawdzaj zamki co",
+        "ru": "Проверять замки каждые",
+        "ko": "잠금 확인 간격"
       },
       "titleFormatted": {
         "en": "Check the locks every [[minutes]] minutes",
         "nl": "De sloten elke [[minutes]] minuten controleren",
         "de": "Schlösser alle [[minutes]] Minuten prüfen",
-        "fr": "Vérifier les serrures toutes les [[minutes]] minutes"
+        "fr": "Vérifier les serrures toutes les [[minutes]] minutes",
+        "it": "Controlla le serrature ogni [[minutes]] minuti",
+        "es": "Comprobar los cierres cada [[minutes]] minutos",
+        "sv": "Kontrollera låsen var [[minutes]]:e minut",
+        "no": "Sjekk låsene hvert [[minutes]]. minutt",
+        "da": "Tjek låsene hvert [[minutes]]. minut",
+        "pl": "Sprawdzaj zamki co [[minutes]] min",
+        "ru": "Проверять замки каждые [[minutes]] мин",
+        "ko": "[[minutes]]분마다 잠금 확인"
       },
       "hint": {
         "en": "Changes the device setting 'Lock check every' (1-15 minutes). The lock check reads the car's last report; it never wakes the car.",
         "nl": "Wijzigt de apparaatinstelling 'Slotcontrole elke' (1-15 minuten). De slotcontrole leest de laatste melding van de auto; die maakt de auto nooit wakker.",
         "de": "Ändert die Geräteeinstellung 'Schlossprüfung alle' (1-15 Minuten). Die Schlossprüfung liest die letzte Meldung des Autos; sie weckt das Auto nie.",
-        "fr": "Modifie le paramètre de l'appareil « Vérification des serrures toutes les » (1-15 minutes). La vérification lit le dernier rapport de la voiture ; elle ne réveille jamais la voiture."
+        "fr": "Modifie le paramètre de l'appareil « Vérification des serrures toutes les » (1-15 minutes). La vérification lit le dernier rapport de la voiture ; elle ne réveille jamais la voiture.",
+        "it": "Cambia l'impostazione del dispositivo 'Controllo serrature ogni' (1-15 minuti). Il controllo delle serrature legge l'ultimo rapporto dell'auto; non sveglia mai l'auto.",
+        "es": "Cambia el ajuste del dispositivo 'Comprobar cierres cada' (1-15 minutos). La comprobación de cierres lee el último informe del coche; nunca despierta el coche.",
+        "sv": "Ändrar enhetsinställningen 'Låskontroll var' (1-15 minuter). Låskontrollen läser bilens senaste rapport; den väcker aldrig bilen.",
+        "no": "Endrer enhetsinnstillingen 'Låskontroll hvert' (1-15 minutter). Låskontrollen leser bilens siste rapport; den vekker aldri bilen.",
+        "da": "Ændrer enhedsindstillingen 'Låsetjek hver' (1-15 minutter). Låsetjekket læser bilens seneste rapport; det vækker aldrig bilen.",
+        "pl": "Zmienia ustawienie urządzenia 'Sprawdzanie zamków co' (1-15 minut). Sprawdzanie zamków odczytuje ostatni raport samochodu; nigdy go nie budzi.",
+        "ru": "Изменяет настройку устройства 'Проверка замков каждые' (1-15 минут). Проверка замков читает последний отчёт автомобиля; она никогда не будит автомобиль.",
+        "ko": "기기 설정 '잠금 확인 간격'(1-15분)을 변경합니다. 잠금 확인은 차량의 마지막 보고를 읽으며, 차량을 절대 깨우지 않습니다."
       },
       "args": [
         {
@@ -1611,13 +2995,29 @@
             "en": "1",
             "nl": "1",
             "de": "1",
-            "fr": "1"
+            "fr": "1",
+            "it": "1",
+            "es": "1",
+            "sv": "1",
+            "no": "1",
+            "da": "1",
+            "pl": "1",
+            "ru": "1",
+            "ko": "1"
           },
           "title": {
             "en": "Minutes",
             "nl": "Minuten",
             "de": "Minuten",
-            "fr": "Minutes"
+            "fr": "Minutes",
+            "it": "Minuti",
+            "es": "Minutos",
+            "sv": "Minuter",
+            "no": "Minutter",
+            "da": "Minutter",
+            "pl": "Minuty",
+            "ru": "Минуты",
+            "ko": "분"
           }
         }
       ]

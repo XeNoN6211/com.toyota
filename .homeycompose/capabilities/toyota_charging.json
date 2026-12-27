@@ -4,7 +4,15 @@
     "en": "Charging",
     "nl": "Laden",
     "de": "Lädt",
-    "fr": "En charge"
+    "fr": "En charge",
+    "it": "In carica",
+    "es": "Cargando",
+    "sv": "Laddar",
+    "no": "Lader",
+    "da": "Oplader",
+    "pl": "Ładowanie",
+    "ru": "Заряжается",
+    "ko": "충전 중"
   },
   "getable": true,
   "setable": false,
@@ -14,13 +22,29 @@
     "en": "Charging started",
     "nl": "Laden begonnen",
     "de": "Laden gestartet",
-    "fr": "Charge démarrée"
+    "fr": "Charge démarrée",
+    "it": "Ricarica avviata",
+    "es": "Carga iniciada",
+    "sv": "Laddning startade",
+    "no": "Lading startet",
+    "da": "Opladning startede",
+    "pl": "Ładowanie rozpoczęte",
+    "ru": "Зарядка началась",
+    "ko": "충전 시작됨"
   },
   "insightsTitleFalse": {
     "en": "Charging stopped",
     "nl": "Laden gestopt",
     "de": "Laden gestoppt",
-    "fr": "Charge arrêtée"
+    "fr": "Charge arrêtée",
+    "it": "Ricarica fermata",
+    "es": "Carga detenida",
+    "sv": "Laddning stoppades",
+    "no": "Lading stoppet",
+    "da": "Opladning stoppede",
+    "pl": "Ładowanie zatrzymane",
+    "ru": "Зарядка остановлена",
+    "ko": "충전 중지됨"
   },
   "icon": "/assets/capabilities/charging.svg"
 }

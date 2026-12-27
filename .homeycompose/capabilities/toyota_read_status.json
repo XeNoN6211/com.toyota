@@ -4,7 +4,15 @@
     "en": "Last read",
     "nl": "Laatst uitgelezen",
     "de": "Zuletzt ausgelesen",
-    "fr": "Dernière lecture"
+    "fr": "Dernière lecture",
+    "it": "Ultima lettura",
+    "es": "Última lectura",
+    "sv": "Senast läst",
+    "no": "Sist lest",
+    "da": "Sidst læst",
+    "pl": "Ostatni odczyt",
+    "ru": "Последнее чтение",
+    "ko": "마지막 읽기"
   },
   "getable": true,
   "setable": false,

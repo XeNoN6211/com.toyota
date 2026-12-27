@@ -5,7 +5,15 @@
     "nl": "Claxonneren",
     "et": "Anna signaali",
     "de": "Hupen",
-    "fr": "Klaxonner"
+    "fr": "Klaxonner",
+    "it": "Suona il clacson",
+    "es": "Tocar el claxon",
+    "sv": "Tuta",
+    "no": "Tut med hornet",
+    "da": "Dyt med hornet",
+    "pl": "Użyj klaksonu",
+    "ru": "Подать звуковой сигнал",
+    "ko": "경적 울리기"
   },
   "getable": false,
   "setable": true,

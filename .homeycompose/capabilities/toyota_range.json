@@ -4,13 +4,29 @@
     "en": "Range",
     "nl": "Actieradius",
     "de": "Reichweite",
-    "fr": "Autonomie"
+    "fr": "Autonomie",
+    "it": "Autonomia",
+    "es": "Autonomía",
+    "sv": "Räckvidd",
+    "no": "Rekkevidde",
+    "da": "Rækkevidde",
+    "pl": "Zasięg",
+    "ru": "Запас хода",
+    "ko": "주행 가능 거리"
   },
   "units": {
     "en": "km",
     "nl": "km",
     "de": "km",
-    "fr": "km"
+    "fr": "km",
+    "it": "km",
+    "es": "km",
+    "sv": "km",
+    "no": "km",
+    "da": "km",
+    "pl": "km",
+    "ru": "км",
+    "ko": "km"
   },
   "decimals": 0,
   "getable": true,

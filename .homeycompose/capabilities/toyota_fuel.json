@@ -4,13 +4,29 @@
     "en": "Fuel level",
     "nl": "Brandstof",
     "de": "Kraftstoffstand",
-    "fr": "Niveau de carburant"
+    "fr": "Niveau de carburant",
+    "it": "Livello carburante",
+    "es": "Nivel de combustible",
+    "sv": "Bränslenivå",
+    "no": "Drivstoffnivå",
+    "da": "Brændstofniveau",
+    "pl": "Poziom paliwa",
+    "ru": "Уровень топлива",
+    "ko": "연료량"
   },
   "units": {
     "en": "%",
     "nl": "%",
     "de": "%",
-    "fr": "%"
+    "fr": "%",
+    "it": "%",
+    "es": "%",
+    "sv": "%",
+    "no": "%",
+    "da": "%",
+    "pl": "%",
+    "ru": "%",
+    "ko": "%"
   },
   "decimals": 0,
   "min": 0,

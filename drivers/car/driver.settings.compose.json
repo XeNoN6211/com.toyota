@@ -5,7 +5,15 @@
       "en": "MyToyota account",
       "nl": "MyToyota-account",
       "de": "MyToyota-Konto",
-      "fr": "Compte MyToyota"
+      "fr": "Compte MyToyota",
+      "it": "Account MyToyota",
+      "es": "Cuenta MyToyota",
+      "sv": "MyToyota-konto",
+      "no": "MyToyota-konto",
+      "da": "MyToyota-konto",
+      "pl": "Konto MyToyota",
+      "ru": "Учётная запись MyToyota",
+      "ko": "MyToyota 계정"
     },
     "children": [
       {
@@ -15,14 +23,30 @@
           "en": "E-mail address",
           "nl": "E-mailadres",
           "de": "E-Mail-Adresse",
-          "fr": "Adresse e-mail"
+          "fr": "Adresse e-mail",
+          "it": "Indirizzo e-mail",
+          "es": "Correo electrónico",
+          "sv": "E-postadress",
+          "no": "E-postadresse",
+          "da": "E-mailadresse",
+          "pl": "Adres e-mail",
+          "ru": "Адрес электронной почты",
+          "ko": "이메일 주소"
         },
         "value": "",
         "hint": {
           "en": "The MyToyota account this car reads with. The app keeps only Toyota's login tokens, not your password. To log in again or use another account, choose Repair for this device.",
           "nl": "Het MyToyota-account waarmee deze auto uitgelezen wordt. De app bewaart alleen de logintokens van Toyota, niet je wachtwoord. Om opnieuw in te loggen of een ander account te gebruiken, kies je Repareren bij dit apparaat.",
           "de": "Das MyToyota-Konto, mit dem dieses Auto ausgelesen wird. Die App speichert nur Toyotas Anmelde-Tokens, nicht dein Passwort. Um dich erneut anzumelden oder ein anderes Konto zu verwenden, wähle Reparieren für dieses Gerät.",
-          "fr": "Le compte MyToyota avec lequel cette voiture est lue. L'app ne conserve que les jetons de connexion de Toyota, pas votre mot de passe. Pour vous reconnecter ou utiliser un autre compte, choisissez Réparer pour cet appareil."
+          "fr": "Le compte MyToyota avec lequel cette voiture est lue. L'app ne conserve que les jetons de connexion de Toyota, pas votre mot de passe. Pour vous reconnecter ou utiliser un autre compte, choisissez Réparer pour cet appareil.",
+          "it": "L'account MyToyota con cui viene letta quest'auto. L'app conserva solo i token di accesso di Toyota, non la tua password. Per accedere di nuovo o usare un altro account, scegli Ripara per questo dispositivo.",
+          "es": "La cuenta MyToyota con la que se lee este coche. La app solo guarda los tokens de inicio de sesión de Toyota, no tu contraseña. Para iniciar sesión de nuevo o usar otra cuenta, elige Reparar para este dispositivo.",
+          "sv": "MyToyota-kontot som denna bil läses med. Appen sparar bara Toyotas inloggningstokens, inte ditt lösenord. För att logga in igen eller använda ett annat konto, välj Reparera för denna enhet.",
+          "no": "MyToyota-kontoen denne bilen leses med. Appen lagrer bare Toyotas innloggingstokener, ikke passordet ditt. For å logge inn igjen eller bruke en annen konto, velg Reparer for denne enheten.",
+          "da": "Den MyToyota-konto, bilen læses med. Appen gemmer kun Toyotas login-tokens, ikke din adgangskode. For at logge ind igen eller bruge en anden konto skal du vælge Reparer for denne enhed.",
+          "pl": "Konto MyToyota, którym ten samochód jest odczytywany. Aplikacja przechowuje tylko tokeny logowania Toyoty, nie Twoje hasło. Aby zalogować się ponownie lub użyć innego konta, wybierz Napraw dla tego urządzenia.",
+          "ru": "Учётная запись MyToyota, через которую читается этот автомобиль. Приложение хранит только токены входа Toyota, а не ваш пароль. Чтобы войти снова или использовать другую учётную запись, выберите Восстановить для этого устройства.",
+          "ko": "이 차량을 읽는 MyToyota 계정입니다. 앱은 비밀번호가 아니라 Toyota의 로그인 토큰만 저장합니다. 다시 로그인하거나 다른 계정을 사용하려면 이 기기에서 복구를 선택하세요."
         }
       }
     ]
@@ -33,7 +57,15 @@
       "en": "Reading",
       "nl": "Uitlezen",
       "de": "Auslesen",
-      "fr": "Lecture"
+      "fr": "Lecture",
+      "it": "Lettura",
+      "es": "Lectura",
+      "sv": "Avläsning",
+      "no": "Avlesning",
+      "da": "Aflæsning",
+      "pl": "Odczyt",
+      "ru": "Чтение",
+      "ko": "읽기"
     },
     "children": [
       {
@@ -43,7 +75,15 @@
           "en": "Read every",
           "nl": "Uitlezen elke",
           "de": "Auslesen alle",
-          "fr": "Lire toutes les"
+          "fr": "Lire toutes les",
+          "it": "Leggi ogni",
+          "es": "Leer cada",
+          "sv": "Läs var",
+          "no": "Les hvert",
+          "da": "Læs hver",
+          "pl": "Odczyt co",
+          "ru": "Читать каждые",
+          "ko": "읽기 간격"
         },
         "value": 15,
         "min": 15,
@@ -52,13 +92,29 @@
           "en": "min",
           "nl": "min",
           "de": "min",
-          "fr": "min"
+          "fr": "min",
+          "it": "min",
+          "es": "min",
+          "sv": "min",
+          "no": "min",
+          "da": "min",
+          "pl": "min",
+          "ru": "мин",
+          "ko": "분"
         },
         "hint": {
           "en": "How often the app asks the Toyota cloud for the car's last report. The car itself is never woken up.",
           "nl": "Hoe vaak de app de Toyota-cloud om de laatste melding van de auto vraagt. De auto zelf wordt nooit gewekt.",
           "de": "Wie oft die App die Toyota-Cloud nach der letzten Meldung des Autos fragt. Das Auto selbst wird nie geweckt.",
-          "fr": "Fréquence à laquelle l'app demande au cloud Toyota le dernier rapport de la voiture. La voiture elle-même n'est jamais réveillée."
+          "fr": "Fréquence à laquelle l'app demande au cloud Toyota le dernier rapport de la voiture. La voiture elle-même n'est jamais réveillée.",
+          "it": "Quanto spesso l'app chiede al cloud Toyota l'ultimo rapporto dell'auto. L'auto stessa non viene mai svegliata.",
+          "es": "Con qué frecuencia la app pide a la nube de Toyota el último informe del coche. El propio coche nunca se despierta.",
+          "sv": "Hur ofta appen frågar Toyota-molnet efter bilens senaste rapport. Bilen själv väcks aldrig.",
+          "no": "Hvor ofte appen spør Toyota-skyen om bilens siste rapport. Bilen selv vekkes aldri.",
+          "da": "Hvor ofte appen spørger Toyota-skyen om bilens seneste rapport. Bilen selv vækkes aldrig.",
+          "pl": "Jak często aplikacja pyta chmurę Toyoty o ostatni raport samochodu. Sam samochód nigdy nie jest budzony.",
+          "ru": "Как часто приложение запрашивает у облака Toyota последний отчёт автомобиля. Сам автомобиль никогда не будится.",
+          "ko": "앱이 Toyota 클라우드에 차량의 마지막 보고를 요청하는 빈도입니다. 차량 자체는 절대 깨우지 않습니다."
         }
       },
       {
@@ -68,7 +124,15 @@
           "en": "Lock check every",
           "nl": "Slotcontrole elke",
           "de": "Schlossprüfung alle",
-          "fr": "Vérification des serrures toutes les"
+          "fr": "Vérification des serrures toutes les",
+          "it": "Controllo serrature ogni",
+          "es": "Comprobar cierres cada",
+          "sv": "Låskontroll var",
+          "no": "Låskontroll hvert",
+          "da": "Låsetjek hver",
+          "pl": "Sprawdzanie zamków co",
+          "ru": "Проверка замков каждые",
+          "ko": "잠금 확인 간격"
         },
         "value": 1,
         "min": 1,
@@ -77,13 +141,29 @@
           "en": "min",
           "nl": "min",
           "de": "min",
-          "fr": "min"
+          "fr": "min",
+          "it": "min",
+          "es": "min",
+          "sv": "min",
+          "no": "min",
+          "da": "min",
+          "pl": "min",
+          "ru": "мин",
+          "ko": "분"
         },
         "hint": {
           "en": "How often the app checks only the locks, doors and windows, between the full reads. This is a small read of the car's last report; the car is never woken up. Changes still show only after the car has reported them.",
           "nl": "Hoe vaak de app tussen de volledige uitlezingen alleen de sloten, portieren en ramen controleert. Dit is een kleine uitlezing van de laatste melding van de auto; de auto wordt nooit gewekt. Wijzigingen zie je pas nadat de auto ze gemeld heeft.",
           "de": "Wie oft die App zwischen den vollständigen Auslesungen nur die Schlösser, Türen und Fenster prüft. Dies ist ein kleines Auslesen der letzten Meldung des Autos; das Auto wird nie geweckt. Änderungen erscheinen erst, nachdem das Auto sie gemeldet hat.",
-          "fr": "Fréquence à laquelle l'app vérifie seulement les serrures, portes et vitres, entre les lectures complètes. C'est une petite lecture du dernier rapport de la voiture ; la voiture n'est jamais réveillée. Les changements n'apparaissent qu'après que la voiture les a signalés."
+          "fr": "Fréquence à laquelle l'app vérifie seulement les serrures, portes et vitres, entre les lectures complètes. C'est une petite lecture du dernier rapport de la voiture ; la voiture n'est jamais réveillée. Les changements n'apparaissent qu'après que la voiture les a signalés.",
+          "it": "Quanto spesso l'app controlla solo serrature, porte e finestrini, tra le letture complete. È una piccola lettura dell'ultimo rapporto dell'auto; l'auto non viene mai svegliata. Le modifiche appaiono solo dopo che l'auto le ha segnalate.",
+          "es": "Con qué frecuencia la app comprueba solo cierres, puertas y ventanillas, entre las lecturas completas. Es una pequeña lectura del último informe del coche; el coche nunca se despierta. Los cambios solo aparecen después de que el coche los haya informado.",
+          "sv": "Hur ofta appen kontrollerar bara lås, dörrar och fönster, mellan de fullständiga avläsningarna. Det är en liten avläsning av bilens senaste rapport; bilen väcks aldrig. Ändringar syns först efter att bilen har rapporterat dem.",
+          "no": "Hvor ofte appen bare sjekker låser, dører og vinduer, mellom de fullstendige avlesningene. Dette er en liten avlesning av bilens siste rapport; bilen vekkes aldri. Endringer vises først etter at bilen har rapportert dem.",
+          "da": "Hvor ofte appen kun tjekker låse, døre og vinduer mellem de fulde aflæsninger. Det er en lille aflæsning af bilens seneste rapport; bilen vækkes aldrig. Ændringer vises først, efter at bilen har rapporteret dem.",
+          "pl": "Jak często aplikacja sprawdza tylko zamki, drzwi i szyby między pełnymi odczytami. To mały odczyt ostatniego raportu samochodu; samochód nigdy nie jest budzony. Zmiany pojawiają się dopiero po zgłoszeniu ich przez samochód.",
+          "ru": "Как часто приложение проверяет только замки, двери и окна между полными чтениями. Это небольшое чтение последнего отчёта автомобиля; автомобиль никогда не будится. Изменения появляются только после того, как автомобиль о них сообщил.",
+          "ko": "전체 읽기 사이에 앱이 잠금, 문, 창문만 확인하는 빈도입니다. 차량의 마지막 보고를 짧게 읽는 것으로, 차량을 절대 깨우지 않습니다. 변경 사항은 차량이 보고한 후에만 표시됩니다."
         }
       },
       {
@@ -93,7 +173,15 @@
           "en": "At home within",
           "nl": "Thuis binnen",
           "de": "Zu Hause innerhalb von",
-          "fr": "À la maison dans un rayon de"
+          "fr": "À la maison dans un rayon de",
+          "it": "A casa entro",
+          "es": "En casa dentro de",
+          "sv": "Hemma inom",
+          "no": "Hjemme innenfor",
+          "da": "Hjemme inden for",
+          "pl": "W domu w promieniu",
+          "ru": "Дома в радиусе",
+          "ko": "집 범위"
         },
         "value": 150,
         "min": 25,
@@ -102,13 +190,29 @@
           "en": "m",
           "nl": "m",
           "de": "m",
-          "fr": "m"
+          "fr": "m",
+          "it": "m",
+          "es": "m",
+          "sv": "m",
+          "no": "m",
+          "da": "m",
+          "pl": "m",
+          "ru": "м",
+          "ko": "m"
         },
         "hint": {
           "en": "The car counts as at home when its last parked position is within this distance of your Homey's location. When the car sends no position, the last known value stays (the tag 'Position known' is then no).",
           "nl": "De auto telt als thuis als zijn laatste parkeerplek binnen deze afstand van de locatie van je Homey ligt. Stuurt de auto geen positie, dan blijft de laatst bekende waarde staan (de tag 'Positie bekend' is dan nee).",
           "de": "Das Auto gilt als zu Hause, wenn seine letzte Parkposition innerhalb dieser Entfernung vom Standort deines Homey liegt. Sendet das Auto keine Position, bleibt der zuletzt bekannte Wert (der Tag 'Position bekannt' ist dann nein).",
-          "fr": "La voiture est considérée à la maison lorsque sa dernière position de stationnement se trouve à cette distance de l'emplacement de votre Homey. Si la voiture n'envoie pas de position, la dernière valeur connue reste (le tag « Position connue » vaut alors non)."
+          "fr": "La voiture est considérée à la maison lorsque sa dernière position de stationnement se trouve à cette distance de l'emplacement de votre Homey. Si la voiture n'envoie pas de position, la dernière valeur connue reste (le tag « Position connue » vaut alors non).",
+          "it": "L'auto conta come a casa quando la sua ultima posizione di parcheggio è entro questa distanza dalla posizione del tuo Homey. Se l'auto non invia una posizione, resta l'ultimo valore noto (il tag 'Posizione nota' è allora no).",
+          "es": "El coche cuenta como en casa cuando su última posición de aparcamiento está a esta distancia de la ubicación de tu Homey. Si el coche no envía posición, se mantiene el último valor conocido (la etiqueta 'Posición conocida' es entonces no).",
+          "sv": "Bilen räknas som hemma när dess senaste parkeringsposition är inom detta avstånd från din Homeys plats. Om bilen inte skickar någon position behålls det senast kända värdet (taggen 'Position känd' är då nej).",
+          "no": "Bilen regnes som hjemme når den siste parkeringsposisjonen er innenfor denne avstanden fra Homeyens plassering. Hvis bilen ikke sender noen posisjon, beholdes den sist kjente verdien (taggen 'Posisjon kjent' er da nei).",
+          "da": "Bilen regnes som hjemme, når dens seneste parkeringsposition er inden for denne afstand fra din Homeys placering. Hvis bilen ikke sender en position, bevares den senest kendte værdi (tagget 'Position kendt' er så nej).",
+          "pl": "Samochód jest uznawany za będący w domu, gdy jego ostatnia pozycja parkowania znajduje się w tej odległości od lokalizacji Twojego Homey. Jeśli samochód nie wysyła pozycji, pozostaje ostatnia znana wartość (tag 'Pozycja znana' ma wtedy wartość nie).",
+          "ru": "Автомобиль считается дома, когда его последнее место парковки находится в пределах этого расстояния от местоположения вашего Homey. Если автомобиль не отправляет положение, сохраняется последнее известное значение (тег 'Положение известно' тогда — нет).",
+          "ko": "차량의 마지막 주차 위치가 Homey 위치에서 이 거리 안에 있으면 집에 있는 것으로 간주합니다. 차량이 위치를 보내지 않으면 마지막으로 알려진 값이 유지됩니다(이때 '위치 알려짐' 태그는 아니오)."
         }
       },
       {
@@ -118,14 +222,30 @@
           "en": "Position in Flows",
           "nl": "Positie in Flows",
           "de": "Position in Flows",
-          "fr": "Position dans les Flows"
+          "fr": "Position dans les Flows",
+          "it": "Posizione nei Flow",
+          "es": "Posición en Flows",
+          "sv": "Position i flöden",
+          "no": "Posisjon i flyter",
+          "da": "Position i flows",
+          "pl": "Pozycja we Flow",
+          "ru": "Положение во Flow",
+          "ko": "Flow의 위치"
         },
         "value": false,
         "hint": {
           "en": "Off: the car's position is only used for 'Distance from home' and 'At home', and is not kept. On: the tags Latitude and Longitude of 'Car data was read' carry the car's last parked position (for example for a map link in a notification).",
           "nl": "Uit: de positie van de auto wordt alleen gebruikt voor 'Afstand tot thuis' en 'Thuis', en niet bewaard. Aan: de tags Breedtegraad en Lengtegraad van 'Autogegevens zijn uitgelezen' bevatten de laatste parkeerplek (bijvoorbeeld voor een kaartlink in een melding).",
           "de": "Aus: die Position des Autos wird nur für 'Entfernung von zu Hause' und 'Zu Hause' verwendet und nicht gespeichert. Ein: die Tags Breitengrad und Längengrad von 'Autodaten wurden ausgelesen' enthalten die letzte Parkposition des Autos (zum Beispiel für einen Kartenlink in einer Benachrichtigung).",
-          "fr": "Désactivé : la position de la voiture sert uniquement à « Distance de la maison » et « À la maison », et n'est pas conservée. Activé : les tags Latitude et Longitude de « Les données de la voiture ont été lues » contiennent la dernière position de stationnement de la voiture (par exemple pour un lien de carte dans une notification)."
+          "fr": "Désactivé : la position de la voiture sert uniquement à « Distance de la maison » et « À la maison », et n'est pas conservée. Activé : les tags Latitude et Longitude de « Les données de la voiture ont été lues » contiennent la dernière position de stationnement de la voiture (par exemple pour un lien de carte dans une notification).",
+          "it": "Disattivato: la posizione dell'auto è usata solo per 'Distanza da casa' e 'A casa' e non viene conservata. Attivato: i tag Latitudine e Longitudine di 'I dati dell'auto sono stati letti' contengono l'ultima posizione di parcheggio dell'auto (per esempio per un link alla mappa in una notifica).",
+          "es": "Desactivado: la posición del coche solo se usa para 'Distancia de casa' y 'En casa' y no se guarda. Activado: las etiquetas Latitud y Longitud de 'Se leyeron los datos del coche' contienen la última posición de aparcamiento del coche (por ejemplo para un enlace de mapa en una notificación).",
+          "sv": "Av: bilens position används bara för 'Avstånd hemifrån' och 'Hemma' och sparas inte. På: taggarna Latitud och Longitud i 'Bildata lästes' innehåller bilens senaste parkeringsposition (till exempel för en kartlänk i en avisering).",
+          "no": "Av: bilens posisjon brukes bare til 'Avstand hjemmefra' og 'Hjemme' og lagres ikke. På: taggene Breddegrad og Lengdegrad i 'Bildata ble lest' inneholder bilens siste parkeringsposisjon (for eksempel til en kartlenke i et varsel).",
+          "da": "Fra: bilens position bruges kun til 'Afstand hjemmefra' og 'Hjemme' og gemmes ikke. Til: taggene Breddegrad og Længdegrad i 'Bildata blev læst' indeholder bilens seneste parkeringsposition (for eksempel til et kortlink i en notifikation).",
+          "pl": "Wyłączone: pozycja samochodu jest używana tylko do 'Odległość od domu' i 'W domu' i nie jest przechowywana. Włączone: tagi Szerokość geograficzna i Długość geograficzna z 'Dane samochodu zostały odczytane' zawierają ostatnią pozycję parkowania samochodu (na przykład dla linku do mapy w powiadomieniu).",
+          "ru": "Выкл.: положение автомобиля используется только для 'Расстояние от дома' и 'Дома' и не сохраняется. Вкл.: теги Широта и Долгота в 'Данные автомобиля прочитаны' содержат последнее место парковки автомобиля (например, для ссылки на карту в уведомлении).",
+          "ko": "끄기: 차량 위치는 '집까지 거리'와 '집에 있음'에만 사용되며 저장되지 않습니다. 켜기: '차량 데이터를 읽음'의 위도와 경도 태그에 차량의 마지막 주차 위치가 포함됩니다(예: 알림의 지도 링크용)."
         }
       },
       {
@@ -135,14 +255,30 @@
           "en": "Trips in Flows",
           "nl": "Ritten in Flows",
           "de": "Fahrten in Flows",
-          "fr": "Trajets dans les Flows"
+          "fr": "Trajets dans les Flows",
+          "it": "Viaggi nei Flow",
+          "es": "Viajes en Flows",
+          "sv": "Resor i flöden",
+          "no": "Turer i flyter",
+          "da": "Ture i flows",
+          "pl": "Podróże we Flow",
+          "ru": "Поездки во Flow",
+          "ko": "Flow의 주행 기록"
         },
         "value": false,
         "hint": {
           "en": "Off by default. When on, the app reads the car's trips from Toyota after the car has driven (one extra read, it does not wake the car) and runs 'A trip ended' for each new trip: distance, time, speed, fuel use, share on electricity and driving score. No route or position.",
           "nl": "Standaard uit. Als het aan staat, leest de app na het rijden de ritten van de auto bij Toyota (één extra uitlezing, de auto wordt niet gewekt) en start 'Een rit is afgelopen' voor elke nieuwe rit: afstand, tijd, snelheid, brandstofverbruik, aandeel elektrisch en rijscore. Zonder route of positie.",
           "de": "Standardmäßig aus. Wenn eingeschaltet, liest die App die Fahrten des Autos bei Toyota, nachdem das Auto gefahren ist (ein zusätzliches Auslesen, es weckt das Auto nicht), und startet 'Eine Fahrt wurde beendet' für jede neue Fahrt: Strecke, Zeit, Geschwindigkeit, Kraftstoffverbrauch, elektrischer Anteil und Fahrbewertung. Keine Route oder Position.",
-          "fr": "Désactivé par défaut. Si activé, l'app lit les trajets de la voiture chez Toyota après que la voiture a roulé (une lecture supplémentaire, elle ne réveille pas la voiture) et lance « Un trajet est terminé » pour chaque nouveau trajet : distance, durée, vitesse, consommation de carburant, part en électrique et score de conduite. Ni itinéraire ni position."
+          "fr": "Désactivé par défaut. Si activé, l'app lit les trajets de la voiture chez Toyota après que la voiture a roulé (une lecture supplémentaire, elle ne réveille pas la voiture) et lance « Un trajet est terminé » pour chaque nouveau trajet : distance, durée, vitesse, consommation de carburant, part en électrique et score de conduite. Ni itinéraire ni position.",
+          "it": "Disattivato per impostazione predefinita. Se attivo, l'app legge i viaggi dell'auto da Toyota dopo che l'auto ha guidato (una lettura in più, non sveglia l'auto) e avvia 'Un viaggio è terminato' per ogni nuovo viaggio: distanza, tempo, velocità, consumo di carburante, quota elettrica e punteggio di guida. Nessun percorso o posizione.",
+          "es": "Desactivado por defecto. Si está activado, la app lee los viajes del coche en Toyota después de que el coche haya circulado (una lectura extra, no despierta el coche) y lanza 'Un viaje ha terminado' por cada viaje nuevo: distancia, tiempo, velocidad, consumo de combustible, parte eléctrica y puntuación de conducción. Sin ruta ni posición.",
+          "sv": "Av som standard. När det är på läser appen bilens resor hos Toyota efter att bilen har körts (en extra avläsning, den väcker inte bilen) och startar 'En resa avslutades' för varje ny resa: sträcka, tid, hastighet, bränsleförbrukning, andel el och körpoäng. Ingen rutt eller position.",
+          "no": "Av som standard. Når det er på, leser appen bilens turer hos Toyota etter at bilen har kjørt (en ekstra avlesning, den vekker ikke bilen) og starter 'En tur ble avsluttet' for hver nye tur: distanse, tid, fart, drivstofforbruk, andel strøm og kjørepoeng. Ingen rute eller posisjon.",
+          "da": "Slået fra som standard. Når det er slået til, læser appen bilens ture hos Toyota, efter at bilen har kørt (en ekstra aflæsning, den vækker ikke bilen), og starter 'En tur sluttede' for hver ny tur: afstand, tid, fart, brændstofforbrug, andel el og kørescore. Ingen rute eller position.",
+          "pl": "Domyślnie wyłączone. Po włączeniu aplikacja odczytuje podróże samochodu z Toyoty po jeździe (dodatkowy odczyt, nie budzi samochodu) i uruchamia 'Podróż zakończona' dla każdej nowej podróży: dystans, czas, prędkość, zużycie paliwa, udział jazdy elektrycznej i ocena jazdy. Bez trasy ani pozycji.",
+          "ru": "По умолчанию выключено. При включении приложение читает поездки автомобиля в Toyota после езды (дополнительное чтение, не будит автомобиль) и запускает 'Поездка завершена' для каждой новой поездки: расстояние, время, скорость, расход топлива, доля на электричестве и оценка вождения. Без маршрута и положения.",
+          "ko": "기본값 꺼짐. 켜면 차량이 주행한 후 앱이 Toyota에서 차량의 주행 기록을 읽고(추가 읽기, 차량을 깨우지 않음) 새 주행마다 '주행이 끝남'을 실행합니다: 거리, 시간, 속도, 연료 소비, 전기 주행 비율, 운전 점수. 경로나 위치는 없습니다."
         }
       },
       {
@@ -152,7 +288,15 @@
           "en": "Battery size for the charging estimate",
           "nl": "Batterijgrootte voor de laadschatting",
           "de": "Akkugröße für die Ladeschätzung",
-          "fr": "Capacité de la batterie pour l'estimation de charge"
+          "fr": "Capacité de la batterie pour l'estimation de charge",
+          "it": "Capacità della batteria per la stima di ricarica",
+          "es": "Capacidad de la batería para la estimación de carga",
+          "sv": "Batteristorlek för laddningsuppskattningen",
+          "no": "Batteristørrelse for ladeestimatet",
+          "da": "Batteristørrelse til opladningsestimatet",
+          "pl": "Pojemność baterii do szacowania ładowania",
+          "ru": "Ёмкость батареи для оценки зарядки",
+          "ko": "충전 추정용 배터리 용량"
         },
         "value": 0,
         "min": 0,
@@ -161,13 +305,29 @@
           "en": "kWh",
           "nl": "kWh",
           "de": "kWh",
-          "fr": "kWh"
+          "fr": "kWh",
+          "it": "kWh",
+          "es": "kWh",
+          "sv": "kWh",
+          "no": "kWh",
+          "da": "kWh",
+          "pl": "kWh",
+          "ru": "кВт·ч",
+          "ko": "kWh"
         },
         "hint": {
           "en": "Toyota does not send the charging power. The app estimates the charging speed in % per hour from the car's own reports while it charges. Enter the usable battery size (for example 70 for a bZ4X Touring) to also see an estimate in kW. 0 = no kW estimate.",
           "nl": "Toyota geeft het laadvermogen niet door. De app schat de laadsnelheid in % per uur uit de eigen meldingen van de auto tijdens het laden. Vul de bruikbare batterijgrootte in (bijvoorbeeld 70 voor een bZ4X Touring) om ook een schatting in kW te zien. 0 = geen schatting in kW.",
           "de": "Toyota sendet die Ladeleistung nicht. Die App schätzt die Ladegeschwindigkeit in % pro Stunde aus den eigenen Meldungen des Autos während des Ladens. Gib die nutzbare Akkugröße ein (zum Beispiel 70 für einen bZ4X Touring), um auch eine Schätzung in kW zu sehen. 0 = keine kW-Schätzung.",
-          "fr": "Toyota n'envoie pas la puissance de charge. L'app estime la vitesse de charge en % par heure à partir des rapports de la voiture pendant la charge. Saisissez la capacité utile de la batterie (par exemple 70 pour une bZ4X Touring) pour voir aussi une estimation en kW. 0 = pas d'estimation en kW."
+          "fr": "Toyota n'envoie pas la puissance de charge. L'app estime la vitesse de charge en % par heure à partir des rapports de la voiture pendant la charge. Saisissez la capacité utile de la batterie (par exemple 70 pour une bZ4X Touring) pour voir aussi une estimation en kW. 0 = pas d'estimation en kW.",
+          "it": "Toyota non invia la potenza di ricarica. L'app stima la velocità di ricarica in % all'ora dai rapporti dell'auto durante la ricarica. Inserisci la capacità utile della batteria (per esempio 70 per una bZ4X Touring) per vedere anche una stima in kW. 0 = nessuna stima in kW.",
+          "es": "Toyota no envía la potencia de carga. La app estima la velocidad de carga en % por hora a partir de los informes del coche durante la carga. Introduce la capacidad útil de la batería (por ejemplo 70 para un bZ4X Touring) para ver también una estimación en kW. 0 = sin estimación en kW.",
+          "sv": "Toyota skickar inte laddeffekten. Appen uppskattar laddhastigheten i % per timme utifrån bilens egna rapporter under laddning. Ange batteriets användbara storlek (till exempel 70 för en bZ4X Touring) för att även se en uppskattning i kW. 0 = ingen kW-uppskattning.",
+          "no": "Toyota sender ikke ladeeffekten. Appen anslår ladehastigheten i % per time ut fra bilens egne rapporter under lading. Oppgi batteriets brukbare størrelse (for eksempel 70 for en bZ4X Touring) for også å se et estimat i kW. 0 = ikke noe kW-estimat.",
+          "da": "Toyota sender ikke ladeeffekten. Appen anslår opladningshastigheden i % pr. time ud fra bilens egne rapporter under opladning. Indtast batteriets brugbare størrelse (for eksempel 70 for en bZ4X Touring) for også at se et estimat i kW. 0 = intet kW-estimat.",
+          "pl": "Toyota nie wysyła mocy ładowania. Aplikacja szacuje prędkość ładowania w % na godzinę na podstawie raportów samochodu podczas ładowania. Wpisz użyteczną pojemność baterii (na przykład 70 dla bZ4X Touring), aby zobaczyć także szacunek w kW. 0 = bez szacunku w kW.",
+          "ru": "Toyota не отправляет мощность зарядки. Приложение оценивает скорость зарядки в % в час по отчётам автомобиля во время зарядки. Введите полезную ёмкость батареи (например, 70 для bZ4X Touring), чтобы видеть также оценку в кВт. 0 = без оценки в кВт.",
+          "ko": "Toyota는 충전 전력을 보내지 않습니다. 앱은 충전 중 차량 자체 보고로부터 시간당 % 충전 속도를 추정합니다. kW 추정도 보려면 배터리의 사용 가능 용량을 입력하세요(예: bZ4X Touring은 70). 0 = kW 추정 없음."
         }
       },
       {
@@ -177,7 +337,15 @@
           "en": "VIN",
           "nl": "VIN",
           "de": "FIN",
-          "fr": "VIN"
+          "fr": "VIN",
+          "it": "VIN",
+          "es": "VIN",
+          "sv": "VIN",
+          "no": "VIN",
+          "da": "VIN",
+          "pl": "VIN",
+          "ru": "VIN",
+          "ko": "VIN"
         },
         "value": ""
       }
@@ -189,7 +357,15 @@
       "en": "Battery and language",
       "nl": "Batterij en taal",
       "de": "Akku und Sprache",
-      "fr": "Batterie et langue"
+      "fr": "Batterie et langue",
+      "it": "Batteria e lingua",
+      "es": "Batería e idioma",
+      "sv": "Batteri och språk",
+      "no": "Batteri og språk",
+      "da": "Batteri og sprog",
+      "pl": "Bateria i język",
+      "ru": "Аккумулятор и язык",
+      "ko": "배터리 및 언어"
     },
     "children": [
       {
@@ -199,7 +375,15 @@
           "en": "Low battery warning below",
           "nl": "Waarschuwing lage batterij onder",
           "de": "Warnung bei niedrigem Akkustand unter",
-          "fr": "Alerte de batterie faible en dessous de"
+          "fr": "Alerte de batterie faible en dessous de",
+          "it": "Avviso batteria scarica sotto",
+          "es": "Aviso de batería baja por debajo de",
+          "sv": "Varning för låg batterinivå under",
+          "no": "Varsel om lavt batteri under",
+          "da": "Advarsel om lavt batteri under",
+          "pl": "Ostrzeżenie o niskim poziomie baterii poniżej",
+          "ru": "Предупреждение о низком заряде ниже",
+          "ko": "배터리 부족 경고 기준"
         },
         "value": 10,
         "min": 0,
@@ -208,13 +392,29 @@
           "en": "%",
           "nl": "%",
           "de": "%",
-          "fr": "%"
+          "fr": "%",
+          "it": "%",
+          "es": "%",
+          "sv": "%",
+          "no": "%",
+          "da": "%",
+          "pl": "%",
+          "ru": "%",
+          "ko": "%"
         },
         "hint": {
           "en": "Below this battery level the device shows Homey's low-battery alarm (it goes off again 2 % above). 0 = never. Safe: 10 %.",
           "nl": "Onder dit batterijniveau toont het apparaat het lage-batterij-alarm van Homey (het gaat weer uit bij 2 % erboven). 0 = nooit. Veilig: 10 %.",
           "de": "Unter diesem Akkustand zeigt das Gerät Homeys Alarm für niedrigen Akkustand (er geht 2 % darüber wieder aus). 0 = nie. Sicher: 10 %.",
-          "fr": "En dessous de ce niveau de batterie, l'appareil affiche l'alarme de batterie faible de Homey (elle s'éteint 2 % au-dessus). 0 = jamais. Sûr : 10 %."
+          "fr": "En dessous de ce niveau de batterie, l'appareil affiche l'alarme de batterie faible de Homey (elle s'éteint 2 % au-dessus). 0 = jamais. Sûr : 10 %.",
+          "it": "Sotto questo livello di batteria il dispositivo mostra l'allarme batteria scarica di Homey (si spegne 2 % sopra). 0 = mai. Sicuro: 10 %.",
+          "es": "Por debajo de este nivel de batería el dispositivo muestra la alarma de batería baja de Homey (se apaga 2 % por encima). 0 = nunca. Seguro: 10 %.",
+          "sv": "Under denna batterinivå visar enheten Homeys larm för låg batterinivå (det slocknar 2 % över). 0 = aldrig. Säkert: 10 %.",
+          "no": "Under dette batterinivået viser enheten Homeys alarm for lavt batteri (den slukker 2 % over). 0 = aldri. Trygt: 10 %.",
+          "da": "Under dette batteriniveau viser enheden Homeys alarm for lavt batteri (den slukker 2 % over). 0 = aldrig. Sikkert: 10 %.",
+          "pl": "Poniżej tego poziomu baterii urządzenie pokazuje alarm niskiego poziomu baterii Homey (gaśnie 2 % wyżej). 0 = nigdy. Bezpiecznie: 10 %.",
+          "ru": "Ниже этого уровня заряда устройство показывает сигнал низкого заряда Homey (он гаснет на 2 % выше). 0 = никогда. Безопасно: 10 %.",
+          "ko": "이 배터리 수준보다 낮으면 기기에 Homey의 배터리 부족 경보가 표시됩니다(2% 위에서 꺼짐). 0 = 사용 안 함. 안전값: 10%."
         }
       },
       {
@@ -224,14 +424,30 @@
           "en": "Language of the app's messages",
           "nl": "Taal van de meldingen van de app",
           "de": "Sprache der Meldungen der App",
-          "fr": "Langue des messages de l'app"
+          "fr": "Langue des messages de l'app",
+          "it": "Lingua dei messaggi dell'app",
+          "es": "Idioma de los mensajes de la app",
+          "sv": "Språk för appens meddelanden",
+          "no": "Språk for appens meldinger",
+          "da": "Sprog for appens beskeder",
+          "pl": "Język komunikatów aplikacji",
+          "ru": "Язык сообщений приложения",
+          "ko": "앱 메시지 언어"
         },
         "value": "auto",
         "hint": {
           "en": "Warnings, Flow results and \"Last command\" of this app. Automatic = Homey's language when the app has it, else English (Homey has no Estonian: choose Eesti here). Texts already shown change at the next car read. Settings and card names follow Homey's language.",
           "nl": "Waarschuwingen, Flow-resultaten en \"Laatste opdracht\" van deze app. Automatisch = de taal van Homey als de app die heeft, anders Engels (Homey heeft geen Ests: kies hier Eesti). Teksten die al getoond worden, veranderen bij de volgende uitlezing. Instellingen en kaartnamen volgen de taal van Homey.",
           "de": "Warnungen, Flow-Ergebnisse und \"Letzter Befehl\" dieser App. Automatisch = die Sprache von Homey, wenn die App sie hat, sonst Englisch (Homey hat kein Estnisch: wähle hier Eesti). Bereits angezeigte Texte ändern sich beim nächsten Auslesen. Einstellungen und Kartennamen folgen der Sprache von Homey.",
-          "fr": "Avertissements, résultats des Flows et « Dernière commande » de cette app. Automatique = la langue de Homey si l'app la propose, sinon l'anglais (Homey n'a pas l'estonien : choisissez Eesti ici). Les textes déjà affichés changent à la prochaine lecture. Les paramètres et les noms des cartes suivent la langue de Homey."
+          "fr": "Avertissements, résultats des Flows et « Dernière commande » de cette app. Automatique = la langue de Homey si l'app la propose, sinon l'anglais (Homey n'a pas l'estonien : choisissez Eesti ici). Les textes déjà affichés changent à la prochaine lecture. Les paramètres et les noms des cartes suivent la langue de Homey.",
+          "it": "Avvisi, risultati dei Flow e \"Ultimo comando\" di questa app. Automatico = la lingua di Homey se l'app la offre, altrimenti inglese (Homey non ha l'estone: scegli Eesti qui). I testi già mostrati cambiano alla lettura successiva. Impostazioni e nomi delle schede seguono la lingua di Homey.",
+          "es": "Avisos, resultados de Flows y \"Último comando\" de esta app. Automático = el idioma de Homey si la app lo tiene, si no inglés (Homey no tiene estonio: elige Eesti aquí). Los textos ya mostrados cambian en la siguiente lectura. Los ajustes y los nombres de las tarjetas siguen el idioma de Homey.",
+          "sv": "Varningar, flödesresultat och \"Senaste kommando\" för den här appen. Automatiskt = Homeys språk om appen har det, annars engelska (Homey har inte estniska: välj Eesti här). Texter som redan visas ändras vid nästa avläsning. Inställningar och kortnamn följer Homeys språk.",
+          "no": "Advarsler, flytresultater og \"Siste kommando\" for denne appen. Automatisk = Homeys språk hvis appen har det, ellers engelsk (Homey har ikke estisk: velg Eesti her). Tekster som allerede vises, endres ved neste avlesning. Innstillinger og kortnavn følger Homeys språk.",
+          "da": "Advarsler, flowresultater og \"Seneste kommando\" for denne app. Automatisk = Homeys sprog, hvis appen har det, ellers engelsk (Homey har ikke estisk: vælg Eesti her). Tekster, der allerede vises, ændres ved næste aflæsning. Indstillinger og kortnavne følger Homeys sprog.",
+          "pl": "Ostrzeżenia, wyniki Flow i \"Ostatnie polecenie\" tej aplikacji. Automatycznie = język Homey, jeśli aplikacja go ma, w przeciwnym razie angielski (Homey nie ma estońskiego: wybierz tu Eesti). Już wyświetlone teksty zmieniają się przy następnym odczycie. Ustawienia i nazwy kart są w języku Homey.",
+          "ru": "Предупреждения, результаты Flow и \"Последняя команда\" этого приложения. Автоматически = язык Homey, если он есть в приложении, иначе английский (в Homey нет эстонского: выберите здесь Eesti). Уже показанные тексты меняются при следующем чтении. Настройки и названия карт следуют языку Homey.",
+          "ko": "이 앱의 경고, Flow 결과 및 \"마지막 명령\"입니다. 자동 = 앱에 있으면 Homey의 언어, 없으면 영어(Homey에는 에스토니아어가 없으니 여기서 Eesti를 선택). 이미 표시된 텍스트는 다음 읽기 때 바뀝니다. 설정과 카드 이름은 Homey의 언어를 따릅니다."
         },
         "values": [
           {
@@ -240,7 +456,15 @@
               "en": "Automatic",
               "nl": "Automatisch",
               "de": "Automatisch",
-              "fr": "Automatique"
+              "fr": "Automatique",
+              "it": "Automatico",
+              "es": "Automático",
+              "sv": "Automatiskt",
+              "no": "Automatisk",
+              "da": "Automatisk",
+              "pl": "Automatycznie",
+              "ru": "Автоматически",
+              "ko": "자동"
             }
           },
           {
@@ -249,7 +473,15 @@
               "en": "English",
               "nl": "English",
               "de": "English",
-              "fr": "English"
+              "fr": "English",
+              "it": "English",
+              "es": "English",
+              "sv": "English",
+              "no": "English",
+              "da": "English",
+              "pl": "English",
+              "ru": "English",
+              "ko": "English"
             }
           },
           {
@@ -258,7 +490,15 @@
               "en": "Nederlands",
               "nl": "Nederlands",
               "de": "Nederlands",
-              "fr": "Nederlands"
+              "fr": "Nederlands",
+              "it": "Nederlands",
+              "es": "Nederlands",
+              "sv": "Nederlands",
+              "no": "Nederlands",
+              "da": "Nederlands",
+              "pl": "Nederlands",
+              "ru": "Nederlands",
+              "ko": "Nederlands"
             }
           },
           {
@@ -267,7 +507,15 @@
               "en": "Deutsch",
               "nl": "Deutsch",
               "de": "Deutsch",
-              "fr": "Deutsch"
+              "fr": "Deutsch",
+              "it": "Deutsch",
+              "es": "Deutsch",
+              "sv": "Deutsch",
+              "no": "Deutsch",
+              "da": "Deutsch",
+              "pl": "Deutsch",
+              "ru": "Deutsch",
+              "ko": "Deutsch"
             }
           },
           {
@@ -276,7 +524,151 @@
               "en": "Français",
               "nl": "Français",
               "de": "Français",
-              "fr": "Français"
+              "fr": "Français",
+              "it": "Français",
+              "es": "Français",
+              "sv": "Français",
+              "no": "Français",
+              "da": "Français",
+              "pl": "Français",
+              "ru": "Français",
+              "ko": "Français"
+            }
+          },
+          {
+            "id": "it",
+            "label": {
+              "en": "Italiano",
+              "nl": "Italiano",
+              "de": "Italiano",
+              "fr": "Italiano",
+              "it": "Italiano",
+              "es": "Italiano",
+              "sv": "Italiano",
+              "no": "Italiano",
+              "da": "Italiano",
+              "pl": "Italiano",
+              "ru": "Italiano",
+              "ko": "Italiano"
+            }
+          },
+          {
+            "id": "es",
+            "label": {
+              "en": "Español",
+              "nl": "Español",
+              "de": "Español",
+              "fr": "Español",
+              "it": "Español",
+              "es": "Español",
+              "sv": "Español",
+              "no": "Español",
+              "da": "Español",
+              "pl": "Español",
+              "ru": "Español",
+              "ko": "Español"
+            }
+          },
+          {
+            "id": "sv",
+            "label": {
+              "en": "Svenska",
+              "nl": "Svenska",
+              "de": "Svenska",
+              "fr": "Svenska",
+              "it": "Svenska",
+              "es": "Svenska",
+              "sv": "Svenska",
+              "no": "Svenska",
+              "da": "Svenska",
+              "pl": "Svenska",
+              "ru": "Svenska",
+              "ko": "Svenska"
+            }
+          },
+          {
+            "id": "no",
+            "label": {
+              "en": "Norsk",
+              "nl": "Norsk",
+              "de": "Norsk",
+              "fr": "Norsk",
+              "it": "Norsk",
+              "es": "Norsk",
+              "sv": "Norsk",
+              "no": "Norsk",
+              "da": "Norsk",
+              "pl": "Norsk",
+              "ru": "Norsk",
+              "ko": "Norsk"
+            }
+          },
+          {
+            "id": "da",
+            "label": {
+              "en": "Dansk",
+              "nl": "Dansk",
+              "de": "Dansk",
+              "fr": "Dansk",
+              "it": "Dansk",
+              "es": "Dansk",
+              "sv": "Dansk",
+              "no": "Dansk",
+              "da": "Dansk",
+              "pl": "Dansk",
+              "ru": "Dansk",
+              "ko": "Dansk"
+            }
+          },
+          {
+            "id": "pl",
+            "label": {
+              "en": "Polski",
+              "nl": "Polski",
+              "de": "Polski",
+              "fr": "Polski",
+              "it": "Polski",
+              "es": "Polski",
+              "sv": "Polski",
+              "no": "Polski",
+              "da": "Polski",
+              "pl": "Polski",
+              "ru": "Polski",
+              "ko": "Polski"
+            }
+          },
+          {
+            "id": "ru",
+            "label": {
+              "en": "Русский",
+              "nl": "Русский",
+              "de": "Русский",
+              "fr": "Русский",
+              "it": "Русский",
+              "es": "Русский",
+              "sv": "Русский",
+              "no": "Русский",
+              "da": "Русский",
+              "pl": "Русский",
+              "ru": "Русский",
+              "ko": "Русский"
+            }
+          },
+          {
+            "id": "ko",
+            "label": {
+              "en": "한국어",
+              "nl": "한국어",
+              "de": "한국어",
+              "fr": "한국어",
+              "it": "한국어",
+              "es": "한국어",
+              "sv": "한국어",
+              "no": "한국어",
+              "da": "한국어",
+              "pl": "한국어",
+              "ru": "한국어",
+              "ko": "한국어"
             }
           },
           {
@@ -285,7 +677,15 @@
               "en": "Eesti",
               "nl": "Eesti",
               "de": "Eesti",
-              "fr": "Eesti"
+              "fr": "Eesti",
+              "it": "Eesti",
+              "es": "Eesti",
+              "sv": "Eesti",
+              "no": "Eesti",
+              "da": "Eesti",
+              "pl": "Eesti",
+              "ru": "Eesti",
+              "ko": "Eesti"
             }
           }
         ]
@@ -298,7 +698,15 @@
       "en": "Pre-heat",
       "nl": "Voorverwarmen",
       "de": "Vorklimatisierung",
-      "fr": "Préclimatisation"
+      "fr": "Préclimatisation",
+      "it": "Preclimatizzazione",
+      "es": "Preclimatización",
+      "sv": "Förvärmning",
+      "no": "Forvarming",
+      "da": "Forvarmning",
+      "pl": "Klimatyzacja postojowa",
+      "ru": "Предпрогрев",
+      "ko": "사전 공조"
     },
     "children": [
       {
@@ -308,7 +716,15 @@
           "en": "Pre-heat starts per day",
           "nl": "Voorverwarmstarts per dag",
           "de": "Vorklimatisierungsstarts pro Tag",
-          "fr": "Démarrages de préclimatisation par jour"
+          "fr": "Démarrages de préclimatisation par jour",
+          "it": "Avvii della preclimatizzazione al giorno",
+          "es": "Inicios de preclimatización por día",
+          "sv": "Förvärmningsstarter per dag",
+          "no": "Forvarmingsstarter per dag",
+          "da": "Forvarmningsstarter pr. dag",
+          "pl": "Uruchomień klimatyzacji postojowej dziennie",
+          "ru": "Запусков предпрогрева в день",
+          "ko": "하루 사전 공조 시작 수"
         },
         "value": 4,
         "min": 1,
@@ -317,7 +733,15 @@
           "en": "Each start wakes the car and uses a little of its 12 V battery. The app refuses more starts than this per day.",
           "nl": "Elke start maakt de auto wakker en kost een beetje stroom uit de 12V-accu. De app weigert meer starts dan dit per dag.",
           "de": "Jeder Start weckt das Auto und verbraucht ein wenig seiner 12-V-Batterie. Die App verweigert mehr Starts pro Tag als diese Anzahl.",
-          "fr": "Chaque démarrage réveille la voiture et consomme un peu de sa batterie 12 V. L'app refuse plus de démarrages par jour que ce nombre."
+          "fr": "Chaque démarrage réveille la voiture et consomme un peu de sa batterie 12 V. L'app refuse plus de démarrages par jour que ce nombre.",
+          "it": "Ogni avvio sveglia l'auto e consuma un po' della sua batteria da 12 V. L'app rifiuta più avvii al giorno di questo numero.",
+          "es": "Cada inicio despierta el coche y consume un poco de su batería de 12 V. La app rechaza más inicios al día que este número.",
+          "sv": "Varje start väcker bilen och använder lite av dess 12 V-batteri. Appen vägrar fler starter per dag än detta antal.",
+          "no": "Hver start vekker bilen og bruker litt av 12 V-batteriet. Appen avviser flere starter per dag enn dette antallet.",
+          "da": "Hver start vækker bilen og bruger lidt af dens 12 V-batteri. Appen afviser flere starter pr. dag end dette antal.",
+          "pl": "Każde uruchomienie budzi samochód i zużywa trochę jego akumulatora 12 V. Aplikacja odrzuca więcej uruchomień dziennie niż ta liczba.",
+          "ru": "Каждый запуск будит автомобиль и расходует немного его 12-вольтового аккумулятора. Приложение отклоняет больше запусков в день, чем это число.",
+          "ko": "시작할 때마다 차량을 깨우고 12V 배터리를 조금 사용합니다. 앱은 하루에 이 횟수보다 많은 시작을 거부합니다."
         }
       },
       {
@@ -327,7 +751,15 @@
           "en": "Minutes between pre-heat starts",
           "nl": "Minuten tussen voorverwarmstarts",
           "de": "Minuten zwischen Vorklimatisierungsstarts",
-          "fr": "Minutes entre les démarrages de préclimatisation"
+          "fr": "Minutes entre les démarrages de préclimatisation",
+          "it": "Minuti tra gli avvii della preclimatizzazione",
+          "es": "Minutos entre inicios de preclimatización",
+          "sv": "Minuter mellan förvärmningsstarter",
+          "no": "Minutter mellom forvarmingsstarter",
+          "da": "Minutter mellem forvarmningsstarter",
+          "pl": "Minuty między uruchomieniami klimatyzacji postojowej",
+          "ru": "Минут между запусками предпрогрева",
+          "ko": "사전 공조 시작 사이 간격(분)"
         },
         "value": 10,
         "min": 5,
@@ -336,13 +768,29 @@
           "en": "min",
           "nl": "min",
           "de": "min",
-          "fr": "min"
+          "fr": "min",
+          "it": "min",
+          "es": "min",
+          "sv": "min",
+          "no": "min",
+          "da": "min",
+          "pl": "min",
+          "ru": "мин",
+          "ko": "분"
         },
         "hint": {
           "en": "The app refuses a new start within this time. Safe: 10 minutes or more.",
           "nl": "De app weigert een nieuwe start binnen deze tijd. Veilig: 10 minuten of meer.",
           "de": "Die App verweigert einen neuen Start innerhalb dieser Zeit. Sicher: 10 Minuten oder mehr.",
-          "fr": "L'app refuse un nouveau démarrage pendant ce délai. Sûr : 10 minutes ou plus."
+          "fr": "L'app refuse un nouveau démarrage pendant ce délai. Sûr : 10 minutes ou plus.",
+          "it": "L'app rifiuta un nuovo avvio entro questo tempo. Sicuro: 10 minuti o più.",
+          "es": "La app rechaza un inicio nuevo dentro de este tiempo. Seguro: 10 minutos o más.",
+          "sv": "Appen vägrar en ny start inom denna tid. Säkert: 10 minuter eller mer.",
+          "no": "Appen avviser en ny start innen denne tiden. Trygt: 10 minutter eller mer.",
+          "da": "Appen afviser en ny start inden for denne tid. Sikkert: 10 minutter eller mere.",
+          "pl": "Aplikacja odrzuca nowe uruchomienie w tym czasie. Bezpiecznie: 10 minut lub więcej.",
+          "ru": "Приложение отклоняет новый запуск в течение этого времени. Безопасно: 10 минут или больше.",
+          "ko": "앱은 이 시간 안에는 새 시작을 거부합니다. 안전값: 10분 이상."
         }
       },
       {
@@ -352,7 +800,15 @@
           "en": "Lowest battery for pre-heat",
           "nl": "Laagste batterij voor voorverwarmen",
           "de": "Niedrigster Akkustand für Vorklimatisierung",
-          "fr": "Batterie minimale pour la préclimatisation"
+          "fr": "Batterie minimale pour la préclimatisation",
+          "it": "Batteria minima per la preclimatizzazione",
+          "es": "Batería mínima para preclimatización",
+          "sv": "Lägsta batterinivå för förvärmning",
+          "no": "Laveste batteri for forvarming",
+          "da": "Laveste batteri til forvarmning",
+          "pl": "Minimalna bateria dla klimatyzacji postojowej",
+          "ru": "Минимальный заряд для предпрогрева",
+          "ko": "사전 공조를 위한 최소 배터리"
         },
         "value": 20,
         "min": 0,
@@ -361,13 +817,29 @@
           "en": "%",
           "nl": "%",
           "de": "%",
-          "fr": "%"
+          "fr": "%",
+          "it": "%",
+          "es": "%",
+          "sv": "%",
+          "no": "%",
+          "da": "%",
+          "pl": "%",
+          "ru": "%",
+          "ko": "%"
         },
         "hint": {
           "en": "Below this battery level the app does not start pre-heat, unless the car is charging. 0 = no limit.",
           "nl": "Onder dit batterijniveau start de app het voorverwarmen niet, behalve als de auto laadt. 0 = geen limiet.",
           "de": "Unter diesem Akkustand startet die App keine Vorklimatisierung, außer das Auto lädt. 0 = keine Grenze.",
-          "fr": "En dessous de ce niveau de batterie, l'app ne lance pas la préclimatisation, sauf si la voiture charge. 0 = pas de limite."
+          "fr": "En dessous de ce niveau de batterie, l'app ne lance pas la préclimatisation, sauf si la voiture charge. 0 = pas de limite.",
+          "it": "Sotto questo livello di batteria l'app non avvia la preclimatizzazione, a meno che l'auto non sia in carica. 0 = nessun limite.",
+          "es": "Por debajo de este nivel de batería la app no inicia la preclimatización, salvo que el coche esté cargando. 0 = sin límite.",
+          "sv": "Under denna batterinivå startar appen inte förvärmning, om inte bilen laddar. 0 = ingen gräns.",
+          "no": "Under dette batterinivået starter ikke appen forvarming, med mindre bilen lader. 0 = ingen grense.",
+          "da": "Under dette batteriniveau starter appen ikke forvarmning, medmindre bilen oplader. 0 = ingen grænse.",
+          "pl": "Poniżej tego poziomu baterii aplikacja nie uruchamia klimatyzacji postojowej, chyba że samochód się ładuje. 0 = bez limitu.",
+          "ru": "Ниже этого уровня заряда приложение не запускает предпрогрев, если автомобиль не заряжается. 0 = без ограничения.",
+          "ko": "이 배터리 수준보다 낮으면 차량이 충전 중이 아닌 한 앱은 사전 공조를 시작하지 않습니다. 0 = 제한 없음."
         }
       },
       {
@@ -377,7 +849,15 @@
           "en": "Stop allowed after a start for",
           "nl": "Stoppen toegestaan na een start gedurende",
           "de": "Stopp erlaubt nach einem Start für",
-          "fr": "Arrêt autorisé après un démarrage pendant"
+          "fr": "Arrêt autorisé après un démarrage pendant",
+          "it": "Arresto consentito dopo un avvio per",
+          "es": "Parada permitida tras un inicio durante",
+          "sv": "Stopp tillåtet efter en start i",
+          "no": "Stopp tillatt etter en start i",
+          "da": "Stop tilladt efter en start i",
+          "pl": "Zatrzymanie dozwolone po uruchomieniu przez",
+          "ru": "Остановка разрешена после запуска в течение",
+          "ko": "시작 후 중지 허용 시간"
         },
         "value": 45,
         "min": 5,
@@ -386,13 +866,29 @@
           "en": "min",
           "nl": "min",
           "de": "min",
-          "fr": "min"
+          "fr": "min",
+          "it": "min",
+          "es": "min",
+          "sv": "min",
+          "no": "min",
+          "da": "min",
+          "pl": "min",
+          "ru": "мин",
+          "ko": "분"
         },
         "hint": {
           "en": "'Stop pre-heat' is sent only while pre-heat is shown as running, or within this time after a start from this app (the car may not have reported it yet). Safe: 45 minutes.",
           "nl": "'Voorverwarmen stoppen' wordt alleen gestuurd als voorverwarmen als aan getoond wordt, of binnen deze tijd na een start vanuit deze app (misschien heeft de auto het nog niet gemeld). Veilig: 45 minuten.",
           "de": "'Vorklimatisierung stoppen' wird nur gesendet, solange die Vorklimatisierung als laufend angezeigt wird, oder innerhalb dieser Zeit nach einem Start durch diese App (das Auto hat ihn eventuell noch nicht gemeldet). Sicher: 45 Minuten.",
-          "fr": "« Arrêter la préclimatisation » n'est envoyé que tant que la préclimatisation est affichée comme active, ou dans ce délai après un démarrage par cette app (la voiture ne l'a peut-être pas encore signalé). Sûr : 45 minutes."
+          "fr": "« Arrêter la préclimatisation » n'est envoyé que tant que la préclimatisation est affichée comme active, ou dans ce délai après un démarrage par cette app (la voiture ne l'a peut-être pas encore signalé). Sûr : 45 minutes.",
+          "it": "'Ferma preclimatizzazione' viene inviato solo mentre la preclimatizzazione risulta attiva, o entro questo tempo dopo un avvio da questa app (l'auto potrebbe non averlo ancora segnalato). Sicuro: 45 minuti.",
+          "es": "'Detener preclimatización' solo se envía mientras la preclimatización aparece activa, o dentro de este tiempo tras un inicio desde esta app (puede que el coche aún no lo haya informado). Seguro: 45 minutos.",
+          "sv": "'Stoppa förvärmning' skickas bara medan förvärmningen visas som igång, eller inom denna tid efter en start från den här appen (bilen kanske inte har rapporterat den än). Säkert: 45 minuter.",
+          "no": "'Stopp forvarming' sendes bare mens forvarmingen vises som i gang, eller innen denne tiden etter en start fra denne appen (bilen har kanskje ikke rapportert den ennå). Trygt: 45 minutter.",
+          "da": "'Stop forvarmning' sendes kun, mens forvarmningen vises som i gang, eller inden for denne tid efter en start fra denne app (bilen har måske ikke rapporteret den endnu). Sikkert: 45 minutter.",
+          "pl": "'Zatrzymaj klimatyzację postojową' jest wysyłane tylko wtedy, gdy klimatyzacja postojowa jest pokazana jako działająca, albo w tym czasie po uruchomieniu przez tę aplikację (samochód mógł jej jeszcze nie zgłosić). Bezpiecznie: 45 minut.",
+          "ru": "'Остановить предпрогрев' отправляется только пока предпрогрев показан как работающий, или в течение этого времени после запуска из этого приложения (автомобиль мог ещё не сообщить о нём). Безопасно: 45 минут.",
+          "ko": "'사전 공조 중지'는 사전 공조가 작동 중으로 표시되는 동안, 또는 이 앱에서 시작한 후 이 시간 안에만 전송됩니다(차량이 아직 보고하지 않았을 수 있음). 안전값: 45분."
         }
       }
     ]
@@ -403,7 +899,15 @@
       "en": "Car commands",
       "nl": "Opdrachten aan de auto",
       "de": "Autobefehle",
-      "fr": "Commandes de la voiture"
+      "fr": "Commandes de la voiture",
+      "it": "Comandi dell'auto",
+      "es": "Comandos del coche",
+      "sv": "Bilkommandon",
+      "no": "Bilkommandoer",
+      "da": "Bilkommandoer",
+      "pl": "Polecenia samochodu",
+      "ru": "Команды автомобилю",
+      "ko": "차량 명령"
     },
     "children": [
       {
@@ -413,7 +917,15 @@
           "en": "Commands per day",
           "nl": "Opdrachten per dag",
           "de": "Befehle pro Tag",
-          "fr": "Commandes par jour"
+          "fr": "Commandes par jour",
+          "it": "Comandi al giorno",
+          "es": "Comandos por día",
+          "sv": "Kommandon per dag",
+          "no": "Kommandoer per dag",
+          "da": "Kommandoer pr. dag",
+          "pl": "Poleceń dziennie",
+          "ru": "Команд в день",
+          "ko": "하루 명령 수"
         },
         "value": 20,
         "min": 1,
@@ -422,7 +934,15 @@
           "en": "Unlock, lights, horn, engine, charging and other commands per day (pre-heat has its own limit). Locking and switching things off have their own limits below. Locking, unlocking, lights and horn each wake the car briefly and use a tiny bit of its 12 V battery (estimate 0.03-0.1 Ah; a parked car uses about 0.5-1 Ah a day by itself). Pre-heat and charging run the car's high-voltage system, which also charges the 12 V battery. The real risks are lights left on and Flows that send commands in a loop. Safe: at most 20 commands a day.",
           "nl": "Ontgrendelen, lichten, claxon, motor, laden en andere opdrachten per dag (voorverwarmen heeft een eigen limiet). Vergrendelen en uitzetten hebben hieronder eigen limieten. Vergrendelen, ontgrendelen, lichten en claxon maken de auto elk even wakker en kosten een heel klein beetje stroom uit de 12V-accu (schatting 0,03-0,1 Ah; een geparkeerde auto gebruikt zelf ongeveer 0,5-1 Ah per dag). Voorverwarmen en laden gebruiken het hoogspanningssysteem van de auto, dat ook de 12V-accu oplaadt. De echte risico's zijn lichten die aan blijven en Flows die opdrachten in een lus sturen. Veilig: hoogstens 20 opdrachten per dag.",
           "de": "Entriegeln, Licht, Hupe, Motor, Laden und andere Befehle pro Tag (die Vorklimatisierung hat eine eigene Grenze). Verriegeln und Ausschalten haben unten eigene Grenzen. Verriegeln, Entriegeln, Licht und Hupe wecken das Auto jeweils kurz und verbrauchen ein winziges bisschen seiner 12-V-Batterie (geschätzt 0,03-0,1 Ah; ein geparktes Auto verbraucht selbst etwa 0,5-1 Ah pro Tag). Vorklimatisierung und Laden nutzen das Hochvoltsystem des Autos, das auch die 12-V-Batterie lädt. Die echten Risiken sind eingeschaltet gelassenes Licht und Flows, die Befehle in einer Schleife senden. Sicher: höchstens 20 Befehle pro Tag.",
-          "fr": "Déverrouillage, feux, klaxon, moteur, charge et autres commandes par jour (la préclimatisation a sa propre limite). Verrouiller et éteindre ont leurs propres limites ci-dessous. Verrouiller, déverrouiller, les feux et le klaxon réveillent chacun brièvement la voiture et consomment un tout petit peu de sa batterie 12 V (estimation 0,03-0,1 Ah ; une voiture garée consomme elle-même environ 0,5-1 Ah par jour). La préclimatisation et la charge utilisent le système haute tension de la voiture, qui recharge aussi la batterie 12 V. Les vrais risques sont des feux laissés allumés et des Flows qui envoient des commandes en boucle. Sûr : au maximum 20 commandes par jour."
+          "fr": "Déverrouillage, feux, klaxon, moteur, charge et autres commandes par jour (la préclimatisation a sa propre limite). Verrouiller et éteindre ont leurs propres limites ci-dessous. Verrouiller, déverrouiller, les feux et le klaxon réveillent chacun brièvement la voiture et consomment un tout petit peu de sa batterie 12 V (estimation 0,03-0,1 Ah ; une voiture garée consomme elle-même environ 0,5-1 Ah par jour). La préclimatisation et la charge utilisent le système haute tension de la voiture, qui recharge aussi la batterie 12 V. Les vrais risques sont des feux laissés allumés et des Flows qui envoient des commandes en boucle. Sûr : au maximum 20 commandes par jour.",
+          "it": "Sblocco, luci, clacson, motore, ricarica e altri comandi al giorno (la preclimatizzazione ha un proprio limite). Bloccare e spegnere hanno limiti propri qui sotto. Bloccare, sbloccare, luci e clacson svegliano ciascuno brevemente l'auto e consumano pochissimo della sua batteria da 12 V (stima 0,03-0,1 Ah; un'auto parcheggiata consuma da sola circa 0,5-1 Ah al giorno). Preclimatizzazione e ricarica usano il sistema ad alta tensione dell'auto, che ricarica anche la batteria da 12 V. I veri rischi sono luci lasciate accese e Flow che inviano comandi in un ciclo. Sicuro: al massimo 20 comandi al giorno.",
+          "es": "Desbloqueo, luces, claxon, motor, carga y otros comandos por día (la preclimatización tiene su propio límite). Bloquear y apagar tienen sus propios límites abajo. Bloquear, desbloquear, luces y claxon despiertan brevemente el coche cada uno y consumen muy poco de su batería de 12 V (estimado 0,03-0,1 Ah; un coche aparcado consume por sí solo unos 0,5-1 Ah al día). La preclimatización y la carga usan el sistema de alta tensión del coche, que también carga la batería de 12 V. Los riesgos reales son luces que se quedan encendidas y Flows que envían comandos en bucle. Seguro: como máximo 20 comandos al día.",
+          "sv": "Upplåsning, lampor, signalhorn, motor, laddning och andra kommandon per dag (förvärmning har en egen gräns). Låsning och avstängning har egna gränser nedan. Låsning, upplåsning, lampor och signalhorn väcker var och en bilen kort och använder en liten del av dess 12 V-batteri (uppskattat 0,03-0,1 Ah; en parkerad bil använder själv cirka 0,5-1 Ah per dag). Förvärmning och laddning använder bilens högspänningssystem, som också laddar 12 V-batteriet. De verkliga riskerna är lampor som lämnas tända och flöden som skickar kommandon i en loop. Säkert: högst 20 kommandon per dag.",
+          "no": "Opplåsing, lys, horn, motor, lading og andre kommandoer per dag (forvarming har en egen grense). Låsing og avslåing har egne grenser nedenfor. Låsing, opplåsing, lys og horn vekker hver for seg bilen kort og bruker en bitteliten del av 12 V-batteriet (anslått 0,03-0,1 Ah; en parkert bil bruker selv omtrent 0,5-1 Ah per dag). Forvarming og lading bruker bilens høyspenningssystem, som også lader 12 V-batteriet. De virkelige risikoene er lys som blir stående på og flyter som sender kommandoer i en løkke. Trygt: høyst 20 kommandoer per dag.",
+          "da": "Oplåsning, lys, horn, motor, opladning og andre kommandoer pr. dag (forvarmning har sin egen grænse). Låsning og slukning har egne grænser nedenfor. Låsning, oplåsning, lys og horn vækker hver især bilen kortvarigt og bruger en lille smule af dens 12 V-batteri (anslået 0,03-0,1 Ah; en parkeret bil bruger selv ca. 0,5-1 Ah pr. dag). Forvarmning og opladning bruger bilens højspændingssystem, som også oplader 12 V-batteriet. De reelle risici er lys, der bliver stående tændt, og flows, der sender kommandoer i en løkke. Sikkert: højst 20 kommandoer pr. dag.",
+          "pl": "Odblokowanie, światła, klakson, silnik, ładowanie i inne polecenia dziennie (klimatyzacja postojowa ma własny limit). Blokowanie i wyłączanie mają własne limity poniżej. Blokowanie, odblokowanie, światła i klakson każdorazowo krótko budzą samochód i zużywają odrobinę jego akumulatora 12 V (szacunkowo 0,03-0,1 Ah; zaparkowany samochód sam zużywa około 0,5-1 Ah dziennie). Klimatyzacja postojowa i ładowanie korzystają z instalacji wysokiego napięcia, która ładuje też akumulator 12 V. Prawdziwe ryzyko to pozostawione włączone światła i Flow wysyłające polecenia w pętli. Bezpiecznie: najwyżej 20 poleceń dziennie.",
+          "ru": "Разблокировка, свет, сигнал, двигатель, зарядка и другие команды в день (у предпрогрева свой лимит). У блокировки и выключения свои лимиты ниже. Блокировка, разблокировка, свет и сигнал каждый раз ненадолго будят автомобиль и расходуют совсем немного его 12-вольтового аккумулятора (оценка 0,03-0,1 А·ч; припаркованный автомобиль сам расходует около 0,5-1 А·ч в день). Предпрогрев и зарядка используют высоковольтную систему автомобиля, которая также заряжает 12-вольтовый аккумулятор. Настоящие риски — оставленный включённым свет и Flow, отправляющие команды в цикле. Безопасно: не более 20 команд в день.",
+          "ko": "하루 잠금 해제, 라이트, 경적, 엔진, 충전 및 기타 명령 수(사전 공조는 별도 한도). 잠금과 끄기는 아래에 별도 한도가 있습니다. 잠금, 잠금 해제, 라이트, 경적은 각각 차량을 잠깐 깨우며 12V 배터리를 아주 조금 사용합니다(추정 0.03-0.1Ah; 주차된 차량은 자체적으로 하루 약 0.5-1Ah 사용). 사전 공조와 충전은 차량의 고전압 시스템을 사용하며, 이 시스템이 12V 배터리도 충전합니다. 실제 위험은 켜진 채로 남은 라이트와 반복해서 명령을 보내는 Flow입니다. 안전값: 하루 최대 20개 명령."
         }
       },
       {
@@ -432,7 +952,15 @@
           "en": "Minutes between commands",
           "nl": "Minuten tussen opdrachten",
           "de": "Minuten zwischen Befehlen",
-          "fr": "Minutes entre les commandes"
+          "fr": "Minutes entre les commandes",
+          "it": "Minuti tra i comandi",
+          "es": "Minutos entre comandos",
+          "sv": "Minuter mellan kommandon",
+          "no": "Minutter mellom kommandoer",
+          "da": "Minutter mellem kommandoer",
+          "pl": "Minuty między poleceniami",
+          "ru": "Минут между командами",
+          "ko": "명령 사이 간격(분)"
         },
         "value": 1,
         "min": 0,
@@ -441,13 +969,29 @@
           "en": "min",
           "nl": "min",
           "de": "min",
-          "fr": "min"
+          "fr": "min",
+          "it": "min",
+          "es": "min",
+          "sv": "min",
+          "no": "min",
+          "da": "min",
+          "pl": "min",
+          "ru": "мин",
+          "ko": "분"
         },
         "hint": {
           "en": "The app refuses a new command within this time (locking and switching off have their own setting below). 0 = no wait. Safe: 1 minute or more.",
           "nl": "De app weigert een nieuwe opdracht binnen deze tijd (vergrendelen en uitzetten hebben hieronder een eigen instelling). 0 = niet wachten. Veilig: 1 minuut of meer.",
           "de": "Die App verweigert einen neuen Befehl innerhalb dieser Zeit (Verriegeln und Ausschalten haben unten eine eigene Einstellung). 0 = keine Wartezeit. Sicher: 1 Minute oder mehr.",
-          "fr": "L'app refuse une nouvelle commande pendant ce délai (verrouiller et éteindre ont leur propre paramètre ci-dessous). 0 = pas d'attente. Sûr : 1 minute ou plus."
+          "fr": "L'app refuse une nouvelle commande pendant ce délai (verrouiller et éteindre ont leur propre paramètre ci-dessous). 0 = pas d'attente. Sûr : 1 minute ou plus.",
+          "it": "L'app rifiuta un nuovo comando entro questo tempo (bloccare e spegnere hanno una propria impostazione qui sotto). 0 = nessuna attesa. Sicuro: 1 minuto o più.",
+          "es": "La app rechaza un comando nuevo dentro de este tiempo (bloquear y apagar tienen su propio ajuste abajo). 0 = sin espera. Seguro: 1 minuto o más.",
+          "sv": "Appen vägrar ett nytt kommando inom denna tid (låsning och avstängning har en egen inställning nedan). 0 = ingen väntan. Säkert: 1 minut eller mer.",
+          "no": "Appen avviser en ny kommando innen denne tiden (låsing og avslåing har en egen innstilling nedenfor). 0 = ingen venting. Trygt: 1 minutt eller mer.",
+          "da": "Appen afviser en ny kommando inden for denne tid (låsning og slukning har deres egen indstilling nedenfor). 0 = ingen ventetid. Sikkert: 1 minut eller mere.",
+          "pl": "Aplikacja odrzuca nowe polecenie w tym czasie (blokowanie i wyłączanie mają własne ustawienie poniżej). 0 = bez oczekiwania. Bezpiecznie: 1 minuta lub więcej.",
+          "ru": "Приложение отклоняет новую команду в течение этого времени (у блокировки и выключения своя настройка ниже). 0 = без ожидания. Безопасно: 1 минута или больше.",
+          "ko": "앱은 이 시간 안에는 새 명령을 거부합니다(잠금과 끄기는 아래에 별도 설정이 있음). 0 = 대기 없음. 안전값: 1분 이상."
         }
       },
       {
@@ -457,7 +1001,15 @@
           "en": "Lowest battery for commands",
           "nl": "Laagste batterij voor opdrachten",
           "de": "Niedrigster Akkustand für Befehle",
-          "fr": "Batterie minimale pour les commandes"
+          "fr": "Batterie minimale pour les commandes",
+          "it": "Batteria minima per i comandi",
+          "es": "Batería mínima para comandos",
+          "sv": "Lägsta batterinivå för kommandon",
+          "no": "Laveste batteri for kommandoer",
+          "da": "Laveste batteri til kommandoer",
+          "pl": "Minimalna bateria dla poleceń",
+          "ru": "Минимальный заряд для команд",
+          "ko": "명령을 위한 최소 배터리"
         },
         "value": 20,
         "min": 0,
@@ -466,13 +1018,29 @@
           "en": "%",
           "nl": "%",
           "de": "%",
-          "fr": "%"
+          "fr": "%",
+          "it": "%",
+          "es": "%",
+          "sv": "%",
+          "no": "%",
+          "da": "%",
+          "pl": "%",
+          "ru": "%",
+          "ko": "%"
         },
         "hint": {
           "en": "Below this drive battery level the app refuses commands (except locking and switching off), unless the car is charging. Not used for cars without a drive battery. 0 = no limit.",
           "nl": "Onder dit niveau van de rijbatterij weigert de app opdrachten (behalve vergrendelen en uitzetten), behalve als de auto laadt. Niet gebruikt bij auto's zonder rijbatterij. 0 = geen limiet.",
           "de": "Unter diesem Stand der Antriebsbatterie verweigert die App Befehle (außer Verriegeln und Ausschalten), außer das Auto lädt. Nicht verwendet für Autos ohne Antriebsbatterie. 0 = keine Grenze.",
-          "fr": "En dessous de ce niveau de la batterie de traction, l'app refuse les commandes (sauf verrouiller et éteindre), sauf si la voiture charge. Non utilisé pour les voitures sans batterie de traction. 0 = pas de limite."
+          "fr": "En dessous de ce niveau de la batterie de traction, l'app refuse les commandes (sauf verrouiller et éteindre), sauf si la voiture charge. Non utilisé pour les voitures sans batterie de traction. 0 = pas de limite.",
+          "it": "Sotto questo livello della batteria di trazione l'app rifiuta i comandi (tranne bloccare e spegnere), a meno che l'auto non sia in carica. Non usato per auto senza batteria di trazione. 0 = nessun limite.",
+          "es": "Por debajo de este nivel de la batería de tracción la app rechaza los comandos (excepto bloquear y apagar), salvo que el coche esté cargando. No se usa en coches sin batería de tracción. 0 = sin límite.",
+          "sv": "Under denna nivå på drivbatteriet vägrar appen kommandon (utom låsning och avstängning), om inte bilen laddar. Används inte för bilar utan drivbatteri. 0 = ingen gräns.",
+          "no": "Under dette nivået på drivbatteriet avviser appen kommandoer (unntatt låsing og avslåing), med mindre bilen lader. Brukes ikke for biler uten drivbatteri. 0 = ingen grense.",
+          "da": "Under dette niveau på drivbatteriet afviser appen kommandoer (undtagen låsning og slukning), medmindre bilen oplader. Bruges ikke til biler uden drivbatteri. 0 = ingen grænse.",
+          "pl": "Poniżej tego poziomu baterii trakcyjnej aplikacja odrzuca polecenia (oprócz blokowania i wyłączania), chyba że samochód się ładuje. Nie dotyczy samochodów bez baterii trakcyjnej. 0 = bez limitu.",
+          "ru": "Ниже этого уровня тяговой батареи приложение отклоняет команды (кроме блокировки и выключения), если автомобиль не заряжается. Не используется для автомобилей без тяговой батареи. 0 = без ограничения.",
+          "ko": "이 구동 배터리 수준보다 낮으면 차량이 충전 중이 아닌 한 앱은 명령을 거부합니다(잠금 및 끄기 제외). 구동 배터리가 없는 차량에는 사용되지 않습니다. 0 = 제한 없음."
         }
       },
       {
@@ -482,7 +1050,15 @@
           "en": "Wait for the car's confirmation",
           "nl": "Wachten op bevestiging van de auto",
           "de": "Auf die Bestätigung des Autos warten",
-          "fr": "Attendre la confirmation de la voiture"
+          "fr": "Attendre la confirmation de la voiture",
+          "it": "Attendi la conferma dell'auto",
+          "es": "Esperar la confirmación del coche",
+          "sv": "Vänta på bilens bekräftelse",
+          "no": "Vent på bilens bekreftelse",
+          "da": "Vent på bilens bekræftelse",
+          "pl": "Czekaj na potwierdzenie samochodu",
+          "ru": "Ждать подтверждения автомобиля",
+          "ko": "차량 확인 대기"
         },
         "value": 120,
         "min": 20,
@@ -491,13 +1067,29 @@
           "en": "s",
           "nl": "s",
           "de": "s",
-          "fr": "s"
+          "fr": "s",
+          "it": "s",
+          "es": "s",
+          "sv": "s",
+          "no": "s",
+          "da": "s",
+          "pl": "s",
+          "ru": "с",
+          "ko": "초"
         },
         "hint": {
           "en": "After lock, unlock or charge now, the app checks the car's last report (without waking it) until it shows the change. Measured on a bZ4X: lock 21 seconds, unlock 82 seconds. Safe: 120 seconds. When the wait ends first, the command may still have worked: the Flow gets 'not confirmed yet'.",
           "nl": "Na vergrendelen, ontgrendelen of nu laden controleert de app de laatste melding van de auto (zonder hem te wekken) tot de wijziging zichtbaar is. Gemeten op een bZ4X: vergrendelen 21 seconden, ontgrendelen 82 seconden. Veilig: 120 seconden. Is het wachten eerder voorbij, dan kan de opdracht toch gelukt zijn: de Flow krijgt 'nog niet bevestigd'.",
           "de": "Nach Verriegeln, Entriegeln oder Jetzt laden prüft die App die letzte Meldung des Autos (ohne es zu wecken), bis die Änderung sichtbar ist. Gemessen an einem bZ4X: Verriegeln 21 Sekunden, Entriegeln 82 Sekunden. Sicher: 120 Sekunden. Endet die Wartezeit zuerst, kann der Befehl trotzdem funktioniert haben: der Flow erhält 'noch nicht bestätigt'.",
-          "fr": "Après verrouiller, déverrouiller ou charger maintenant, l'app vérifie le dernier rapport de la voiture (sans la réveiller) jusqu'à ce qu'il montre le changement. Mesuré sur une bZ4X : verrouillage 21 secondes, déverrouillage 82 secondes. Sûr : 120 secondes. Si l'attente se termine d'abord, la commande a peut-être quand même fonctionné : le Flow reçoit « pas encore confirmé »."
+          "fr": "Après verrouiller, déverrouiller ou charger maintenant, l'app vérifie le dernier rapport de la voiture (sans la réveiller) jusqu'à ce qu'il montre le changement. Mesuré sur une bZ4X : verrouillage 21 secondes, déverrouillage 82 secondes. Sûr : 120 secondes. Si l'attente se termine d'abord, la commande a peut-être quand même fonctionné : le Flow reçoit « pas encore confirmé ».",
+          "it": "Dopo blocca, sblocca o ricarica ora, l'app controlla l'ultimo rapporto dell'auto (senza svegliarla) finché non mostra la modifica. Misurato su una bZ4X: blocco 21 secondi, sblocco 82 secondi. Sicuro: 120 secondi. Se l'attesa finisce prima, il comando potrebbe aver funzionato comunque: il Flow riceve 'non ancora confermato'.",
+          "es": "Tras bloquear, desbloquear o cargar ahora, la app consulta el último informe del coche (sin despertarlo) hasta que muestre el cambio. Medido en un bZ4X: bloqueo 21 segundos, desbloqueo 82 segundos. Seguro: 120 segundos. Si la espera termina antes, puede que el comando haya funcionado igualmente: el Flow recibe 'aún no confirmado'.",
+          "sv": "Efter lås, lås upp eller ladda nu kontrollerar appen bilens senaste rapport (utan att väcka den) tills ändringen syns. Uppmätt på en bZ4X: låsning 21 sekunder, upplåsning 82 sekunder. Säkert: 120 sekunder. Tar väntan slut först kan kommandot ändå ha fungerat: flödet får 'ännu inte bekräftat'.",
+          "no": "Etter lås, lås opp eller lad nå sjekker appen bilens siste rapport (uten å vekke den) til endringen vises. Målt på en bZ4X: låsing 21 sekunder, opplåsing 82 sekunder. Trygt: 120 sekunder. Hvis ventetiden går ut først, kan kommandoen likevel ha virket: flyten får 'ikke bekreftet ennå'.",
+          "da": "Efter lås, lås op eller oplad nu tjekker appen bilens seneste rapport (uden at vække den), indtil ændringen vises. Målt på en bZ4X: låsning 21 sekunder, oplåsning 82 sekunder. Sikkert: 120 sekunder. Hvis ventetiden udløber først, kan kommandoen alligevel have virket: flowet får 'endnu ikke bekræftet'.",
+          "pl": "Po zablokowaniu, odblokowaniu lub ładowaniu teraz aplikacja sprawdza ostatni raport samochodu (bez budzenia go), aż pokaże zmianę. Zmierzone na bZ4X: blokowanie 21 sekund, odblokowanie 82 sekundy. Bezpiecznie: 120 sekund. Jeśli czas oczekiwania skończy się wcześniej, polecenie mogło mimo to zadziałać: Flow otrzymuje 'jeszcze nie potwierdzono'.",
+          "ru": "После блокировки, разблокировки или зарядки сейчас приложение проверяет последний отчёт автомобиля (не будя его), пока не увидит изменение. Измерено на bZ4X: блокировка 21 секунда, разблокировка 82 секунды. Безопасно: 120 секунд. Если ожидание закончится раньше, команда всё равно могла сработать: Flow получит 'ещё не подтверждено'.",
+          "ko": "잠금, 잠금 해제 또는 지금 충전 후, 앱은 변경이 보일 때까지 차량의 마지막 보고를 확인합니다(차량을 깨우지 않음). bZ4X에서 측정: 잠금 21초, 잠금 해제 82초. 안전값: 120초. 대기가 먼저 끝나도 명령은 작동했을 수 있으며, Flow는 '아직 확인되지 않음'을 받습니다."
         }
       },
       {
@@ -507,7 +1099,15 @@
           "en": "Check every (while waiting)",
           "nl": "Controleren elke (tijdens het wachten)",
           "de": "Prüfen alle (während des Wartens)",
-          "fr": "Vérifier toutes les (pendant l'attente)"
+          "fr": "Vérifier toutes les (pendant l'attente)",
+          "it": "Controlla ogni (durante l'attesa)",
+          "es": "Comprobar cada (durante la espera)",
+          "sv": "Kontrollera var (under väntan)",
+          "no": "Sjekk hvert (mens den venter)",
+          "da": "Tjek hver (under ventetiden)",
+          "pl": "Sprawdzaj co (podczas oczekiwania)",
+          "ru": "Проверять каждые (во время ожидания)",
+          "ko": "확인 간격(대기 중)"
         },
         "value": 10,
         "min": 5,
@@ -516,13 +1116,29 @@
           "en": "s",
           "nl": "s",
           "de": "s",
-          "fr": "s"
+          "fr": "s",
+          "it": "s",
+          "es": "s",
+          "sv": "s",
+          "no": "s",
+          "da": "s",
+          "pl": "s",
+          "ru": "с",
+          "ko": "초"
         },
         "hint": {
           "en": "While waiting for the confirmation, the app reads the car's last report this often. These reads never wake the car. Safe: 10 seconds.",
           "nl": "Tijdens het wachten op de bevestiging leest de app zo vaak de laatste melding van de auto. Deze uitlezingen maken de auto nooit wakker. Veilig: 10 seconden.",
           "de": "Während des Wartens auf die Bestätigung liest die App so oft die letzte Meldung des Autos. Diese Auslesungen wecken das Auto nie. Sicher: 10 Sekunden.",
-          "fr": "Pendant l'attente de la confirmation, l'app lit le dernier rapport de la voiture à cette fréquence. Ces lectures ne réveillent jamais la voiture. Sûr : 10 secondes."
+          "fr": "Pendant l'attente de la confirmation, l'app lit le dernier rapport de la voiture à cette fréquence. Ces lectures ne réveillent jamais la voiture. Sûr : 10 secondes.",
+          "it": "Durante l'attesa della conferma, l'app legge l'ultimo rapporto dell'auto con questa frequenza. Queste letture non svegliano mai l'auto. Sicuro: 10 secondi.",
+          "es": "Mientras espera la confirmación, la app lee el último informe del coche con esta frecuencia. Estas lecturas nunca despiertan el coche. Seguro: 10 segundos.",
+          "sv": "Medan appen väntar på bekräftelsen läser den bilens senaste rapport så här ofta. Dessa avläsningar väcker aldrig bilen. Säkert: 10 sekunder.",
+          "no": "Mens appen venter på bekreftelsen, leser den bilens siste rapport så ofte. Disse avlesningene vekker aldri bilen. Trygt: 10 sekunder.",
+          "da": "Mens appen venter på bekræftelsen, læser den bilens seneste rapport så ofte. Disse aflæsninger vækker aldrig bilen. Sikkert: 10 sekunder.",
+          "pl": "Podczas oczekiwania na potwierdzenie aplikacja odczytuje ostatni raport samochodu z tą częstotliwością. Te odczyty nigdy nie budzą samochodu. Bezpiecznie: 10 sekund.",
+          "ru": "Во время ожидания подтверждения приложение читает последний отчёт автомобиля с такой частотой. Эти чтения никогда не будят автомобиль. Безопасно: 10 секунд.",
+          "ko": "확인을 기다리는 동안 앱은 이 간격으로 차량의 마지막 보고를 읽습니다. 이 읽기는 차량을 절대 깨우지 않습니다. 안전값: 10초."
         }
       },
       {
@@ -532,7 +1148,15 @@
           "en": "Lights off after",
           "nl": "Lichten uit na",
           "de": "Licht aus nach",
-          "fr": "Éteindre les feux après"
+          "fr": "Éteindre les feux après",
+          "it": "Spegni le luci dopo",
+          "es": "Apagar las luces tras",
+          "sv": "Släck lamporna efter",
+          "no": "Slå av lysene etter",
+          "da": "Sluk lyset efter",
+          "pl": "Wyłącz światła po",
+          "ru": "Выключить свет через",
+          "ko": "라이트 끄기까지"
         },
         "value": 5,
         "min": 0,
@@ -541,13 +1165,29 @@
           "en": "min",
           "nl": "min",
           "de": "min",
-          "fr": "min"
+          "fr": "min",
+          "it": "min",
+          "es": "min",
+          "sv": "min",
+          "no": "min",
+          "da": "min",
+          "pl": "min",
+          "ru": "мин",
+          "ko": "분"
         },
         "hint": {
           "en": "Headlights switched on by a Flow are switched off automatically (hazard lights switch themselves off after about a minute) after this time, so they cannot drain the 12 V battery (5-10 A while on). 0 = never (not advised).",
           "nl": "Koplampen die een Flow aanzet, gaan na deze tijd automatisch uit (alarmlichten gaan na ongeveer een minuut vanzelf uit), zodat ze de 12V-accu niet leeg kunnen trekken (5-10 A zolang ze aan zijn). 0 = nooit (niet aangeraden).",
           "de": "Von einem Flow eingeschaltete Scheinwerfer werden nach dieser Zeit automatisch ausgeschaltet (Warnblinker schalten sich nach etwa einer Minute selbst aus), damit sie die 12-V-Batterie nicht entladen können (5-10 A im eingeschalteten Zustand). 0 = nie (nicht empfohlen).",
-          "fr": "Les phares allumés par un Flow sont éteints automatiquement après ce délai (les feux de détresse s'éteignent d'eux-mêmes après environ une minute), pour qu'ils ne puissent pas vider la batterie 12 V (5-10 A lorsqu'ils sont allumés). 0 = jamais (déconseillé)."
+          "fr": "Les phares allumés par un Flow sont éteints automatiquement après ce délai (les feux de détresse s'éteignent d'eux-mêmes après environ une minute), pour qu'ils ne puissent pas vider la batterie 12 V (5-10 A lorsqu'ils sont allumés). 0 = jamais (déconseillé).",
+          "it": "I fari accesi da un Flow vengono spenti automaticamente dopo questo tempo (le luci di emergenza si spengono da sole dopo circa un minuto), così non possono scaricare la batteria da 12 V (5-10 A quando accesi). 0 = mai (sconsigliato).",
+          "es": "Los faros encendidos por un Flow se apagan automáticamente tras este tiempo (las luces de emergencia se apagan solas tras un minuto aprox.), para que no puedan descargar la batería de 12 V (5-10 A encendidos). 0 = nunca (no recomendado).",
+          "sv": "Strålkastare som tänts av ett flöde släcks automatiskt efter denna tid (varningsblinkers slocknar själva efter ungefär en minut), så att de inte kan ladda ur 12 V-batteriet (5-10 A när de är på). 0 = aldrig (rekommenderas inte).",
+          "no": "Frontlys som er slått på av en flyt, slås av automatisk etter denne tiden (nødblink slukker av seg selv etter omtrent ett minutt), slik at de ikke kan tappe 12 V-batteriet (5-10 A når de er på). 0 = aldri (anbefales ikke).",
+          "da": "Forlygter tændt af et flow slukkes automatisk efter denne tid (havariblink slukker selv efter ca. et minut), så de ikke kan dræne 12 V-batteriet (5-10 A, når de er tændt). 0 = aldrig (anbefales ikke).",
+          "pl": "Reflektory włączone przez Flow są automatycznie wyłączane po tym czasie (światła awaryjne gasną same po około minucie), aby nie rozładowały akumulatora 12 V (5-10 A po włączeniu). 0 = nigdy (niezalecane).",
+          "ru": "Фары, включённые через Flow, автоматически выключаются через это время (аварийная сигнализация гаснет сама примерно через минуту), чтобы они не разрядили 12-вольтовый аккумулятор (5-10 А во включённом состоянии). 0 = никогда (не рекомендуется).",
+          "ko": "Flow로 켠 전조등은 이 시간 후 자동으로 꺼집니다(비상등은 약 1분 후 스스로 꺼짐). 12V 배터리가 방전되지 않도록 하기 위함입니다(켜져 있을 때 5-10A). 0 = 끄지 않음(권장하지 않음)."
         }
       },
       {
@@ -557,7 +1197,15 @@
           "en": "Keep trying lights off for",
           "nl": "Lichten uit blijven proberen gedurende",
           "de": "Licht-aus weiter versuchen für",
-          "fr": "Continuer d'essayer d'éteindre les feux pendant"
+          "fr": "Continuer d'essayer d'éteindre les feux pendant",
+          "it": "Continua a provare a spegnere le luci per",
+          "es": "Seguir intentando apagar las luces durante",
+          "sv": "Fortsätt försöka släcka lamporna i",
+          "no": "Fortsett å prøve å slå av lysene i",
+          "da": "Bliv ved med at prøve at slukke lyset i",
+          "pl": "Ponawiaj wyłączanie świateł przez",
+          "ru": "Продолжать попытки выключить свет в течение",
+          "ko": "라이트 끄기 재시도 시간"
         },
         "value": 5,
         "min": 1,
@@ -566,13 +1214,29 @@
           "en": "min",
           "nl": "min",
           "de": "min",
-          "fr": "min"
+          "fr": "min",
+          "it": "min",
+          "es": "min",
+          "sv": "min",
+          "no": "min",
+          "da": "min",
+          "pl": "min",
+          "ru": "мин",
+          "ko": "분"
         },
         "hint": {
           "en": "If the automatic 'off' cannot be sent at once (another command or read is running), the app tries again until this time has passed. If Toyota refuses it, the app tries once more and then shows a warning. Safe: 5 minutes.",
           "nl": "Kan het automatische 'uit' niet meteen gestuurd worden (er loopt een andere opdracht of uitlezing), dan probeert de app het opnieuw tot deze tijd voorbij is. Weigert Toyota het, dan probeert de app het nog één keer en toont dan een waarschuwing. Veilig: 5 minuten.",
           "de": "Kann das automatische 'Aus' nicht sofort gesendet werden (ein anderer Befehl oder ein Auslesen läuft), versucht die App es erneut, bis diese Zeit vergangen ist. Lehnt Toyota es ab, versucht die App es noch einmal und zeigt dann eine Warnung. Sicher: 5 Minuten.",
-          "fr": "Si l'« arrêt » automatique ne peut pas être envoyé tout de suite (une autre commande ou lecture est en cours), l'app réessaie jusqu'à ce que ce délai soit écoulé. Si Toyota le refuse, l'app réessaie une fois puis affiche un avertissement. Sûr : 5 minutes."
+          "fr": "Si l'« arrêt » automatique ne peut pas être envoyé tout de suite (une autre commande ou lecture est en cours), l'app réessaie jusqu'à ce que ce délai soit écoulé. Si Toyota le refuse, l'app réessaie une fois puis affiche un avertissement. Sûr : 5 minutes.",
+          "it": "Se lo 'spegnimento' automatico non può essere inviato subito (è in corso un altro comando o una lettura), l'app riprova finché non è trascorso questo tempo. Se Toyota lo rifiuta, l'app riprova una volta e poi mostra un avviso. Sicuro: 5 minuti.",
+          "es": "Si el 'apagado' automático no puede enviarse de inmediato (hay otro comando o lectura en curso), la app lo reintenta hasta que pase este tiempo. Si Toyota lo rechaza, la app reintenta una vez y luego muestra un aviso. Seguro: 5 minutos.",
+          "sv": "Om den automatiska 'av' inte kan skickas direkt (ett annat kommando eller en avläsning pågår) försöker appen igen tills denna tid har gått. Om Toyota avvisar den försöker appen en gång till och visar sedan en varning. Säkert: 5 minuter.",
+          "no": "Hvis den automatiske 'av' ikke kan sendes med en gang (en annen kommando eller avlesning pågår), prøver appen igjen til denne tiden har gått. Hvis Toyota avviser den, prøver appen én gang til og viser deretter en advarsel. Trygt: 5 minutter.",
+          "da": "Hvis det automatiske 'fra' ikke kan sendes med det samme (en anden kommando eller aflæsning er i gang), prøver appen igen, indtil denne tid er gået. Hvis Toyota afviser det, prøver appen én gang til og viser derefter en advarsel. Sikkert: 5 minutter.",
+          "pl": "Jeśli automatycznego 'wyłączenia' nie można wysłać od razu (trwa inne polecenie lub odczyt), aplikacja ponawia próbę, aż minie ten czas. Jeśli Toyota je odrzuci, aplikacja próbuje jeszcze raz, a potem pokazuje ostrzeżenie. Bezpiecznie: 5 minut.",
+          "ru": "Если автоматическое 'выключение' нельзя отправить сразу (идёт другая команда или чтение), приложение повторяет попытки, пока не пройдёт это время. Если Toyota отклонит его, приложение попробует ещё раз, а затем покажет предупреждение. Безопасно: 5 минут.",
+          "ko": "자동 '끄기'를 바로 보낼 수 없으면(다른 명령이나 읽기가 진행 중) 이 시간이 지날 때까지 앱이 다시 시도합니다. Toyota가 거부하면 앱은 한 번 더 시도한 후 경고를 표시합니다. 안전값: 5분."
         }
       },
       {
@@ -582,7 +1246,15 @@
           "en": "Lock / off commands per day",
           "nl": "Vergrendel- / uit-opdrachten per dag",
           "de": "Verriegel- / Aus-Befehle pro Tag",
-          "fr": "Commandes de verrouillage / arrêt par jour"
+          "fr": "Commandes de verrouillage / arrêt par jour",
+          "it": "Comandi di blocco / spegnimento al giorno",
+          "es": "Comandos de bloqueo / apagado por día",
+          "sv": "Lås- / av-kommandon per dag",
+          "no": "Lås- / av-kommandoer per dag",
+          "da": "Låse- / sluk-kommandoer pr. dag",
+          "pl": "Poleceń blokowania / wyłączania dziennie",
+          "ru": "Команд блокировки / выключения в день",
+          "ko": "하루 잠금 / 끄기 명령 수"
         },
         "value": 20,
         "min": 1,
@@ -591,7 +1263,15 @@
           "en": "Locking, switching lights or the engine off, closing windows and stopping pre-heat are allowed past the normal limits, but at most this many per day (protects against a Flow in a loop). Safe: 20.",
           "nl": "Vergrendelen, lichten of motor uitzetten, ramen sluiten en voorverwarmen stoppen mogen buiten de gewone limieten om, maar hoogstens zo vaak per dag (beschermt tegen een Flow in een lus). Veilig: 20.",
           "de": "Verriegeln, Licht oder Motor ausschalten, Fenster schließen und Vorklimatisierung stoppen sind über die normalen Grenzen hinaus erlaubt, aber höchstens so oft pro Tag (schützt vor einem Flow in einer Schleife). Sicher: 20.",
-          "fr": "Verrouiller, éteindre les feux ou le moteur, fermer les vitres et arrêter la préclimatisation sont autorisés au-delà des limites normales, mais au maximum ce nombre de fois par jour (protège contre un Flow en boucle). Sûr : 20."
+          "fr": "Verrouiller, éteindre les feux ou le moteur, fermer les vitres et arrêter la préclimatisation sont autorisés au-delà des limites normales, mais au maximum ce nombre de fois par jour (protège contre un Flow en boucle). Sûr : 20.",
+          "it": "Bloccare, spegnere luci o motore, chiudere i finestrini e fermare la preclimatizzazione sono consentiti oltre i limiti normali, ma al massimo tante volte al giorno (protegge da un Flow in un ciclo). Sicuro: 20.",
+          "es": "Bloquear, apagar luces o motor, cerrar ventanillas y detener la preclimatización se permiten por encima de los límites normales, pero como máximo estas veces al día (protege contra un Flow en bucle). Seguro: 20.",
+          "sv": "Låsning, att släcka lampor eller stänga av motorn, stänga fönster och stoppa förvärmning tillåts utöver de vanliga gränserna, men högst så här många gånger per dag (skyddar mot ett flöde i en loop). Säkert: 20.",
+          "no": "Låsing, å slå av lys eller motor, lukke vinduer og stoppe forvarming er tillatt utover de vanlige grensene, men høyst så mange ganger per dag (beskytter mot en flyt i en løkke). Trygt: 20.",
+          "da": "Låsning, slukning af lys eller motor, lukning af vinduer og stop af forvarmning er tilladt ud over de normale grænser, men højst så mange gange pr. dag (beskytter mod et flow i en løkke). Sikkert: 20.",
+          "pl": "Blokowanie, wyłączanie świateł lub silnika, zamykanie szyb i zatrzymywanie klimatyzacji postojowej są dozwolone ponad zwykłe limity, ale najwyżej tyle razy dziennie (chroni przed Flow w pętli). Bezpiecznie: 20.",
+          "ru": "Блокировка, выключение света или двигателя, закрытие окон и остановка предпрогрева разрешены сверх обычных лимитов, но не чаще этого числа раз в день (защищает от Flow в цикле). Безопасно: 20.",
+          "ko": "잠금, 라이트나 엔진 끄기, 창문 닫기, 사전 공조 중지는 일반 한도를 넘어서도 허용되지만, 하루 최대 이 횟수까지입니다(반복 실행되는 Flow로부터 보호). 안전값: 20."
         }
       },
       {
@@ -601,7 +1281,15 @@
           "en": "Seconds between lock / off commands",
           "nl": "Seconden tussen vergrendel- / uit-opdrachten",
           "de": "Sekunden zwischen Verriegel- / Aus-Befehlen",
-          "fr": "Secondes entre les commandes de verrouillage / arrêt"
+          "fr": "Secondes entre les commandes de verrouillage / arrêt",
+          "it": "Secondi tra i comandi di blocco / spegnimento",
+          "es": "Segundos entre comandos de bloqueo / apagado",
+          "sv": "Sekunder mellan lås- / av-kommandon",
+          "no": "Sekunder mellom lås- / av-kommandoer",
+          "da": "Sekunder mellem låse- / sluk-kommandoer",
+          "pl": "Sekundy między poleceniami blokowania / wyłączania",
+          "ru": "Секунд между командами блокировки / выключения",
+          "ko": "잠금 / 끄기 명령 사이 간격(초)"
         },
         "value": 20,
         "min": 5,
@@ -610,13 +1298,29 @@
           "en": "s",
           "nl": "s",
           "de": "s",
-          "fr": "s"
+          "fr": "s",
+          "it": "s",
+          "es": "s",
+          "sv": "s",
+          "no": "s",
+          "da": "s",
+          "pl": "s",
+          "ru": "с",
+          "ko": "초"
         },
         "hint": {
           "en": "Minimum time between two lock / off commands. Safe: 20 seconds.",
           "nl": "Minimale tijd tussen twee vergrendel- / uit-opdrachten. Veilig: 20 seconden.",
           "de": "Mindestzeit zwischen zwei Verriegel- / Aus-Befehlen. Sicher: 20 Sekunden.",
-          "fr": "Délai minimal entre deux commandes de verrouillage / arrêt. Sûr : 20 secondes."
+          "fr": "Délai minimal entre deux commandes de verrouillage / arrêt. Sûr : 20 secondes.",
+          "it": "Tempo minimo tra due comandi di blocco / spegnimento. Sicuro: 20 secondi.",
+          "es": "Tiempo mínimo entre dos comandos de bloqueo / apagado. Seguro: 20 segundos.",
+          "sv": "Minsta tid mellan två lås- / av-kommandon. Säkert: 20 sekunder.",
+          "no": "Minste tid mellom to lås- / av-kommandoer. Trygt: 20 sekunder.",
+          "da": "Mindste tid mellem to låse- / sluk-kommandoer. Sikkert: 20 sekunder.",
+          "pl": "Minimalny czas między dwoma poleceniami blokowania / wyłączania. Bezpiecznie: 20 sekund.",
+          "ru": "Минимальное время между двумя командами блокировки / выключения. Безопасно: 20 секунд.",
+          "ko": "두 잠금 / 끄기 명령 사이의 최소 시간입니다. 안전값: 20초."
         }
       },
       {
@@ -626,14 +1330,30 @@
           "en": "Allow unlock and opening",
           "nl": "Ontgrendelen en openen toestaan",
           "de": "Entriegeln und Öffnen erlauben",
-          "fr": "Autoriser le déverrouillage et l'ouverture"
+          "fr": "Autoriser le déverrouillage et l'ouverture",
+          "it": "Consenti sblocco e apertura",
+          "es": "Permitir desbloqueo y apertura",
+          "sv": "Tillåt upplåsning och öppning",
+          "no": "Tillat opplåsing og åpning",
+          "da": "Tillad oplåsning og åbning",
+          "pl": "Zezwalaj na odblokowanie i otwieranie",
+          "ru": "Разрешить разблокировку и открытие",
+          "ko": "잠금 해제 및 열기 허용"
         },
         "value": false,
         "hint": {
           "en": "Off = Flows cannot unlock the doors or tailgate or open windows. Switch on only if your Flows really need it.",
           "nl": "Uit = Flows kunnen de portieren of achterklep niet ontgrendelen en geen ramen openen. Zet het alleen aan als je Flows het echt nodig hebben.",
           "de": "Aus = Flows können die Türen oder die Heckklappe nicht entriegeln und keine Fenster öffnen. Nur einschalten, wenn deine Flows es wirklich brauchen.",
-          "fr": "Désactivé = les Flows ne peuvent pas déverrouiller les portes ou le hayon ni ouvrir les vitres. N'activez que si vos Flows en ont vraiment besoin."
+          "fr": "Désactivé = les Flows ne peuvent pas déverrouiller les portes ou le hayon ni ouvrir les vitres. N'activez que si vos Flows en ont vraiment besoin.",
+          "it": "Disattivato = i Flow non possono sbloccare le porte o il portellone né aprire i finestrini. Attivalo solo se i tuoi Flow ne hanno davvero bisogno.",
+          "es": "Desactivado = los Flows no pueden desbloquear las puertas o el portón ni abrir ventanillas. Actívalo solo si tus Flows lo necesitan de verdad.",
+          "sv": "Av = flöden kan inte låsa upp dörrarna eller bakluckan eller öppna fönster. Slå bara på om dina flöden verkligen behöver det.",
+          "no": "Av = flyter kan ikke låse opp dørene eller bakluken eller åpne vinduer. Slå bare på hvis flytene dine virkelig trenger det.",
+          "da": "Fra = flows kan ikke låse dørene eller bagklappen op eller åbne vinduer. Slå det kun til, hvis dine flows virkelig har brug for det.",
+          "pl": "Wyłączone = Flow nie mogą odblokować drzwi ani klapy bagażnika ani otworzyć szyb. Włącz tylko wtedy, gdy Twoje Flow naprawdę tego potrzebują.",
+          "ru": "Выкл. = Flow не могут разблокировать двери или багажник и открывать окна. Включайте, только если вашим Flow это действительно нужно.",
+          "ko": "끄기 = Flow가 문이나 트렁크의 잠금을 해제하거나 창문을 열 수 없습니다. Flow에 꼭 필요할 때만 켜세요."
         }
       },
       {
@@ -643,14 +1363,30 @@
           "en": "Allow engine start",
           "nl": "Motor starten toestaan",
           "de": "Motorstart erlauben",
-          "fr": "Autoriser le démarrage du moteur"
+          "fr": "Autoriser le démarrage du moteur",
+          "it": "Consenti avvio del motore",
+          "es": "Permitir arranque del motor",
+          "sv": "Tillåt motorstart",
+          "no": "Tillat motorstart",
+          "da": "Tillad motorstart",
+          "pl": "Zezwalaj na uruchomienie silnika",
+          "ru": "Разрешить запуск двигателя",
+          "ko": "엔진 시동 허용"
         },
         "value": false,
         "hint": {
           "en": "Hybrid and petrol cars only. Off = Flows cannot start the engine remotely.",
           "nl": "Alleen hybride en benzineauto's. Uit = Flows kunnen de motor niet op afstand starten.",
           "de": "Nur Hybrid- und Benzinautos. Aus = Flows können den Motor nicht aus der Ferne starten.",
-          "fr": "Voitures hybrides et essence uniquement. Désactivé = les Flows ne peuvent pas démarrer le moteur à distance."
+          "fr": "Voitures hybrides et essence uniquement. Désactivé = les Flows ne peuvent pas démarrer le moteur à distance.",
+          "it": "Solo auto ibride e a benzina. Disattivato = i Flow non possono avviare il motore a distanza.",
+          "es": "Solo coches híbridos y de gasolina. Desactivado = los Flows no pueden arrancar el motor a distancia.",
+          "sv": "Endast hybrid- och bensinbilar. Av = flöden kan inte starta motorn på distans.",
+          "no": "Bare hybrid- og bensinbiler. Av = flyter kan ikke starte motoren på avstand.",
+          "da": "Kun hybrid- og benzinbiler. Fra = flows kan ikke starte motoren på afstand.",
+          "pl": "Tylko samochody hybrydowe i benzynowe. Wyłączone = Flow nie mogą zdalnie uruchomić silnika.",
+          "ru": "Только гибридные и бензиновые автомобили. Выкл. = Flow не могут запускать двигатель дистанционно.",
+          "ko": "하이브리드 및 가솔린 차량만 해당. 끄기 = Flow가 원격으로 엔진을 시동할 수 없습니다."
         }
       },
       {
@@ -660,14 +1396,30 @@
           "en": "Allow charging commands",
           "nl": "Laadopdrachten toestaan",
           "de": "Ladebefehle erlauben",
-          "fr": "Autoriser les commandes de charge"
+          "fr": "Autoriser les commandes de charge",
+          "it": "Consenti comandi di ricarica",
+          "es": "Permitir comandos de carga",
+          "sv": "Tillåt laddkommandon",
+          "no": "Tillat ladekommandoer",
+          "da": "Tillad opladningskommandoer",
+          "pl": "Zezwalaj na polecenia ładowania",
+          "ru": "Разрешить команды зарядки",
+          "ko": "충전 명령 허용"
         },
         "value": false,
         "hint": {
           "en": "'Charge now' and the car's next charge time. These can conflict with a smart charger or another app that controls charging.",
           "nl": "'Nu laden' en de volgende laadtijd van de auto. Die kunnen botsen met een slimme laadpaal of een andere app die het laden regelt.",
           "de": "'Jetzt laden' und die nächste Ladezeit des Autos. Diese können mit einer intelligenten Wallbox oder einer anderen App, die das Laden steuert, in Konflikt geraten.",
-          "fr": "« Charger maintenant » et la prochaine heure de charge de la voiture. Ces commandes peuvent entrer en conflit avec une borne intelligente ou une autre app qui gère la charge."
+          "fr": "« Charger maintenant » et la prochaine heure de charge de la voiture. Ces commandes peuvent entrer en conflit avec une borne intelligente ou une autre app qui gère la charge.",
+          "it": "'Ricarica ora' e il prossimo orario di ricarica dell'auto. Possono entrare in conflitto con un wallbox intelligente o con un'altra app che gestisce la ricarica.",
+          "es": "'Cargar ahora' y la próxima hora de carga del coche. Pueden entrar en conflicto con un cargador inteligente u otra app que gestione la carga.",
+          "sv": "'Ladda nu' och bilens nästa laddtid. De kan krocka med en smart laddbox eller en annan app som styr laddningen.",
+          "no": "'Lad nå' og bilens neste ladetid. Disse kan komme i konflikt med en smart ladeboks eller en annen app som styrer ladingen.",
+          "da": "'Oplad nu' og bilens næste opladningstid. De kan komme i konflikt med en smart ladeboks eller en anden app, der styrer opladningen.",
+          "pl": "'Ładuj teraz' i następna godzina ładowania samochodu. Mogą kolidować z inteligentną ładowarką lub inną aplikacją sterującą ładowaniem.",
+          "ru": "'Зарядить сейчас' и следующее время зарядки автомобиля. Они могут конфликтовать с умной зарядной станцией или другим приложением, управляющим зарядкой.",
+          "ko": "'지금 충전'과 차량의 다음 충전 시간입니다. 스마트 충전기나 충전을 제어하는 다른 앱과 충돌할 수 있습니다."
         }
       },
       {
@@ -677,14 +1429,30 @@
           "en": "Allow waking the car for fresh data",
           "nl": "Auto wekken voor verse gegevens toestaan",
           "de": "Wecken des Autos für neue Daten erlauben",
-          "fr": "Autoriser le réveil de la voiture pour des données récentes"
+          "fr": "Autoriser le réveil de la voiture pour des données récentes",
+          "it": "Consenti di svegliare l'auto per dati aggiornati",
+          "es": "Permitir despertar el coche para datos nuevos",
+          "sv": "Tillåt att väcka bilen för färska data",
+          "no": "Tillat å vekke bilen for ferske data",
+          "da": "Tillad at vække bilen for friske data",
+          "pl": "Zezwalaj na budzenie samochodu po świeże dane",
+          "ru": "Разрешить будить автомобиль для свежих данных",
+          "ko": "최신 데이터를 위해 차량 깨우기 허용"
         },
         "value": false,
         "hint": {
           "en": "Off by default. Normally the app only reads what the car last sent by itself, which never wakes it. When on, the Flow card 'Get fresh data from the car' asks the car to send a new report now. That WAKES THE CAR and costs its 12 V battery, like any command, and counts toward the command limits above. Use it sparingly, for example once before you leave. Side effect seen in a test: the car may answer with only its battery %, and the range then stays empty, also in the MyToyota app, until the car's next full report (in the test about 15 minutes later).",
           "nl": "Standaard uit. Normaal leest de app alleen wat de auto zelf het laatst stuurde, en dat maakt hem nooit wakker. Als het aan staat, vraagt de Flow-kaart 'Verse gegevens van de auto vragen' de auto om nu een nieuwe melding te sturen. Dat MAAKT DE AUTO WAKKER en kost stroom uit de 12V-accu, net als elke opdracht, en telt mee voor de opdrachtlimieten hierboven. Gebruik het spaarzaam, bijvoorbeeld één keer voor je vertrekt. Bijwerking in een test: de auto kan alleen met zijn batterijpercentage antwoorden; de actieradius blijft dan leeg, ook in de MyToyota-app, tot de volgende volledige melding (in de test zo'n 15 minuten later).",
           "de": "Standardmäßig aus. Normalerweise liest die App nur, was das Auto zuletzt von selbst gesendet hat, was es nie weckt. Wenn eingeschaltet, bittet die Flow-Karte 'Neue Daten vom Auto holen' das Auto, jetzt eine neue Meldung zu senden. Das WECKT DAS AUTO und belastet seine 12-V-Batterie wie jeder Befehl, und es zählt zu den Befehlsgrenzen oben. Sparsam verwenden, zum Beispiel einmal vor der Abfahrt. Nebenwirkung im Test: das Auto antwortet eventuell nur mit dem Akkustand in %, und die Reichweite bleibt dann leer, auch in der MyToyota-App, bis zur nächsten vollständigen Meldung des Autos (im Test etwa 15 Minuten später).",
-          "fr": "Désactivé par défaut. Normalement, l'app lit seulement ce que la voiture a envoyé d'elle-même en dernier, ce qui ne la réveille jamais. Si activé, la carte Flow « Obtenir des données récentes de la voiture » demande à la voiture d'envoyer un nouveau rapport maintenant. Cela RÉVEILLE LA VOITURE et sollicite sa batterie 12 V comme toute commande, et compte dans les limites de commandes ci-dessus. À utiliser avec modération, par exemple une fois avant de partir. Effet secondaire constaté dans un test : la voiture peut ne répondre qu'avec le niveau de batterie en %, et l'autonomie reste alors vide, aussi dans l'app MyToyota, jusqu'au prochain rapport complet de la voiture (dans le test environ 15 minutes plus tard)."
+          "fr": "Désactivé par défaut. Normalement, l'app lit seulement ce que la voiture a envoyé d'elle-même en dernier, ce qui ne la réveille jamais. Si activé, la carte Flow « Obtenir des données récentes de la voiture » demande à la voiture d'envoyer un nouveau rapport maintenant. Cela RÉVEILLE LA VOITURE et sollicite sa batterie 12 V comme toute commande, et compte dans les limites de commandes ci-dessus. À utiliser avec modération, par exemple une fois avant de partir. Effet secondaire constaté dans un test : la voiture peut ne répondre qu'avec le niveau de batterie en %, et l'autonomie reste alors vide, aussi dans l'app MyToyota, jusqu'au prochain rapport complet de la voiture (dans le test environ 15 minutes plus tard).",
+          "it": "Disattivato per impostazione predefinita. Normalmente l'app legge solo ciò che l'auto ha inviato da sola per ultimo, il che non la sveglia mai. Se attivo, la scheda Flow 'Ottieni dati aggiornati dall'auto' chiede all'auto di inviare ora un nuovo rapporto. Questo SVEGLIA L'AUTO e affatica la sua batteria da 12 V come ogni comando, e conta nei limiti dei comandi qui sopra. Usalo con parsimonia, per esempio una volta prima di partire. Effetto collaterale visto in un test: l'auto potrebbe rispondere solo con la batteria in %, e l'autonomia resta vuota, anche nell'app MyToyota, fino al prossimo rapporto completo (nel test circa 15 minuti dopo).",
+          "es": "Desactivado por defecto. Normalmente la app solo lee lo último que el coche envió por sí mismo, lo que nunca lo despierta. Si está activado, la tarjeta Flow 'Obtener datos nuevos del coche' pide al coche que envíe ahora un informe nuevo. Esto DESPIERTA EL COCHE y exige a su batería de 12 V como cualquier comando, y cuenta en los límites de comandos de arriba. Úsalo con moderación, por ejemplo una vez antes de salir. Efecto secundario visto en una prueba: el coche puede responder solo con la batería en %, y la autonomía queda vacía, también en la app MyToyota, hasta el siguiente informe completo del coche (en la prueba unos 15 minutos después).",
+          "sv": "Av som standard. Normalt läser appen bara det bilen senast skickade av sig själv, vilket aldrig väcker den. När det är på ber flödeskortet 'Hämta färska data från bilen' bilen skicka en ny rapport nu. Det VÄCKER BILEN och belastar dess 12 V-batteri som vilket kommando som helst, och räknas mot kommandogränserna ovan. Använd det sparsamt, till exempel en gång före avfärd. Bieffekt i ett test: bilen kan svara med bara batteriets %, och räckvidden förblir då tom, även i MyToyota-appen, till bilens nästa fullständiga rapport (i testet cirka 15 minuter senare).",
+          "no": "Av som standard. Vanligvis leser appen bare det bilen sist sendte av seg selv, noe som aldri vekker den. Når det er på, ber flytkortet 'Hent ferske data fra bilen' bilen sende en ny rapport nå. Det VEKKER BILEN og belaster 12 V-batteriet som enhver kommando, og teller mot kommandogrensene ovenfor. Bruk det sparsomt, for eksempel én gang før avreise. Bivirkning i en test: bilen kan svare med bare batteriets %, og rekkevidden forblir da tom, også i MyToyota-appen, til bilens neste fullstendige rapport (i testen omtrent 15 minutter senere).",
+          "da": "Slået fra som standard. Normalt læser appen kun det, bilen sidst sendte af sig selv, hvilket aldrig vækker den. Når det er slået til, beder flowkortet 'Hent friske data fra bilen' bilen sende en ny rapport nu. Det VÆKKER BILEN og belaster dens 12 V-batteri som enhver kommando og tæller med i kommandogrænserne ovenfor. Brug det sparsomt, for eksempel én gang før afgang. Bivirkning set i en test: bilen svarer måske kun med batteriets %, og rækkevidden forbliver så tom, også i MyToyota-appen, indtil bilens næste fulde rapport (i testen ca. 15 minutter senere).",
+          "pl": "Domyślnie wyłączone. Zwykle aplikacja odczytuje tylko to, co samochód ostatnio wysłał sam, co nigdy go nie budzi. Po włączeniu karta Flow 'Pobierz świeże dane z samochodu' prosi samochód o wysłanie nowego raportu teraz. To BUDZI SAMOCHÓD i obciąża jego akumulator 12 V jak każde polecenie, i liczy się do powyższych limitów poleceń. Używaj oszczędnie, na przykład raz przed wyjazdem. Efekt uboczny zaobserwowany w teście: samochód może odpowiedzieć tylko poziomem baterii w %, a zasięg pozostaje wtedy pusty, także w aplikacji MyToyota, do następnego pełnego raportu samochodu (w teście około 15 minut później).",
+          "ru": "По умолчанию выключено. Обычно приложение читает только то, что автомобиль последний раз отправил сам, и это никогда его не будит. При включении карта Flow 'Получить свежие данные от автомобиля' просит автомобиль отправить новый отчёт сейчас. Это БУДИТ АВТОМОБИЛЬ и нагружает его 12-вольтовый аккумулятор, как любая команда, и учитывается в лимитах команд выше. Используйте экономно, например один раз перед поездкой. Побочный эффект в тесте: автомобиль может ответить только уровнем заряда в %, и запас хода тогда остаётся пустым, также в приложении MyToyota, до следующего полного отчёта автомобиля (в тесте примерно через 15 минут).",
+          "ko": "기본값 꺼짐. 일반적으로 앱은 차량이 스스로 마지막으로 보낸 내용만 읽으며, 이는 차량을 절대 깨우지 않습니다. 켜면 Flow 카드 '차량에서 최신 데이터 가져오기'가 차량에 지금 새 보고를 보내도록 요청합니다. 이는 다른 명령처럼 차량을 깨우고 12V 배터리에 부담을 주며, 위의 명령 한도에 포함됩니다. 출발 전에 한 번처럼 아껴서 사용하세요. 테스트에서 본 부작용: 차량이 배터리 %만 응답할 수 있으며, 그러면 주행 가능 거리는 차량의 다음 전체 보고까지(테스트에서는 약 15분 후) MyToyota 앱에서도 비어 있습니다."
         }
       },
       {
@@ -694,7 +1462,15 @@
           "en": "Wait for a running read",
           "nl": "Wachten op een lopende uitlezing",
           "de": "Auf ein laufendes Auslesen warten",
-          "fr": "Attendre une lecture en cours"
+          "fr": "Attendre une lecture en cours",
+          "it": "Attendi una lettura in corso",
+          "es": "Esperar a una lectura en curso",
+          "sv": "Vänta på en pågående avläsning",
+          "no": "Vent på en pågående avlesning",
+          "da": "Vent på en igangværende aflæsning",
+          "pl": "Czekaj na trwający odczyt",
+          "ru": "Ждать текущего чтения",
+          "ko": "진행 중인 읽기 대기"
         },
         "value": 20,
         "min": 0,
@@ -703,13 +1479,29 @@
           "en": "s",
           "nl": "s",
           "de": "s",
-          "fr": "s"
+          "fr": "s",
+          "it": "s",
+          "es": "s",
+          "sv": "s",
+          "no": "s",
+          "da": "s",
+          "pl": "s",
+          "ru": "с",
+          "ko": "초"
         },
         "hint": {
           "en": "A command waits this long when a read or another command is still running, then gives up. Safe: 20 seconds.",
           "nl": "Een opdracht wacht zo lang als er nog een uitlezing of andere opdracht loopt, en geeft het dan op. Veilig: 20 seconden.",
           "de": "Ein Befehl wartet so lange, wenn noch ein Auslesen oder ein anderer Befehl läuft, und gibt dann auf. Sicher: 20 Sekunden.",
-          "fr": "Une commande attend aussi longtemps si une lecture ou une autre commande est encore en cours, puis abandonne. Sûr : 20 secondes."
+          "fr": "Une commande attend aussi longtemps si une lecture ou une autre commande est encore en cours, puis abandonne. Sûr : 20 secondes.",
+          "it": "Un comando attende così a lungo se è ancora in corso una lettura o un altro comando, poi rinuncia. Sicuro: 20 secondi.",
+          "es": "Un comando espera este tiempo si aún hay una lectura u otro comando en curso, y luego desiste. Seguro: 20 segundos.",
+          "sv": "Ett kommando väntar så här länge när en avläsning eller ett annat kommando pågår, och ger sedan upp. Säkert: 20 sekunder.",
+          "no": "En kommando venter så lenge når en avlesning eller en annen kommando fortsatt pågår, og gir deretter opp. Trygt: 20 sekunder.",
+          "da": "En kommando venter så længe, når en aflæsning eller en anden kommando stadig er i gang, og giver derefter op. Sikkert: 20 sekunder.",
+          "pl": "Polecenie czeka tyle czasu, gdy trwa jeszcze odczyt lub inne polecenie, a potem rezygnuje. Bezpiecznie: 20 sekund.",
+          "ru": "Команда ждёт столько, если ещё идёт чтение или другая команда, а затем отказывается. Безопасно: 20 секунд.",
+          "ko": "읽기나 다른 명령이 아직 진행 중이면 명령은 이 시간만큼 기다린 후 포기합니다. 안전값: 20초."
         }
       },
       {
@@ -719,7 +1511,15 @@
           "en": "Pre-heat button temperature",
           "nl": "Temperatuur van de voorverwarmknop",
           "de": "Temperatur der Vorklimatisierungstaste",
-          "fr": "Température du bouton de préclimatisation"
+          "fr": "Température du bouton de préclimatisation",
+          "it": "Temperatura del pulsante di preclimatizzazione",
+          "es": "Temperatura del botón de preclimatización",
+          "sv": "Temperatur för förvärmningsknappen",
+          "no": "Temperatur for forvarmingsknappen",
+          "da": "Temperatur for forvarmningsknappen",
+          "pl": "Temperatura przycisku klimatyzacji postojowej",
+          "ru": "Температура кнопки предпрогрева",
+          "ko": "사전 공조 버튼 온도"
         },
         "value": 21,
         "min": 16,
@@ -728,13 +1528,29 @@
           "en": "°C",
           "nl": "°C",
           "de": "°C",
-          "fr": "°C"
+          "fr": "°C",
+          "it": "°C",
+          "es": "°C",
+          "sv": "°C",
+          "no": "°C",
+          "da": "°C",
+          "pl": "°C",
+          "ru": "°C",
+          "ko": "°C"
         },
         "hint": {
           "en": "The \"Start pre-heat\" button on the device page asks the car for this cabin temperature. The pre-heat limits above apply. Default 21 °C.",
           "nl": "De knop \"Voorverwarmen starten\" op de apparaatpagina vraagt de auto om deze temperatuur in de auto. De limieten voor voorverwarmen hierboven gelden. Standaard 21 °C.",
           "de": "Die Taste \"Vorklimatisierung starten\" auf der Geräteseite fordert diese Innenraumtemperatur beim Auto an. Es gelten die Vorklimatisierungsgrenzen oben. Standard 21 °C.",
-          "fr": "Le bouton « Démarrer la préclimatisation » de la page de l'appareil demande cette température d'habitacle à la voiture. Les limites de préclimatisation ci-dessus s'appliquent. Par défaut 21 °C."
+          "fr": "Le bouton « Démarrer la préclimatisation » de la page de l'appareil demande cette température d'habitacle à la voiture. Les limites de préclimatisation ci-dessus s'appliquent. Par défaut 21 °C.",
+          "it": "Il pulsante \"Avvia preclimatizzazione\" della pagina del dispositivo chiede all'auto questa temperatura dell'abitacolo. Si applicano i limiti di preclimatizzazione qui sopra. Predefinito 21 °C.",
+          "es": "El botón \"Iniciar preclimatización\" de la página del dispositivo pide al coche esta temperatura del habitáculo. Se aplican los límites de preclimatización de arriba. Por defecto 21 °C.",
+          "sv": "Knappen \"Starta förvärmning\" på enhetssidan ber bilen om denna kupétemperatur. Förvärmningsgränserna ovan gäller. Standard 21 °C.",
+          "no": "Knappen \"Start forvarming\" på enhetssiden ber bilen om denne kupétemperaturen. Forvarmingsgrensene ovenfor gjelder. Standard 21 °C.",
+          "da": "Knappen \"Start forvarmning\" på enhedssiden beder bilen om denne kabinetemperatur. Forvarmningsgrænserne ovenfor gælder. Standard 21 °C.",
+          "pl": "Przycisk \"Uruchom klimatyzację postojową\" na stronie urządzenia prosi samochód o tę temperaturę w kabinie. Obowiązują powyższe limity klimatyzacji postojowej. Domyślnie 21 °C.",
+          "ru": "Кнопка \"Запустить предпрогрев\" на странице устройства запрашивает у автомобиля эту температуру салона. Действуют лимиты предпрогрева выше. По умолчанию 21 °C.",
+          "ko": "기기 페이지의 \"사전 공조 시작\" 버튼은 차량에 이 실내 온도를 요청합니다. 위의 사전 공조 한도가 적용됩니다. 기본값 21 °C."
         }
       }
     ]

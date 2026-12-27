@@ -5,13 +5,29 @@
     "nl": "Laadvermogen (schatting)",
     "et": "Laadimisvõimsus (hinnang)",
     "de": "Ladeleistung (Schätzung)",
-    "fr": "Puissance de charge (estimation)"
+    "fr": "Puissance de charge (estimation)",
+    "it": "Potenza di ricarica (stima)",
+    "es": "Potencia de carga (estimación)",
+    "sv": "Laddeffekt (uppskattning)",
+    "no": "Ladeeffekt (estimat)",
+    "da": "Ladeeffekt (estimat)",
+    "pl": "Moc ładowania (szacunek)",
+    "ru": "Мощность зарядки (оценка)",
+    "ko": "충전 전력(추정)"
   },
   "units": {
     "en": "kW",
     "nl": "kW",
     "de": "kW",
-    "fr": "kW"
+    "fr": "kW",
+    "it": "kW",
+    "es": "kW",
+    "sv": "kW",
+    "no": "kW",
+    "da": "kW",
+    "pl": "kW",
+    "ru": "кВт",
+    "ko": "kW"
   },
   "decimals": 1,
   "getable": true,

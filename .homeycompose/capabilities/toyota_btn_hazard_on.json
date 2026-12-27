@@ -5,7 +5,15 @@
     "nl": "Alarmlichten aan - de auto zet ze zelf weer uit",
     "et": "Ohutuled sisse - auto lülitab need ise välja",
     "de": "Warnblinker an - das Auto schaltet sie selbst aus",
-    "fr": "Feux de détresse allumés - la voiture les éteint elle-même"
+    "fr": "Feux de détresse allumés - la voiture les éteint elle-même",
+    "it": "Luci di emergenza accese - l'auto le spegne da sola",
+    "es": "Luces de emergencia encendidas - el coche las apaga solo",
+    "sv": "Varningsblinkers på - bilen stänger av dem själv",
+    "no": "Nødblink på - bilen slår det av selv",
+    "da": "Havariblink til - bilen slukker det selv",
+    "pl": "Światła awaryjne włączone - samochód sam je wyłącza",
+    "ru": "Аварийная сигнализация вкл. - автомобиль выключает её сам",
+    "ko": "비상등 켜기 - 차량이 스스로 끔"
   },
   "getable": false,
   "setable": true,

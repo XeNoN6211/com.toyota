@@ -4,13 +4,29 @@
     "en": "Odometer",
     "nl": "Kilometerstand",
     "de": "Kilometerstand",
-    "fr": "Kilométrage"
+    "fr": "Kilométrage",
+    "it": "Contachilometri",
+    "es": "Cuentakilómetros",
+    "sv": "Vägmätare",
+    "no": "Kilometerstand",
+    "da": "Kilometertæller",
+    "pl": "Licznik kilometrów",
+    "ru": "Одометр",
+    "ko": "주행 거리계"
   },
   "units": {
     "en": "km",
     "nl": "km",
     "de": "km",
-    "fr": "km"
+    "fr": "km",
+    "it": "km",
+    "es": "km",
+    "sv": "km",
+    "no": "km",
+    "da": "km",
+    "pl": "km",
+    "ru": "км",
+    "ko": "km"
   },
   "decimals": 0,
   "getable": true,

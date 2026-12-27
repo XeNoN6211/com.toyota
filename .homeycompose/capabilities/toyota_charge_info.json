@@ -4,7 +4,15 @@
     "en": "Charging status",
     "nl": "Laadstatus",
     "de": "Ladestatus",
-    "fr": "État de charge"
+    "fr": "État de charge",
+    "it": "Stato di ricarica",
+    "es": "Estado de carga",
+    "sv": "Laddstatus",
+    "no": "Ladestatus",
+    "da": "Opladningsstatus",
+    "pl": "Stan ładowania",
+    "ru": "Состояние зарядки",
+    "ko": "충전 상태"
   },
   "getable": true,
   "setable": false,

@@ -5,13 +5,29 @@
     "nl": "Actieradius met airco",
     "et": "Sõiduulatus kliimaseadmega",
     "de": "Reichweite mit Klimaanlage",
-    "fr": "Autonomie avec climatisation"
+    "fr": "Autonomie avec climatisation",
+    "it": "Autonomia con climatizzatore",
+    "es": "Autonomía con climatización",
+    "sv": "Räckvidd med AC",
+    "no": "Rekkevidde med AC",
+    "da": "Rækkevidde med AC",
+    "pl": "Zasięg z klimatyzacją",
+    "ru": "Запас хода с кондиционером",
+    "ko": "에어컨 사용 시 주행 가능 거리"
   },
   "units": {
     "en": "km",
     "nl": "km",
     "de": "km",
-    "fr": "km"
+    "fr": "km",
+    "it": "km",
+    "es": "km",
+    "sv": "km",
+    "no": "km",
+    "da": "km",
+    "pl": "km",
+    "ru": "км",
+    "ko": "km"
   },
   "decimals": 1,
   "getable": true,

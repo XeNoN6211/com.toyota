@@ -3,7 +3,15 @@
     "en": "Car",
     "nl": "Auto",
     "de": "Auto",
-    "fr": "Voiture"
+    "fr": "Voiture",
+    "it": "Auto",
+    "es": "Coche",
+    "sv": "Bil",
+    "no": "Bil",
+    "da": "Bil",
+    "pl": "Samochód",
+    "ru": "Автомобиль",
+    "ko": "차량"
   },
   "class": "car",
   "energy": {
@@ -71,31 +79,71 @@
           "en": "Log in with your MyToyota account",
           "nl": "Log in met je MyToyota-account",
           "de": "Mit deinem MyToyota-Konto anmelden",
-          "fr": "Se connecter avec votre compte MyToyota"
+          "fr": "Se connecter avec votre compte MyToyota",
+          "it": "Accedi con il tuo account MyToyota",
+          "es": "Inicia sesión con tu cuenta MyToyota",
+          "sv": "Logga in med ditt MyToyota-konto",
+          "no": "Logg inn med MyToyota-kontoen din",
+          "da": "Log ind med din MyToyota-konto",
+          "pl": "Zaloguj się kontem MyToyota",
+          "ru": "Войти с учётной записью MyToyota",
+          "ko": "MyToyota 계정으로 로그인"
         },
         "usernameLabel": {
           "en": "E-mail address",
           "nl": "E-mailadres",
           "de": "E-Mail-Adresse",
-          "fr": "Adresse e-mail"
+          "fr": "Adresse e-mail",
+          "it": "Indirizzo e-mail",
+          "es": "Correo electrónico",
+          "sv": "E-postadress",
+          "no": "E-postadresse",
+          "da": "E-mailadresse",
+          "pl": "Adres e-mail",
+          "ru": "Адрес электронной почты",
+          "ko": "이메일 주소"
         },
         "usernamePlaceholder": {
           "en": "you@example.com",
           "nl": "jij@voorbeeld.nl",
           "de": "du@example.com",
-          "fr": "vous@example.com"
+          "fr": "vous@example.com",
+          "it": "tu@example.com",
+          "es": "tu@example.com",
+          "sv": "du@example.com",
+          "no": "deg@example.com",
+          "da": "dig@example.com",
+          "pl": "ty@example.com",
+          "ru": "vy@example.com",
+          "ko": "you@example.com"
         },
         "passwordLabel": {
           "en": "Password",
           "nl": "Wachtwoord",
           "de": "Passwort",
-          "fr": "Mot de passe"
+          "fr": "Mot de passe",
+          "it": "Password",
+          "es": "Contraseña",
+          "sv": "Lösenord",
+          "no": "Passord",
+          "da": "Adgangskode",
+          "pl": "Hasło",
+          "ru": "Пароль",
+          "ko": "비밀번호"
         },
         "passwordPlaceholder": {
           "en": "Password",
           "nl": "Wachtwoord",
           "de": "Passwort",
-          "fr": "Mot de passe"
+          "fr": "Mot de passe",
+          "it": "Password",
+          "es": "Contraseña",
+          "sv": "Lösenord",
+          "no": "Passord",
+          "da": "Adgangskode",
+          "pl": "Hasło",
+          "ru": "Пароль",
+          "ko": "비밀번호"
         }
       }
     },
@@ -120,31 +168,71 @@
           "en": "Log in again with your MyToyota account",
           "nl": "Log opnieuw in met je MyToyota-account",
           "de": "Mit deinem MyToyota-Konto erneut anmelden",
-          "fr": "Se reconnecter avec votre compte MyToyota"
+          "fr": "Se reconnecter avec votre compte MyToyota",
+          "it": "Accedi di nuovo con il tuo account MyToyota",
+          "es": "Inicia sesión de nuevo con tu cuenta MyToyota",
+          "sv": "Logga in igen med ditt MyToyota-konto",
+          "no": "Logg inn igjen med MyToyota-kontoen din",
+          "da": "Log ind igen med din MyToyota-konto",
+          "pl": "Zaloguj się ponownie kontem MyToyota",
+          "ru": "Войти снова с учётной записью MyToyota",
+          "ko": "MyToyota 계정으로 다시 로그인"
         },
         "usernameLabel": {
           "en": "E-mail address",
           "nl": "E-mailadres",
           "de": "E-Mail-Adresse",
-          "fr": "Adresse e-mail"
+          "fr": "Adresse e-mail",
+          "it": "Indirizzo e-mail",
+          "es": "Correo electrónico",
+          "sv": "E-postadress",
+          "no": "E-postadresse",
+          "da": "E-mailadresse",
+          "pl": "Adres e-mail",
+          "ru": "Адрес электронной почты",
+          "ko": "이메일 주소"
         },
         "usernamePlaceholder": {
           "en": "you@example.com",
           "nl": "jij@voorbeeld.nl",
           "de": "du@example.com",
-          "fr": "vous@example.com"
+          "fr": "vous@example.com",
+          "it": "tu@example.com",
+          "es": "tu@example.com",
+          "sv": "du@example.com",
+          "no": "deg@example.com",
+          "da": "dig@example.com",
+          "pl": "ty@example.com",
+          "ru": "vy@example.com",
+          "ko": "you@example.com"
         },
         "passwordLabel": {
           "en": "Password",
           "nl": "Wachtwoord",
           "de": "Passwort",
-          "fr": "Mot de passe"
+          "fr": "Mot de passe",
+          "it": "Password",
+          "es": "Contraseña",
+          "sv": "Lösenord",
+          "no": "Passord",
+          "da": "Adgangskode",
+          "pl": "Hasło",
+          "ru": "Пароль",
+          "ko": "비밀번호"
         },
         "passwordPlaceholder": {
           "en": "Password",
           "nl": "Wachtwoord",
           "de": "Passwort",
-          "fr": "Mot de passe"
+          "fr": "Mot de passe",
+          "it": "Password",
+          "es": "Contraseña",
+          "sv": "Lösenord",
+          "no": "Passord",
+          "da": "Adgangskode",
+          "pl": "Hasło",
+          "ru": "Пароль",
+          "ko": "비밀번호"
         }
       }
     }

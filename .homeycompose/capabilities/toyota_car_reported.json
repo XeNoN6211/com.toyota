@@ -4,7 +4,15 @@
     "en": "Car last reported",
     "nl": "Laatste melding van de auto",
     "de": "Letzte Meldung des Autos",
-    "fr": "Dernier rapport de la voiture"
+    "fr": "Dernier rapport de la voiture",
+    "it": "Ultimo rapporto dell'auto",
+    "es": "Último informe del coche",
+    "sv": "Bilen rapporterade senast",
+    "no": "Bilen rapporterte sist",
+    "da": "Bilen rapporterede sidst",
+    "pl": "Ostatni raport samochodu",
+    "ru": "Последний отчёт автомобиля",
+    "ko": "차량 마지막 보고"
   },
   "getable": true,
   "setable": false,

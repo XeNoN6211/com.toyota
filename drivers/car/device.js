@@ -1,4 +1,4 @@
-// Toyota (com.toyota) - drivers/car/device.js - one car, read + car commands - v1.9.4 - 2026-12-22 19:15
+// Toyota (com.toyota) - drivers/car/device.js - one car, read + car commands - v1.9.5 - 2026-12-27 10:00
 // ------------------------------------------------------------------------
 // Key Features:
 // - Target: one Toyota (by VIN) through the MyToyota Europe cloud (lib/toyota.js; reads never wake the car - only commands, and v1.7.0 fresh_data when the user allows it).
@@ -219,6 +219,8 @@
 //   first reports it, kept when a report omits it, removed with the EV capabilities for a car without a drive battery.
 // - v1.9.4 (21 Dec 2026 07:00, PR, German / French): LOCALES + de / fr (locales/de.json, fr.json); setting language: auto / en / nl /
 //   de / fr / et; every manifest text and the pair page in German and French too.
+// - v1.9.5 (27 Dec 2026 10:00, PR, more languages): LOCALES from LANGS, + Italian, Spanish, Swedish, Norwegian, Danish, Polish,
+//   Russian and Korean (locales/<lang>.json, every manifest text, the pair page and the language setting).
 // ------------------------------------------------------------------------
 // User Config:
 // TOYOTA - target: this car via the MyToyota Europe cloud (reads; commands are in PREHEAT / COMMANDS)
@@ -341,9 +343,9 @@ const LOW_BATT = { dflt: 10, min: 0, max: 50, hystPct: 2 };
 // TIMELINE - target: Homey timeline notices of this car (v1.9.0): at most dayMax per local day; staleMin = car data
 // older than this (minutes) counts as "no news from the car"
 const TIMELINE = { dayMax: 5, staleMin: 24 * 60 };
-// LOCALES - target: the app's own texts per language (setting language: auto / en / nl / de / fr / et); en = fallback for a missing text
-const LOCALES = { en: require('../../locales/en.json'), nl: require('../../locales/nl.json'), de: require('../../locales/de.json'), // v1.9.4: + de / fr
-  fr: require('../../locales/fr.json'), et: require('../../locales/et.json') };
+// LOCALES - target: the app's own texts per language (setting language: auto or one of these); en = fallback for a missing text
+const LANGS = ['en', 'nl', 'de', 'fr', 'it', 'es', 'sv', 'no', 'da', 'pl', 'ru', 'ko', 'et']; // v1.9.5: + it / es / sv / no / da / pl / ru / ko
+const LOCALES = Object.fromEntries(LANGS.map((l) => [l, require('../../locales/' + l + '.json')]));
 // CMD_LOG - target: this device's store cmdLog + capability toyota_last_command (v1.4 command record); keep = records kept
 const CMD_LOG = { keep: 50, resultMax: 300 };
 // TZ_FALLBACK - target: km today day boundary + HH:MM in "Last read" when the Homey time zone cannot be read
@@ -1722,7 +1724,7 @@ class ToyotaCarDevice extends Homey.Device {                     // one Toyota c
   // _t - v1.4: one of the app's own texts in the language of setting "language" (auto = Homey's language when the app
   // has it, else English); __name__ placeholders filled from vars; a text missing in that language = the English one
   _t(key, vars) {
-    let lang = String(this.getSetting('language') || 'auto');  // auto / en / nl / de / fr / et
+    let lang = String(this.getSetting('language') || 'auto');  // auto or one of LANGS
     if (!LOCALES[lang]) {                                      // auto (or an unknown value)
       let hl = 'en';                                           // Homey's language
       try { hl = String(this.homey.i18n.getLanguage() || 'en'); } catch (e) { hl = 'en'; }

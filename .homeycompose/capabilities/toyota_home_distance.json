@@ -4,13 +4,29 @@
     "en": "Distance from home",
     "nl": "Afstand tot thuis",
     "de": "Entfernung von zu Hause",
-    "fr": "Distance de la maison"
+    "fr": "Distance de la maison",
+    "it": "Distanza da casa",
+    "es": "Distancia de casa",
+    "sv": "Avstånd hemifrån",
+    "no": "Avstand hjemmefra",
+    "da": "Afstand hjemmefra",
+    "pl": "Odległość od domu",
+    "ru": "Расстояние от дома",
+    "ko": "집까지 거리"
   },
   "units": {
     "en": "km",
     "nl": "km",
     "de": "km",
-    "fr": "km"
+    "fr": "km",
+    "it": "km",
+    "es": "km",
+    "sv": "km",
+    "no": "km",
+    "da": "km",
+    "pl": "km",
+    "ru": "км",
+    "ko": "km"
   },
   "decimals": 1,
   "getable": true,

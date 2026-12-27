@@ -11,13 +11,29 @@
     "en": "Toyota",
     "nl": "Toyota",
     "de": "Toyota",
-    "fr": "Toyota"
+    "fr": "Toyota",
+    "it": "Toyota",
+    "es": "Toyota",
+    "sv": "Toyota",
+    "no": "Toyota",
+    "da": "Toyota",
+    "pl": "Toyota",
+    "ru": "Toyota",
+    "ko": "Toyota"
   },
   "description": {
     "en": "Your car's charge, range and whereabouts, ready for your Flows",
     "nl": "De lading, actieradius en plek van je auto, klaar voor je Flows",
     "de": "Ladestand, Reichweite und Standort deines Autos, bereit für deine Flows",
-    "fr": "La charge, l'autonomie et la position de votre voiture, prêtes pour vos Flows"
+    "fr": "La charge, l'autonomie et la position de votre voiture, prêtes pour vos Flows",
+    "it": "La carica, l'autonomia e la posizione della tua auto, pronte per i tuoi Flow",
+    "es": "La carga, la autonomía y la ubicación de tu coche, listas para tus Flows",
+    "sv": "Din bils laddning, räckvidd och plats, redo för dina flöden",
+    "no": "Bilens lading, rekkevidde og posisjon, klar for flytene dine",
+    "da": "Din bils opladning, rækkevidde og position, klar til dine flows",
+    "pl": "Naładowanie, zasięg i położenie Twojego samochodu, gotowe dla Twoich Flow",
+    "ru": "Заряд, запас хода и местоположение вашего автомобиля, готовые для ваших Flow",
+    "ko": "내 차의 충전, 주행 가능 거리, 위치를 Flow에서 바로 사용"
   },
   "category": [
     "energy"

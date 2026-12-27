@@ -4,7 +4,15 @@
     "en": "Warning lights",
     "nl": "Waarschuwingslampjes",
     "de": "Warnleuchten",
-    "fr": "Voyants d'alerte"
+    "fr": "Voyants d'alerte",
+    "it": "Spie di avviso",
+    "es": "Testigos de aviso",
+    "sv": "Varningslampor",
+    "no": "Varsellamper",
+    "da": "Advarselslamper",
+    "pl": "Kontrolki ostrzegawcze",
+    "ru": "Предупреждающие индикаторы",
+    "ko": "경고등"
   },
   "decimals": 0,
   "min": 0,

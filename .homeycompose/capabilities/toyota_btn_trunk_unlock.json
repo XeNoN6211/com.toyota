@@ -5,7 +5,15 @@
     "nl": "Achterklep ontgrendelen",
     "et": "Ava tagaluugi lukk",
     "de": "Heckklappe entriegeln",
-    "fr": "Déverrouiller le hayon"
+    "fr": "Déverrouiller le hayon",
+    "it": "Sblocca il portellone",
+    "es": "Desbloquear el portón trasero",
+    "sv": "Lås upp bakluckan",
+    "no": "Lås opp bakluken",
+    "da": "Lås bagklappen op",
+    "pl": "Odblokuj klapę bagażnika",
+    "ru": "Разблокировать багажник",
+    "ko": "트렁크 잠금 해제"
   },
   "getable": false,
   "setable": true,
