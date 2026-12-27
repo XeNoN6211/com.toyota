@@ -1,4 +1,19 @@
 {
+  "1.9.5": {
+    "en": "Now also in Italian, Spanish, Swedish, Norwegian, Danish, Polish, Russian and Korean. New car icon on the device and Flow cards. Widget preview updated.",
+    "nl": "Nu ook in het Italiaans, Spaans, Zweeds, Noors, Deens, Pools, Russisch en Koreaans. Nieuw auto-icoon bij het apparaat en op de Flow-kaarten. Widget-voorbeeld bijgewerkt.",
+    "de": "Jetzt auch auf Italienisch, Spanisch, Schwedisch, Norwegisch, Dänisch, Polnisch, Russisch und Koreanisch. Neues Autosymbol beim Gerät und auf den Flow-Karten. Widget-Vorschau aktualisiert.",
+    "fr": "Désormais aussi en italien, espagnol, suédois, norvégien, danois, polonais, russe et coréen. Nouvelle icône de voiture sur l'appareil et les cartes Flow. Aperçu du widget mis à jour.",
+    "it": "Ora anche in italiano, spagnolo, svedese, norvegese, danese, polacco, russo e coreano. Nuova icona dell'auto sul dispositivo e sulle schede Flow. Anteprima del widget aggiornata.",
+    "es": "Ahora también en italiano, español, sueco, noruego, danés, polaco, ruso y coreano. Nuevo icono del coche en el dispositivo y en las tarjetas Flow. Vista previa del widget actualizada.",
+    "sv": "Nu även på italienska, spanska, svenska, norska, danska, polska, ryska och koreanska. Ny bilikon på enheten och flödeskorten. Förhandsvisningen av widgeten är uppdaterad.",
+    "no": "Nå også på italiensk, spansk, svensk, norsk, dansk, polsk, russisk og koreansk. Nytt bilikon på enheten og flytkortene. Forhåndsvisningen av widgeten er oppdatert.",
+    "da": "Nu også på italiensk, spansk, svensk, norsk, dansk, polsk, russisk og koreansk. Nyt bilikon på enheden og flowkortene. Forhåndsvisningen af widgetten er opdateret.",
+    "pl": "Teraz także po włosku, hiszpańsku, szwedzku, norwesku, duńsku, polsku, rosyjsku i koreańsku. Nowa ikona samochodu przy urządzeniu i na kartach Flow. Zaktualizowany podgląd widżetu.",
+    "ru": "Теперь также на итальянском, испанском, шведском, норвежском, датском, польском, русском и корейском. Новый значок автомобиля у устройства и на картах Flow. Обновлён предпросмотр виджета.",
+    "ko": "이제 이탈리아어, 스페인어, 스웨덴어, 노르웨이어, 덴마크어, 폴란드어, 러시아어, 한국어도 지원합니다. 기기와 Flow 카드의 새 차량 아이콘. 위젯 미리보기 업데이트.",
+    "et": "Nüüd ka itaalia, hispaania, rootsi, norra, taani, poola, vene ja korea keeles. Uus auto ikoon seadmel ja Flow-kaartidel. Vidina eelvaade on uuendatud."
+  },
   "1.9.4": {
     "en": "New sensor Range with AC for electric cars that report it. German and French translation. Own icons for EV range, range with AC and open doors/windows. New app image and widget preview.",
     "nl": "Nieuwe sensor Actieradius met airco voor elektrische auto's die deze doorgeven. Duitse en Franse vertaling. Eigen iconen voor actieradius (EV), actieradius met airco en open portieren/ramen. Nieuwe app-afbeelding en widget-voorbeeld.",
