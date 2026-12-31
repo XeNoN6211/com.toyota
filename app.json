@@ -1,7 +1,7 @@
 {
   "_comment": "This file is generated. Please edit .homeycompose/app.json instead.",
   "id": "com.toyota",
-  "version": "1.9.5",
+  "version": "1.9.6",
   "compatibility": ">=12.4.5",
   "sdk": 3,
   "runtime": "nodejs",
@@ -1282,6 +1282,114 @@
             "type": "device",
             "name": "device",
             "filter": "driver_id=car&capabilities=toyota_fuel"
+          }
+        ]
+      },
+      {
+        "id": "battery_dropped",
+        "title": {
+          "en": "The battery dropped below",
+          "nl": "Het batterijniveau is gezakt onder",
+          "de": "Der Akkustand fiel unter",
+          "fr": "Le niveau de batterie est passé sous",
+          "it": "Il livello della batteria è sceso sotto",
+          "es": "El nivel de batería bajó de",
+          "sv": "Batterinivån sjönk under",
+          "no": "Batterinivået falt under",
+          "da": "Batteriniveauet faldt under",
+          "pl": "Poziom baterii spadł poniżej",
+          "ru": "Уровень заряда упал ниже",
+          "ko": "배터리가 다음 아래로 떨어짐"
+        },
+        "titleFormatted": {
+          "en": "The battery dropped below [[level]] %",
+          "nl": "Het batterijniveau is gezakt onder [[level]] %",
+          "de": "Der Akkustand ist unter [[level]] % gefallen",
+          "fr": "Le niveau de batterie est passé sous [[level]] %",
+          "it": "Il livello della batteria è sceso sotto [[level]] %",
+          "es": "El nivel de batería bajó de [[level]] %",
+          "sv": "Batterinivån sjönk under [[level]] %",
+          "no": "Batterinivået falt under [[level]] %",
+          "da": "Batteriniveauet faldt under [[level]] %",
+          "pl": "Poziom baterii spadł poniżej [[level]] %",
+          "ru": "Уровень заряда упал ниже [[level]] %",
+          "ko": "배터리가 [[level]] % 아래로 떨어짐"
+        },
+        "hint": {
+          "en": "Runs once when the battery level goes from at or above this level to below it, after a read of the car. Replaces Homey's low-battery alarm (removed in 1.9.6). Cars with a drive battery.",
+          "nl": "Eén keer als het batterijniveau van op of boven dit niveau naar eronder gaat, na een uitlezing van de auto. Vervangt het batterij-alarm van Homey (verwijderd in 1.9.6). Auto's met een aandrijfbatterij.",
+          "de": "Startet einmal, wenn der Akkustand nach einem Auslesen des Autos von diesem Stand oder darüber darunter fällt. Ersetzt Homeys Alarm für niedrigen Akkustand (in 1.9.6 entfernt). Autos mit Antriebsbatterie.",
+          "fr": "Se déclenche une fois lorsque le niveau de batterie passe de ce niveau ou plus à moins, après une lecture de la voiture. Remplace l'alarme de batterie faible de Homey (supprimée dans 1.9.6). Voitures avec batterie de traction.",
+          "it": "Si avvia una volta quando il livello della batteria passa da questo livello o sopra a sotto, dopo una lettura dell'auto. Sostituisce l'allarme batteria scarica di Homey (rimosso nella 1.9.6). Auto con batteria di trazione.",
+          "es": "Se ejecuta una vez cuando el nivel de batería pasa de este nivel o más a menos, tras una lectura del coche. Sustituye a la alarma de batería baja de Homey (eliminada en 1.9.6). Coches con batería de tracción.",
+          "sv": "Körs en gång när batterinivån går från denna nivå eller högre till under, efter en avläsning av bilen. Ersätter Homeys larm för låg batterinivå (borttaget i 1.9.6). Bilar med drivbatteri.",
+          "no": "Kjører én gang når batterinivået går fra dette nivået eller høyere til under, etter en avlesning av bilen. Erstatter Homeys alarm for lavt batteri (fjernet i 1.9.6). Biler med drivbatteri.",
+          "da": "Kører én gang, når batteriniveauet går fra dette niveau eller derover til under, efter en aflæsning af bilen. Erstatter Homeys alarm for lavt batteri (fjernet i 1.9.6). Biler med drivbatteri.",
+          "pl": "Uruchamia się raz, gdy po odczycie samochodu poziom baterii spadnie z tego poziomu lub wyższego poniżej niego. Zastępuje alarm niskiego poziomu baterii Homey (usunięty w 1.9.6). Samochody z baterią trakcyjną.",
+          "ru": "Срабатывает один раз, когда после чтения автомобиля уровень заряда опускается с этого уровня или выше до более низкого. Заменяет сигнал низкого заряда Homey (удалён в 1.9.6). Автомобили с тяговой батареей.",
+          "ko": "차량을 읽은 후 배터리 수준이 이 수준 이상에서 그 아래로 내려가면 한 번 실행됩니다. Homey의 배터리 부족 경보를 대체합니다(1.9.6에서 제거됨). 구동 배터리가 있는 차량."
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=car&capabilities=measure_battery"
+          },
+          {
+            "name": "level",
+            "type": "number",
+            "min": 1,
+            "max": 100,
+            "step": 1,
+            "placeholder": {
+              "en": "20",
+              "nl": "20",
+              "de": "20",
+              "fr": "20",
+              "it": "20",
+              "es": "20",
+              "sv": "20",
+              "no": "20",
+              "da": "20",
+              "pl": "20",
+              "ru": "20",
+              "ko": "20"
+            },
+            "title": {
+              "en": "Level",
+              "nl": "Niveau",
+              "de": "Stand",
+              "fr": "Niveau",
+              "it": "Livello",
+              "es": "Nivel",
+              "sv": "Nivå",
+              "no": "Nivå",
+              "da": "Niveau",
+              "pl": "Poziom",
+              "ru": "Уровень",
+              "ko": "수준"
+            }
+          }
+        ],
+        "tokens": [
+          {
+            "name": "battery",
+            "type": "number",
+            "title": {
+              "en": "Battery %",
+              "nl": "Batterij %",
+              "de": "Akku %",
+              "fr": "Batterie %",
+              "it": "Batteria %",
+              "es": "Batería %",
+              "sv": "Batteri %",
+              "no": "Batteri %",
+              "da": "Batteri %",
+              "pl": "Bateria %",
+              "ru": "Заряд %",
+              "ko": "배터리 %"
+            },
+            "example": 18
           }
         ]
       },
@@ -3395,7 +3503,6 @@
         "toyota_range",
         "toyota_charging",
         "ev_charging_state",
-        "alarm_battery",
         "toyota_charge_info",
         "toyota_odometer",
         "toyota_km_today",
@@ -3967,69 +4074,20 @@
         {
           "type": "group",
           "label": {
-            "en": "Battery and language",
-            "nl": "Batterij en taal",
-            "de": "Akku und Sprache",
-            "fr": "Batterie et langue",
-            "it": "Batteria e lingua",
-            "es": "Batería e idioma",
-            "sv": "Batteri och språk",
-            "no": "Batteri og språk",
-            "da": "Batteri og sprog",
-            "pl": "Bateria i język",
-            "ru": "Аккумулятор и язык",
-            "ko": "배터리 및 언어"
+            "en": "Language",
+            "nl": "Taal",
+            "de": "Sprache",
+            "fr": "Langue",
+            "it": "Lingua",
+            "es": "Idioma",
+            "sv": "Språk",
+            "no": "Språk",
+            "da": "Sprog",
+            "pl": "Język",
+            "ru": "Язык",
+            "ko": "언어"
           },
           "children": [
-            {
-              "id": "low_battery_pct",
-              "type": "number",
-              "label": {
-                "en": "Low battery warning below",
-                "nl": "Waarschuwing lage batterij onder",
-                "de": "Warnung bei niedrigem Akkustand unter",
-                "fr": "Alerte de batterie faible en dessous de",
-                "it": "Avviso batteria scarica sotto",
-                "es": "Aviso de batería baja por debajo de",
-                "sv": "Varning för låg batterinivå under",
-                "no": "Varsel om lavt batteri under",
-                "da": "Advarsel om lavt batteri under",
-                "pl": "Ostrzeżenie o niskim poziomie baterii poniżej",
-                "ru": "Предупреждение о низком заряде ниже",
-                "ko": "배터리 부족 경고 기준"
-              },
-              "value": 10,
-              "min": 0,
-              "max": 50,
-              "units": {
-                "en": "%",
-                "nl": "%",
-                "de": "%",
-                "fr": "%",
-                "it": "%",
-                "es": "%",
-                "sv": "%",
-                "no": "%",
-                "da": "%",
-                "pl": "%",
-                "ru": "%",
-                "ko": "%"
-              },
-              "hint": {
-                "en": "Below this battery level the device shows Homey's low-battery alarm (it goes off again 2 % above). 0 = never. Safe: 10 %.",
-                "nl": "Onder dit batterijniveau toont het apparaat het lage-batterij-alarm van Homey (het gaat weer uit bij 2 % erboven). 0 = nooit. Veilig: 10 %.",
-                "de": "Unter diesem Akkustand zeigt das Gerät Homeys Alarm für niedrigen Akkustand (er geht 2 % darüber wieder aus). 0 = nie. Sicher: 10 %.",
-                "fr": "En dessous de ce niveau de batterie, l'appareil affiche l'alarme de batterie faible de Homey (elle s'éteint 2 % au-dessus). 0 = jamais. Sûr : 10 %.",
-                "it": "Sotto questo livello di batteria il dispositivo mostra l'allarme batteria scarica di Homey (si spegne 2 % sopra). 0 = mai. Sicuro: 10 %.",
-                "es": "Por debajo de este nivel de batería el dispositivo muestra la alarma de batería baja de Homey (se apaga 2 % por encima). 0 = nunca. Seguro: 10 %.",
-                "sv": "Under denna batterinivå visar enheten Homeys larm för låg batterinivå (det slocknar 2 % över). 0 = aldrig. Säkert: 10 %.",
-                "no": "Under dette batterinivået viser enheten Homeys alarm for lavt batteri (den slukker 2 % over). 0 = aldri. Trygt: 10 %.",
-                "da": "Under dette batteriniveau viser enheden Homeys alarm for lavt batteri (den slukker 2 % over). 0 = aldrig. Sikkert: 10 %.",
-                "pl": "Poniżej tego poziomu baterii urządzenie pokazuje alarm niskiego poziomu baterii Homey (gaśnie 2 % wyżej). 0 = nigdy. Bezpiecznie: 10 %.",
-                "ru": "Ниже этого уровня заряда устройство показывает сигнал низкого заряда Homey (он гаснет на 2 % выше). 0 = никогда. Безопасно: 10 %.",
-                "ko": "이 배터리 수준보다 낮으면 기기에 Homey의 배터리 부족 경보가 표시됩니다(2% 위에서 꺼짐). 0 = 사용 안 함. 안전값: 10%."
-              }
-            },
             {
               "id": "language",
               "type": "dropdown",

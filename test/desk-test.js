@@ -1,4 +1,4 @@
-// Toyota (com.toyota) - test/desk-test.js - desk test with a fake Homey + fake Toyota cloud - v1.9.5 - 2026-12-27 10:00
+// Toyota (com.toyota) - test/desk-test.js - desk test with a fake Homey + fake Toyota cloud - v1.9.6 - 2026-12-31 12:45
 // ------------------------------------------------------------------------
 // Key Features:
 // - Target: drivers/car (driver.js + device.js) + lib/toyota.js on the desk (no network, no Homey).
@@ -170,7 +170,7 @@ function tr(key, vars) {
 }
 // makeHomey - fake homey object (timers off; the test calls maybeRead itself)
 function makeHomey() {
-  const fired = { car_read: [], read_failed: [], read_failing: [], read_ok_again: [], command_done: [], fuel_below: [], trip_ended: [] }; // v1.9.0: + read_failing / read_ok_again // v1.7.0 + trip_ended // trigger calls per card (v1.4.5: + fuel_below)
+  const fired = { car_read: [], read_failed: [], read_failing: [], read_ok_again: [], command_done: [], fuel_below: [], battery_dropped: [], trip_ended: [] }; // v1.9.6: + battery_dropped; // v1.9.0: + read_failing / read_ok_again // v1.7.0 + trip_ended // trigger calls per card (v1.4.5: + fuel_below)
   const runs = {};                                                // v1.4.5: run listener per trigger card
   const notes = [];                                               // v1.9.0: timeline notices sent
   return {
@@ -737,22 +737,34 @@ async function makeDevice(homey, driver, paired) {
   check('19b charging word -> Homey EV state', () => {
     const m = { charging: 'plugged_in_charging', none: null, '': null, chargeComplete: 'plugged_in', waiting: 'plugged_in_paused', scheduled: 'plugged_in_paused', plugged: 'plugged_in', unplugged: 'plugged_out', 'not charging': null, 'not connected': 'plugged_out', 'not plugged in': 'plugged_out', 'plugged out': 'plugged_out' };
     Object.keys(m).forEach((w) => assert.strictEqual(V.d._evState(w), m[w], w)); });
-  V.caps.alarm_battery = false; V.settings.low_battery_pct = 10;
-  check('19c low battery: 9 % on, 10 % off, hybrid null, 0 = never', () => { assert.strictEqual(V.d._lowAlarm(9), true); assert.strictEqual(V.d._lowAlarm(10), false); assert.strictEqual(V.d._lowAlarm(null), null); V.settings.low_battery_pct = 0; assert.strictEqual(V.d._lowAlarm(3), false); V.settings.low_battery_pct = 10; });
-  V.caps.alarm_battery = true;
-  check('19d low battery stays on at 11 %, off at 12 % (2 % hysteresis)', () => { assert.strictEqual(V.d._lowAlarm(11), true); assert.strictEqual(V.d._lowAlarm(12), false); });
-  V.caps.alarm_battery = false; V.caps.measure_battery = 25;
-  await V.d.onSettings({ newSettings: { low_battery_pct: 30 }, changedKeys: ['low_battery_pct'] });
-  check('19e setting raised to 30 % with 25 %: alarm on at once', () => assert.strictEqual(V.caps.alarm_battery, true));
-  await V.d.onSettings({ newSettings: { low_battery_pct: 10 }, changedKeys: ['low_battery_pct'] });
-  check('19f setting back to 10 %: alarm off at once', () => assert.strictEqual(V.caps.alarm_battery, false));
-  V.caps.alarm_battery = true; V.caps.measure_battery = 11;
-  await V.d.onSettings({ newSettings: { low_battery_pct: 10 }, changedKeys: ['low_battery_pct'] });
-  check('19f2 review #5: limit lowered to 10 % with 11 %: off at once (no hysteresis)', () => assert.strictEqual(V.caps.alarm_battery, false));
+  // 19c-19f - v1.9.6: low-battery alarm gone (Athom: not with measure_battery); trigger "The battery dropped below" instead
+  check('19c an old device loses alarm_battery at start', () => assert.ok(V.d.removed.includes('alarm_battery')));
+  check('19d manifest: no alarm_battery, no low_battery_pct setting, settings group renamed to Language', () => {
+    const drv = manifest.drivers.find((d) => d.id === 'car'); assert.ok(!drv.capabilities.includes('alarm_battery'));
+    const all = drv.settings.flatMap((g) => g.children || [g]); assert.ok(!all.some((x) => x.id === 'low_battery_pct'));
+    const g = drv.settings.find((x) => (x.children || []).some((c) => c.id === 'language')); assert.strictEqual(g.label.en, 'Language'); assert.strictEqual(g.label.nl, 'Taal');
+    assert.ok(!JSON.stringify(manifest).includes('alarm_battery')); });
+  check('19e manifest: trigger battery_dropped only for cars with a battery %, level 1-100, token battery', () => {
+    const c = manifest.flow.triggers.find((t) => t.id === 'battery_dropped'); assert.ok(c);
+    assert.strictEqual(c.args.find((x) => x.type === 'device').filter, 'driver_id=car&capabilities=measure_battery');
+    const lv = c.args.find((x) => x.name === 'level'); assert.deepStrictEqual([lv.min, lv.max], [1, 100]);
+    assert.deepStrictEqual(c.tokens.map((t) => t.name), ['battery']); assert.ok(c.titleFormatted.en.includes('[[level]]')); });
+  V.store.tokens = V.store.tokens || {}; cloud.batt = 30; V.store.triedAt = 0; V.store.lastAt = 0; await V.d.read('test');
+  const nBd = homey.fired.battery_dropped.length;
+  cloud.batt = 15; V.store.triedAt = 0; V.store.lastAt = 0; await V.d.read('test');
+  const bd = homey.fired.battery_dropped[homey.fired.battery_dropped.length - 1] || {};
+  check('19f drop 30 -> 15: trigger fired once with token battery 15 and both levels', () => { assert.strictEqual(homey.fired.battery_dropped.length, nBd + 1);
+    assert.deepStrictEqual(bd.tokens, { battery: 15 }); assert.deepStrictEqual(bd.state, { prev: 30, now: 15 }); });
+  const runB = homey.runs.battery_dropped;
+  const rlB = [await runB({ level: 20 }, bd.state), await runB({ level: 10 }, bd.state), await runB({ level: 40 }, bd.state), await runB({ level: 'x' }, bd.state)];
+  check('19f2 run listener: limit 20 yes, 10 no, 40 no (was already below), not a number no', () => assert.deepStrictEqual(rlB, [true, false, false, false]));
+  cloud.batt = 25; V.store.triedAt = 0; V.store.lastAt = 0; await V.d.read('test');
+  check('19f3 a rise fires nothing', () => assert.strictEqual(homey.fired.battery_dropped.length, nBd + 1));
+  cloud.batt = 0;
   V.caps.measure_battery = 25;
   V.store.tokens = V.store.tokens || {}; cloud.charging = 'charging'; V.store.triedAt = 0; V.store.lastAt = 0;
   await V.d.read('test');
-  check('19g read while charging: ev_charging_state = plugged_in_charging, alarm_battery set', () => { assert.strictEqual(V.caps.ev_charging_state, 'plugged_in_charging'); assert.ok(V.caps.alarm_battery === true || V.caps.alarm_battery === false); });
+  check('19g read while charging: ev_charging_state = plugged_in_charging', () => assert.strictEqual(V.caps.ev_charging_state, 'plugged_in_charging'));
   cloud.charging = 'none'; await V.d.read('test');
   check('19h read with "none": ev_charging_state empty (not unplugged)', () => assert.strictEqual(V.caps.ev_charging_state, null));
   V.settings.language = 'et';
@@ -1326,7 +1338,7 @@ async function makeDevice(homey, driver, paired) {
   check('31h every English text has an Estonian text', () => { const et = new Set(flat31(ET, '')); flat31(EN, '').forEach((k) => assert.ok(et.has(k), k)); });
 
   // 32 - v1.9.2 (PR, hybrid owner): battery / charging capabilities and Homey Energy follow the drive battery
-  const EV32 = ['measure_battery', 'toyota_range', 'toyota_charging', 'ev_charging_state', 'alarm_battery', 'toyota_charge_info', 'toyota_btn_charge_now'];
+  const EV32 = ['measure_battery', 'toyota_range', 'toyota_charging', 'ev_charging_state', 'toyota_charge_info', 'toyota_btn_charge_now']; // v1.9.6: - alarm_battery
   cloud.hybrid2 = true;
   const H32 = await makeDevice(homey, driver, { data: { id: 'VIN2' }, settings: { username: 'p@example.com', password: 'pw1', vin: 'VIN2' } });
   await H32.d.addCapability('toyota_range_ac');

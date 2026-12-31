@@ -1,4 +1,4 @@
-// Toyota (com.toyota) - drivers/car/driver.js - pairing + Repair + flow cards - v1.9.3 - 2026-12-20 12:40
+// Toyota (com.toyota) - drivers/car/driver.js - pairing + Repair + flow cards - v1.9.6 - 2026-12-31 12:45
 // ------------------------------------------------------------------------
 // Key Features:
 // - Target: the "Car" devices of this app (one device per car on a MyToyota Europe account).
@@ -56,6 +56,8 @@
 //   (_errText, locale "err"); this list sorted.
 // - v1.9.3 (20 Dec 2026 12:40, PR, below-X conditions): conditions battery_below, range_below, fuel_level_below and
 //   fuel_range_below (device.belowCheck); each only shows for cars with that capability.
+// - v1.9.6 (31 Dec 2026 12:45, PR, Athom review of 1.9.5): + trigger battery_dropped "The battery dropped below"
+//   (batteryBelowTrigger, same run listener as fuel_below), the replacement for Homey's low-battery alarm.
 // ------------------------------------------------------------------------
 // User Config:
 // (none)
@@ -85,6 +87,11 @@ class ToyotaCarDriver extends Homey.Driver {                    // the car drive
     this.fuelBelowTrigger = this.homey.flow.getDeviceTriggerCard('fuel_below'); // v1.4.5: fuel level dropped below a limit
     this.tripTrigger = this.homey.flow.getDeviceTriggerCard('trip_ended');     // v1.7.0: a new trip (setting trips)
     this.fuelBelowTrigger.registerRunListener(async (args, state) => {          // runs for each Flow with this card
+      const level = Number(args.level);                                         // the Flow's limit (%)
+      return Number.isFinite(level) && state.prev >= level && state.now < level; // crossed downwards this read
+    });
+    this.batteryBelowTrigger = this.homey.flow.getDeviceTriggerCard('battery_dropped'); // v1.9.6: battery dropped below a limit
+    this.batteryBelowTrigger.registerRunListener(async (args, state) => {       // same rule as fuel_below
       const level = Number(args.level);                                         // the Flow's limit (%)
       return Number.isFinite(level) && state.prev >= level && state.now < level; // crossed downwards this read
     });
