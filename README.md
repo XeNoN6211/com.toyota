@@ -21,8 +21,7 @@ pre-heat, and for hybrid and petrol cars the fuel level - as a device you can us
 4. To log in again or use another MyToyota account: choose *Repair* for the device.
 
 ### On the device
-Battery, range, charging (yes/no) and the car's own charging status, Homey's EV charging state, a low-battery
-alarm (below a level you choose), odometer, driven today, distance from home, at home, pre-heat, cabin
+Battery, range, charging (yes/no) and the car's own charging status, Homey's EV charging state, odometer, driven today, distance from home, at home, pre-heat, cabin
 temperature (only while pre-heating), pre-heat target, heaters on, locked, open doors / windows, when the car last
 reported, the result of the last read and of the last command. Hybrid and petrol cars: fuel level, range on fuel
 and the number of warning lights.
@@ -34,7 +33,8 @@ now, pre-heat start / stop. They follow the same settings and limits as the Flow
 - **When:** Car data was read (all values as tags) - Reading the car failed - A car command finished - The car
   arrived home / left home - Charging started / stopped - Pre-heat started / stopped - The car was locked /
   unlocked - Open doors / windows changed - The range changed - The odometer changed - The fuel level changed /
-  dropped below - The range on fuel changed - The number of warning lights changed - and Homey's own battery cards.
+  dropped below - The battery dropped below - The range on fuel changed - The number of warning lights changed - and
+  Homey's own battery cards.
 - **And:** The car is / is not at home - charging - locked - Pre-heat is / is not running - The car's data is / is not
   older than - The battery / range / fuel level / range on fuel is / is not below.
 - **Then:** Start / stop pre-heat - Lock / unlock the car - Send a command to the car (tailgate, lights, horn,

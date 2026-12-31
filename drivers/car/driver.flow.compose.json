@@ -1076,6 +1076,110 @@
       ]
     },
     {
+      "id": "battery_dropped",
+      "$filter": "capabilities=measure_battery",
+      "title": {
+        "en": "The battery dropped below",
+        "nl": "Het batterijniveau is gezakt onder",
+        "de": "Der Akkustand fiel unter",
+        "fr": "Le niveau de batterie est passé sous",
+        "it": "Il livello della batteria è sceso sotto",
+        "es": "El nivel de batería bajó de",
+        "sv": "Batterinivån sjönk under",
+        "no": "Batterinivået falt under",
+        "da": "Batteriniveauet faldt under",
+        "pl": "Poziom baterii spadł poniżej",
+        "ru": "Уровень заряда упал ниже",
+        "ko": "배터리가 다음 아래로 떨어짐"
+      },
+      "titleFormatted": {
+        "en": "The battery dropped below [[level]] %",
+        "nl": "Het batterijniveau is gezakt onder [[level]] %",
+        "de": "Der Akkustand ist unter [[level]] % gefallen",
+        "fr": "Le niveau de batterie est passé sous [[level]] %",
+        "it": "Il livello della batteria è sceso sotto [[level]] %",
+        "es": "El nivel de batería bajó de [[level]] %",
+        "sv": "Batterinivån sjönk under [[level]] %",
+        "no": "Batterinivået falt under [[level]] %",
+        "da": "Batteriniveauet faldt under [[level]] %",
+        "pl": "Poziom baterii spadł poniżej [[level]] %",
+        "ru": "Уровень заряда упал ниже [[level]] %",
+        "ko": "배터리가 [[level]] % 아래로 떨어짐"
+      },
+      "hint": {
+        "en": "Runs once when the battery level goes from at or above this level to below it, after a read of the car. Replaces Homey's low-battery alarm (removed in 1.9.6). Cars with a drive battery.",
+        "nl": "Eén keer als het batterijniveau van op of boven dit niveau naar eronder gaat, na een uitlezing van de auto. Vervangt het batterij-alarm van Homey (verwijderd in 1.9.6). Auto's met een aandrijfbatterij.",
+        "de": "Startet einmal, wenn der Akkustand nach einem Auslesen des Autos von diesem Stand oder darüber darunter fällt. Ersetzt Homeys Alarm für niedrigen Akkustand (in 1.9.6 entfernt). Autos mit Antriebsbatterie.",
+        "fr": "Se déclenche une fois lorsque le niveau de batterie passe de ce niveau ou plus à moins, après une lecture de la voiture. Remplace l'alarme de batterie faible de Homey (supprimée dans 1.9.6). Voitures avec batterie de traction.",
+        "it": "Si avvia una volta quando il livello della batteria passa da questo livello o sopra a sotto, dopo una lettura dell'auto. Sostituisce l'allarme batteria scarica di Homey (rimosso nella 1.9.6). Auto con batteria di trazione.",
+        "es": "Se ejecuta una vez cuando el nivel de batería pasa de este nivel o más a menos, tras una lectura del coche. Sustituye a la alarma de batería baja de Homey (eliminada en 1.9.6). Coches con batería de tracción.",
+        "sv": "Körs en gång när batterinivån går från denna nivå eller högre till under, efter en avläsning av bilen. Ersätter Homeys larm för låg batterinivå (borttaget i 1.9.6). Bilar med drivbatteri.",
+        "no": "Kjører én gang når batterinivået går fra dette nivået eller høyere til under, etter en avlesning av bilen. Erstatter Homeys alarm for lavt batteri (fjernet i 1.9.6). Biler med drivbatteri.",
+        "da": "Kører én gang, når batteriniveauet går fra dette niveau eller derover til under, efter en aflæsning af bilen. Erstatter Homeys alarm for lavt batteri (fjernet i 1.9.6). Biler med drivbatteri.",
+        "pl": "Uruchamia się raz, gdy po odczycie samochodu poziom baterii spadnie z tego poziomu lub wyższego poniżej niego. Zastępuje alarm niskiego poziomu baterii Homey (usunięty w 1.9.6). Samochody z baterią trakcyjną.",
+        "ru": "Срабатывает один раз, когда после чтения автомобиля уровень заряда опускается с этого уровня или выше до более низкого. Заменяет сигнал низкого заряда Homey (удалён в 1.9.6). Автомобили с тяговой батареей.",
+        "ko": "차량을 읽은 후 배터리 수준이 이 수준 이상에서 그 아래로 내려가면 한 번 실행됩니다. Homey의 배터리 부족 경보를 대체합니다(1.9.6에서 제거됨). 구동 배터리가 있는 차량."
+      },
+      "args": [
+        {
+          "name": "level",
+          "type": "number",
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "placeholder": {
+            "en": "20",
+            "nl": "20",
+            "de": "20",
+            "fr": "20",
+            "it": "20",
+            "es": "20",
+            "sv": "20",
+            "no": "20",
+            "da": "20",
+            "pl": "20",
+            "ru": "20",
+            "ko": "20"
+          },
+          "title": {
+            "en": "Level",
+            "nl": "Niveau",
+            "de": "Stand",
+            "fr": "Niveau",
+            "it": "Livello",
+            "es": "Nivel",
+            "sv": "Nivå",
+            "no": "Nivå",
+            "da": "Niveau",
+            "pl": "Poziom",
+            "ru": "Уровень",
+            "ko": "수준"
+          }
+        }
+      ],
+      "tokens": [
+        {
+          "name": "battery",
+          "type": "number",
+          "title": {
+            "en": "Battery %",
+            "nl": "Batterij %",
+            "de": "Akku %",
+            "fr": "Batterie %",
+            "it": "Batteria %",
+            "es": "Batería %",
+            "sv": "Batteri %",
+            "no": "Batteri %",
+            "da": "Batteri %",
+            "pl": "Bateria %",
+            "ru": "Заряд %",
+            "ko": "배터리 %"
+          },
+          "example": 18
+        }
+      ]
+    },
+    {
       "id": "fuel_below",
       "$filter": "capabilities=toyota_fuel",
       "title": {

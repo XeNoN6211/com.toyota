@@ -1,4 +1,4 @@
-// Toyota (com.toyota) - drivers/car/device.js - one car, read + car commands - v1.9.5 - 2026-12-27 10:00
+// Toyota (com.toyota) - drivers/car/device.js - one car, read + car commands - v1.9.6 - 2026-12-31 12:45
 // ------------------------------------------------------------------------
 // Key Features:
 // - Target: one Toyota (by VIN) through the MyToyota Europe cloud (lib/toyota.js; reads never wake the car - only commands, and v1.7.0 fresh_data when the user allows it).
@@ -221,6 +221,9 @@
 //   de / fr / et; every manifest text and the pair page in German and French too.
 // - v1.9.5 (27 Dec 2026 10:00, PR, more languages): LOCALES from LANGS, + Italian, Spanish, Swedish, Norwegian, Danish, Polish,
 //   Russian and Korean (locales/<lang>.json, every manifest text, the pair page and the language setting).
+// - v1.9.6 (31 Dec 2026 12:45, PR, Athom review of 1.9.5): alarm_battery removed (not with measure_battery: double UI),
+//   via RETIRED_CAPS for existing devices; setting low_battery_pct, LOW_BATT and _lowAlarm gone; + trigger "The battery
+//   dropped below" (_batteryBelow, card battery_dropped) as the replacement.
 // ------------------------------------------------------------------------
 // User Config:
 // TOYOTA - target: this car via the MyToyota Europe cloud (reads; commands are in PREHEAT / COMMANDS)
@@ -310,7 +313,7 @@ const PH_GAP = { dflt: 10, min: 5, max: 60 };
 // BUTTONS - target: device-page buttons (capability toyota_btn_<key>) -> the command each press runs (v1.4.1)
 const BUTTONS = ['lock', 'unlock', 'hazard_on', 'horn', 'buzzer', 'trunk_unlock', 'trunk_lock', 'charge_now', 'preheat_start', 'preheat_stop'];
 // RETIRED_CAPS - target: capabilities of older versions removed at start (v1.4.2: hazard-off button, Toyota EU refuses it)
-const RETIRED_CAPS = ['toyota_btn_hazard_off'];
+const RETIRED_CAPS = ['toyota_btn_hazard_off', 'alarm_battery']; // v1.9.6: + low-battery alarm (Athom: not with measure_battery)
 // BTN - target: device-page buttons: waitMs = how long a press waits for the answer before it returns (the result
 // still lands in "Last command"); temp = setting button_preheat_temp range / default (°C)
 const BTN = { waitMs: 8000, tempDflt: 21, busyS: 6 };          // busyS: a press waits at most this for a running read (review: refusals still show on the press)
@@ -326,20 +329,18 @@ const RATE = { minH: 10 / 60,              // at least 10 min between the two re
 // NEW_CAPS - target: capabilities added after 1.0 - added to older devices at start (v1.1)
 // TRIPS - target: trips read (v1.7.0): only after the odometer went up; a trip may reach Toyota a little later
 const TRIPS = { minKm: 0.2, tries: 3, limit: 5, maxFire: 3 }; // km rise that counts, reads to find it, trips per read, triggers per read
-const NEW_CAPS = ['toyota_locked', 'toyota_open', 'ev_charging_state', 'alarm_battery', 'toyota_last_command'] // v1.4: + Homey EV state, low battery, last command
+const NEW_CAPS = ['toyota_locked', 'toyota_open', 'ev_charging_state', 'toyota_last_command'] // v1.4: + Homey EV state, last command (v1.9.6: low-battery alarm gone)
   .concat(BUTTONS.map((k) => 'toyota_btn_' + k));                // v1.4.1: device-page buttons
 // FUEL_CAPS - target: capabilities of a car with a fuel tank (v1.4.5) -> the read field that must be present before
 // the capability is added (toyota_fuel: fuel level; the other two: their own value AND a fuel level seen once)
 const FUEL_CAPS = { toyota_fuel: 'fuelPct', toyota_fuel_range: 'fuelRangeKm', toyota_warnings: 'warnCount' };
 // EV_CAPS - target: battery / charging capabilities that a car without a drive battery (full hybrid / petrol) never fills
 // (v1.9.2): removed after a good read with electric false, added back when a read says electric again (_evCaps)
-const EV_CAPS = ['measure_battery', 'toyota_range', 'toyota_charging', 'ev_charging_state', 'alarm_battery', 'toyota_charge_info', 'toyota_btn_charge_now'];
+const EV_CAPS = ['measure_battery', 'toyota_range', 'toyota_charging', 'ev_charging_state', 'toyota_charge_info', 'toyota_btn_charge_now']; // v1.9.6: - alarm_battery
 // NO_BATT_READS - target: the EV_CAPS of this car (v1.9.2): good reads in a row that must say "no drive battery" before
 // the capabilities are removed (one odd answer of the Toyota cloud must not remove them). Not used for a car that the
 // car list calls a full hybrid (fullHybrid): that one is sure at the first good read.
 const NO_BATT_READS = 3;
-// LOW_BATT - target: capability alarm_battery (setting low_battery_pct; 0 = never on); hystPct = off again only this far above
-const LOW_BATT = { dflt: 10, min: 0, max: 50, hystPct: 2 };
 // TIMELINE - target: Homey timeline notices of this car (v1.9.0): at most dayMax per local day; staleMin = car data
 // older than this (minutes) counts as "no news from the car"
 const TIMELINE = { dayMax: 5, staleMin: 24 * 60 };
@@ -423,11 +424,6 @@ class ToyotaCarDevice extends Homey.Device {                     // one Toyota c
   // onSettings - a NEW e-mail / password: drop the login block and the waits, read soon
   // ------------------------------------------------------------------------
   async onSettings({ newSettings, changedKeys }) {
-    if (changedKeys.includes('low_battery_pct')) {               // v1.4: new limit applies now, not at the next read
-      const pct = this.getCapabilityValue('measure_battery');    // last shown %
-      const on = this._lowAlarm(pct, Number(newSettings.low_battery_pct)); // getSetting() still has the old value here
-      if (on !== null) this.setCapabilityValue('alarm_battery', on).catch((e) => this.error('alarm_battery', e.message));
-    }
     if (changedKeys.includes('trips')) {                         // v1.7.1 review: on / off again = start fresh (no old trips replayed)
       await this.setStoreValue('tripLast', null);
       await this.setStoreValue('tripTries', 0);
@@ -671,6 +667,7 @@ class ToyotaCarDevice extends Homey.Device {                     // one Toyota c
         if (r.doorsSupported === true || r.doorsSupported === false) await this._set('noDoors', !r.doorsSupported); // v1.1.1
         const prevGood = this._get('good', null);                // v1.4.5: last good read before this one
         const prevFuel = prevGood && Number.isFinite(prevGood.fuelPct) ? prevGood.fuelPct : null; // v1.4.5: fuel % before (null = unknown)
+        const prevBatt = prevGood && Number.isFinite(prevGood.batteryPct) ? prevGood.batteryPct : null; // v1.9.6: battery % before
         await this._set('quickAt', Date.now());                  // v1.1.1: this read also read the doors
         await this._set('good', out);
         await this._set('fails', 0);                             // failures in a row back to 0
@@ -697,6 +694,7 @@ class ToyotaCarDevice extends Homey.Device {                     // one Toyota c
         await this._show(out);                                   // capabilities
         this._fire(out, true);                                   // trigger "Car data was read"
         this._fuelBelow(prevFuel, Number.isFinite(r.fuelPct) ? r.fuelPct : null); // v1.4.5: "The fuel level dropped below"
+        this._batteryBelow(prevBatt, Number.isFinite(r.batteryPct) ? r.batteryPct : null); // v1.9.6: "The battery dropped below"
         await this._trips(client, prevGood, out);                // v1.7.0: trips (only when switched on and the car drove)
         await this._picture(r.picture, false);                   // v1.8.0: the car's own picture (only when the link changed)
       } finally {
@@ -1750,19 +1748,6 @@ class ToyotaCarDevice extends Homey.Device {                     // one Toyota c
     return null;                                                 // unknown word: not known
   }
 
-  // _lowAlarm - v1.4: low-battery alarm for a battery % (null = % unknown, e.g. a hybrid); on below the limit, off only
-  // LOW_BATT.hystPct above it (no flapping around the limit); limit 0 = never on. limitArg = new setting (onSettings)
-  _lowAlarm(pct, limitArg) {
-    const v = Number(pct);                                       // battery %
-    if (pct === null || pct === undefined || !Number.isFinite(v)) return null;
-    const raw = Number.isFinite(limitArg) ? limitArg : Number(this.getSetting('low_battery_pct')); // setting
-    const limit = Number.isFinite(raw) ? Math.min(LOW_BATT.max, Math.max(LOW_BATT.min, raw)) : LOW_BATT.dflt; // in range
-    if (limit <= 0) return false;
-    if (v < limit) return true;                                  // below the limit: on
-    if (Number.isFinite(limitArg)) return false;                 // review 1 Dec #5: a new setting = no hysteresis
-    return this.getCapabilityValue('alarm_battery') === true && v < limit + LOW_BATT.hystPct; // stays on just above
-  }
-
   // _isCharging - true only when the car's own word says it is charging now (not complete / stopped / waiting)
   _isCharging(st) {
     const s = String(st || '').toLowerCase();                    // e.g. "charging", "none"
@@ -1857,6 +1842,21 @@ class ToyotaCarDevice extends Homey.Device {                     // one Toyota c
   }
 
   // ------------------------------------------------------------------------
+  // _batteryBelow - v1.9.6: trigger "The battery dropped below" (replaces Homey's low-battery alarm); the card's run
+  // listener (driver.js) passes only the Flows whose limit lies between the previous % (at or above) and the new one
+  // (below). Only for a car with a battery % (measure_battery). Never throws.
+  // ------------------------------------------------------------------------
+  _batteryBelow(prev, now) {
+    try {                                                        // never throws
+      if (prev === null || now === null || !(now < prev) || !this.hasCapability('measure_battery')) return; // only a known drop
+      // fire with the new % as token; state = both values for the run listener
+      if (this.driver.batteryBelowTrigger) this.driver.batteryBelowTrigger.trigger(this, { battery: Math.round(now) }, { prev, now }).catch((e) => this.error('battery trigger', e.message));
+    } catch (e) {                                                // trigger not fired
+      this.error('Toyota battery trigger not fired:', e.message); // app log: reason
+    }
+  }
+
+  // ------------------------------------------------------------------------
   // _show - set the capabilities from one good read (unknown = empty); never throws
   // ------------------------------------------------------------------------
   async _show(g) {
@@ -1868,7 +1868,6 @@ class ToyotaCarDevice extends Homey.Device {                     // one Toyota c
       toyota_range_ac: n(g.rangeAcKm, 1),                        // v1.9.4: km with climate on (only on a car that reports it)
       toyota_charging: this._isCharging(g.chargingStatus),       // yes / no
       ev_charging_state: this._evState(g.chargingStatus),        // v1.4: Homey's EV state (null = not known)
-      alarm_battery: this._lowAlarm(n(g.batteryPct, 0)),         // v1.4: low battery (null = % unknown)
       toyota_charge_info: this._chargeText(g) || null,           // car's word + time to full
       toyota_odometer: n(g.odometerKm, 0),                       // km
       toyota_km_today: n(g.kmToday, 1),                          // km
